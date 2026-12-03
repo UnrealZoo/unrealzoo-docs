@@ -15,13 +15,14 @@ PY=python3
 ASSETS_EN=docs/en/assets
 ASSETS_ZH=docs/zh/assets
 ASSETS_ARCHIVE=docs/en/notion/assets
+ASSETS_SHARED=docs/assets
 
 echo "==> [0/4] 文档与本地工具回归测试"
 $PY -m unittest discover -s tests
 $PY -m unittest discover -s tools -p 'notion*_test.py'
 
 echo "==> [1/4] 媒体完整性关卡"
-$PY tools/verify_media.py --asset-dir "$ASSETS_EN" --asset-dir "$ASSETS_ZH" --asset-dir "$ASSETS_ARCHIVE"
+$PY tools/verify_media.py --asset-dir "$ASSETS_EN" --asset-dir "$ASSETS_ZH" --asset-dir "$ASSETS_ARCHIVE" --asset-dir "$ASSETS_SHARED"
 
 if [ "${1:-}" = "--check-only" ]; then
   echo "==> 只校验模式，跳过构建"

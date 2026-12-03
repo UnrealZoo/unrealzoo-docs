@@ -11,6 +11,10 @@ Control Go1, G1, and MicroDuck with MuJoCo physics inside UnrealZoo, while Unrea
 
 ## Supported robots and policies
 
+<!-- feature-media:robots -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_microduck.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_microduck.gif" alt="Micro Duck pretrained locomotion" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Micro Duck pretrained locomotion</figcaption></figure>
+<!-- /feature-media:robots -->
+
 | Workflow | Actual policy and interface |
 | --- | --- |
 | Go1 locomotion | ONNX velocity policy; 12 joint actions. The downloader offers `go1_velocity` and `go1_rough_velocity`; the unified demo defaults to the velocity policy. |
@@ -59,6 +63,10 @@ python example/mujoco/mujoco_robot_demo.py go1 checkpoint --policy example/mujoc
 The second command requires the running UE session described below. Download availability, policy quality, and hardware performance are not established by source inspection.
 
 ## Launch and single-robot control
+
+<!-- feature-media:control -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_keyboard.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_keyboard.gif" alt="Go1 keyboard control in UnrealZoo" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Go1 keyboard control in UnrealZoo</figcaption></figure>
+<!-- /feature-media:control -->
 
 ### Connect to a manually started environment
 
@@ -122,6 +130,12 @@ Physics is configured **after actor creation and before MuJoCo model compilation
 The control period is `timestep * control_decimation`: Go1 and MicroDuck default to `0.005 * 4`, G1 to `0.002 * 10`, all 20 ms. Changing only one parameter changes policy timing; changing CLI `--hz` only changes loop pacing, not the compiled physics configuration. See [physics details](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/mujoco/docs/PHYSICS.md) rather than tuning against an assumed policy frequency.
 
 ## Go1 visual Parkour
+
+<!-- feature-media:parkour -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif" alt="Go1 Parkour: third-person and depth views" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Go1 Parkour: third-person and depth views</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif" alt="Go1 Parkour: third-person view" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Go1 Parkour: third-person view</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif" alt="Go1 Parkour: depth observation" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Go1 Parkour: depth observation</figcaption></figure>
+<!-- /feature-media:parkour -->
 
 Install the PyTorch extra first. This offline checkpoint load/inference check does not need a running UE server:
 

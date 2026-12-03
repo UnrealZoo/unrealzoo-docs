@@ -2,6 +2,80 @@
 
 Runtime MCP 将智能体连接到**正在运行的 UnrealZoo 世界**，用于结构化场景检查和任务控制：发现 Actor、检查原生场景状态、采集视图、移动相机与角色、调用反射暴露的蓝图函数，以及放置受支持的资源。它属于 **UnrealCV Dev For UnrealZoo** 的运行时服务，不是 Unreal Editor 自动化服务器，也不替代 Gym 的观测／动作循环。
 
+<!-- feature-media:mcp -->
+## 原始图像与动画演示
+
+保留原始 GIF，不截断动画帧；展开各组截图可查看原始视角。这些素材展示上游示例，不代表所有运行时构建均具备相同能力。
+
+### 复杂场景导航
+
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/MCP_Scene_Nav_1080x576.gif"><img src="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/MCP_Scene_Nav_1080x576.gif" alt="复杂场景导航" width="1024" height="576" loading="lazy" decoding="async"></a><figcaption>复杂场景导航</figcaption></figure>
+
+<details><summary>查看原始截图 (7)</summary>
+<div class="uz-demo-grid">
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png"><img src="../../assets/feature-demos/mcp/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png" alt="第一人称视图：发现樱花树" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>第一人称视图：发现樱花树</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/02_first_sakura_reached.png"><img src="../../assets/feature-demos/mcp/examples/complex_scene_navigation/02_first_sakura_reached.png" alt="抵达第一棵樱花树" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>抵达第一棵樱花树</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/03_second_sakura_close_range.png"><img src="../../assets/feature-demos/mcp/examples/complex_scene_navigation/03_second_sakura_close_range.png" alt="近距离抵达第二棵樱花树" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>近距离抵达第二棵樱花树</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/04_detached_camera_front_framing.png"><img src="../../assets/feature-demos/mcp/examples/complex_scene_navigation/04_detached_camera_front_framing.png" alt="分离相机：正面构图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>分离相机：正面构图</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/05_detached_camera_left_framing.png"><img src="../../assets/feature-demos/mcp/examples/complex_scene_navigation/05_detached_camera_left_framing.png" alt="分离相机：左侧构图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>分离相机：左侧构图</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/06_detached_camera_right_framing.png"><img src="../../assets/feature-demos/mcp/examples/complex_scene_navigation/06_detached_camera_right_framing.png" alt="分离相机：右侧构图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>分离相机：右侧构图</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/07_final_character_and_sakura.png"><img src="../../assets/feature-demos/mcp/examples/complex_scene_navigation/07_final_character_and_sakura.png" alt="最终角色与樱花树合影" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>最终角色与樱花树合影</figcaption></figure>
+</div>
+</details>
+
+### 多方向场景描述
+
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/MCP_Scene_Caption_1080x576.gif"><img src="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/MCP_Scene_Caption_1080x576.gif" alt="多方向场景描述" width="1080" height="576" loading="lazy" decoding="async"></a><figcaption>多方向场景描述</figcaption></figure>
+
+<details><summary>查看原始截图 (6)</summary>
+<div class="uz-demo-grid">
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/north.png"><img src="../../assets/feature-demos/mcp/examples/scene_caption/north.png" alt="视角：北" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>视角：北</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/east.png"><img src="../../assets/feature-demos/mcp/examples/scene_caption/east.png" alt="视角：东" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>视角：东</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/south.png"><img src="../../assets/feature-demos/mcp/examples/scene_caption/south.png" alt="视角：南" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>视角：南</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/west.png"><img src="../../assets/feature-demos/mcp/examples/scene_caption/west.png" alt="视角：西" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>视角：西</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/up.png"><img src="../../assets/feature-demos/mcp/examples/scene_caption/up.png" alt="视角：上" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>视角：上</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/down.png"><img src="../../assets/feature-demos/mcp/examples/scene_caption/down.png" alt="视角：下" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>视角：下</figcaption></figure>
+</div>
+</details>
+
+### 角色外观切换
+
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/MCP_set_app_1080x576.gif"><img src="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/MCP_set_app_1080x576.gif" alt="角色外观切换" width="1080" height="576" loading="lazy" decoding="async"></a><figcaption>角色外观切换</figcaption></figure>
+
+<details><summary>查看原始截图 (10)</summary>
+<div class="uz-demo-grid">
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_02361BD7497A7A2B.png"><img src="../../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_02361BD7497A7A2B.png" alt="角色外观 1" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>角色外观 1</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_0AFAD5F74A646BBB.png"><img src="../../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_0AFAD5F74A646BBB.png" alt="角色外观 2" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>角色外观 2</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_1770029B466F96B5.png"><img src="../../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_1770029B466F96B5.png" alt="角色外观 3" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>角色外观 3</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_220DDDD84A4CE6B4.png"><img src="../../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_220DDDD84A4CE6B4.png" alt="角色外观 4" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>角色外观 4</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_2666930E4792C594.png"><img src="../../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_2666930E4792C594.png" alt="角色外观 5" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>角色外观 5</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_288557AF4FE4C721.png"><img src="../../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_288557AF4FE4C721.png" alt="角色外观 6" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>角色外观 6</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_752B949D4BE1825E.png"><img src="../../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_752B949D4BE1825E.png" alt="角色外观 7" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>角色外观 7</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_91C39BDB47E3D6B2.png"><img src="../../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_91C39BDB47E3D6B2.png" alt="角色外观 8" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>角色外观 8</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_BD21E84447B2618F.png"><img src="../../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_BD21E84447B2618F.png" alt="角色外观 9" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>角色外观 9</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_EDE9EA1E4A5D8B99.png"><img src="../../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_EDE9EA1E4A5D8B99.png" alt="角色外观 10" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>角色外观 10</figcaption></figure>
+</div>
+</details>
+
+### 场景生成与多视角检查
+
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif"><img src="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif" alt="场景生成与多视角检查" width="960" height="540" loading="lazy" decoding="async"></a><figcaption>场景生成与多视角检查</figcaption></figure>
+
+<details><summary>查看原始截图 (7)</summary>
+<div class="uz-demo-grid">
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/00_pre_generation_top_down.png"><img src="../../assets/feature-demos/mcp/examples/scene_generation_demo/images/00_pre_generation_top_down.png" alt="生成前：俯视图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>生成前：俯视图</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/01_top_down.png"><img src="../../assets/feature-demos/mcp/examples/scene_generation_demo/images/01_top_down.png" alt="生成后：俯视图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>生成后：俯视图</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/02_x_positive_down_45.png"><img src="../../assets/feature-demos/mcp/examples/scene_generation_demo/images/02_x_positive_down_45.png" alt="X 正方向评估视图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>X 正方向评估视图</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/03_x_negative_down_45.png"><img src="../../assets/feature-demos/mcp/examples/scene_generation_demo/images/03_x_negative_down_45.png" alt="X 负方向评估视图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>X 负方向评估视图</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/04_y_positive_down_45.png"><img src="../../assets/feature-demos/mcp/examples/scene_generation_demo/images/04_y_positive_down_45.png" alt="Y 正方向评估视图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Y 正方向评估视图</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/05_y_negative_down_45.png"><img src="../../assets/feature-demos/mcp/examples/scene_generation_demo/images/05_y_negative_down_45.png" alt="Y 负方向评估视图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Y 负方向评估视图</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/06_hero_view.png"><img src="../../assets/feature-demos/mcp/examples/scene_generation_demo/images/06_hero_view.png" alt="生成的街边休憩点" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>生成的街边休憩点</figcaption></figure>
+</div>
+</details>
+
+[原始场景生成视频](https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.mp4)
+<!-- /feature-media:mcp -->
+
 ## 可用范围与前置条件
 
 - 使用已启用 Runtime MCP 的受支持 UnrealZoo 包。gym 的 `v3.1` README 将 Runtime MCP 列为 UE5.7 完整包的功能；这**不能**证明每个可下载补丁包的传输方式或工具集合。先按[快速开始](getting-started.md)选择环境包，再按下文检查实际监听服务和能力。

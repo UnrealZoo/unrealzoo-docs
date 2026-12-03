@@ -35,6 +35,7 @@ theme:
 
 extra_css:
   - assets/docs.css
+  - assets/feature-demos.css
 
 markdown_extensions:
   - attr_list
