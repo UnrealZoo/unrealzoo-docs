@@ -37,6 +37,11 @@ Bash 中使用 `export UnrealEnv=/path/to/UnrealEnv`。共用的 Navigation 启�
 
 ## 1. LiDAR 观测与结合位姿的建图
 
+<!-- feature-media:lidar -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/lidar_street_slam.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/lidar_street_slam.gif" alt="LiDAR 街景建图演示" width="960" height="365" loading="lazy" decoding="async"></a><figcaption>LiDAR 街景建图演示</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/lidar_street_slam.png"><img src="../../assets/feature-demos/gym/doc/figs/new_features/lidar_street_slam.png" alt="玩家相机、传感器局部点云与累积二维体素地图" width="2466" height="935" loading="lazy" decoding="async"></a><figcaption>玩家相机、传感器局部点云与累积二维体素地图</figcaption></figure>
+<!-- /feature-media:lidar -->
+
 ### 启动街景建图面板
 
 ```bash
@@ -70,6 +75,10 @@ vget /camera/1/lidar npy
 **标定限制：**共享 LiDAR 元数据不包含 LiDAR 组件的采集位姿。街景建图假设生成的相机与 LiDAR 之间外参为单位变换。若传感器有平移或旋转偏置，应应用已标定外参，并且仅执行一次厘米到米的转换；图像看起来合理不代表标定正确。[2][3]
 
 ## 2. 占用栅格：观测契约与可视化的区别
+
+<!-- feature-media:occupancy -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/perception/live_occupancy_panorama_depth.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/perception/live_occupancy_panorama_depth.gif" alt="同步显示的占据观测与全景深度" width="960" height="270" loading="lazy" decoding="async"></a><figcaption>同步显示的占据观测与全景深度</figcaption></figure>
+<!-- /feature-media:occupancy -->
 
 兼容运行环境返回 C 顺序的稠密布尔栅格，轴序为 `[x, y_up, z]`。这些栅格轴并非 Unreal 世界 XYZ 约定。输入模型前应先查询规格：[1][2]
 
@@ -108,6 +117,11 @@ CPU 查看器使用 NumPy/OpenCV 投影，而非 ModernGL。`--no-display` 仅�
 除非通过 `--origin-cm X Y Z` 和/或 `--yaw-degrees` 覆盖，两个查看器每帧都会跟随相机位置和偏航角。它们手动读取共享内存的代码支持 Windows 映射和 Linux `/dev/shm`；没有 TCP 回退，也没有实现 macOS 映射路径。请求大型稠密栅格前，应先减小范围或增大体素尺寸。[2][3]
 
 ## 3. 相机采集、传输与录制
+
+<!-- feature-media:camera -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif" alt="电影相机手动对焦演示" width="512" height="288" loading="lazy" decoding="async"></a><figcaption>电影相机手动对焦演示</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif" alt="电影相机 MQRC 对焦演示" width="512" height="288" loading="lazy" decoding="async"></a><figcaption>电影相机 MQRC 对焦演示</figcaption></figure>
+<!-- /feature-media:camera -->
 
 完整契约见[采集传输参考](https://docs.unrealcv.org/en/latest/reference/unrealzoo_capture_transport.html)和 [Python 传输对照表](https://docs.unrealcv.org/en/latest/reference/python_client_shared_transport.html)。自动选择传输方式由高级 API/版本管理器负责，而非任意原始 `Client.request` 字符串。[4]
 
@@ -162,6 +176,11 @@ python example/new_features/record_feature_gif.py --source window --window-title
 
 ## 4. 无人机外观与三维导航
 
+<!-- feature-media:drone -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif" alt="运行时无人机模型切换" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>运行时无人机模型切换</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif" alt="无人机三维飞行：避障、爬升、转向与下降" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>无人机三维飞行：避障、爬升、转向与下降</figcaption></figure>
+<!-- /feature-media:drone -->
+
 ### 不重新生成 Pawn，直接修改外观
 
 ```bash
@@ -207,6 +226,10 @@ print(client.request(f"vbp {drone_id} get_nav_status"))
 
 ## 5. 角色社交动画
 
+<!-- feature-media:social -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/social_animation.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/social_animation.gif" alt="运行时角色社交动画" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>运行时角色社交动画</figcaption></figure>
+<!-- /feature-media:social -->
+
 使用兼容的 `BP_Character` 及其已烘焙社交动画资源包，而非无人机外观系统。将 `<actor>` 替换为真实角色实例：
 
 ```text
@@ -218,6 +241,10 @@ vbp <actor> set_social_anim SpeakOnPhone
 输入是 **`AM_` 之后区分大小写的后缀**：`AM_MakeJokes` 应写为 `MakeJokes`。`Selfy`、`DrinkCoffe` 和 `DrinkCoffy` 等都是实际标识符，不应纠正拼写。未知或未烘焙的名称应视为错误；通用 Blueprint 调度并不能证明当前 Actor 实现了该函数或包含动画。请查询[上游完整参数列表](https://github.com/UnrealZoo/unrealzoo-gym/blob/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/example/new_features/README.md#5-character-social-animations)，不要自行编造名称。[1][2]
 
 ## 6. 外部 3DGS 与 PAK 内容
+
+<!-- feature-media:3dgs -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/3dgs_dynamic_load.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/3dgs_dynamic_load.gif" alt="加载外部 3DGS 环境并使用受支持的智能体" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>加载外部 3DGS 环境并使用受支持的智能体</figcaption></figure>
+<!-- /feature-media:3dgs -->
 
 运行时加载使用的是**已经导入并烘焙**的高斯泼溅场景，不会每次重置时导入原始 PLY。烘焙时必须匹配目标 UnrealZoo 的 **引擎版本、平台、插件构建及内容依赖**；PAK 教程中的 UE5.6 示例并不保证兼容 UE5.7 运行环境。[1][2][6]
 

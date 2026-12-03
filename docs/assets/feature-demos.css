@@ -1,0 +1,33 @@
+/* Original demo media: preserve aspect ratios and keep galleries readable. */
+.md-typeset .uz-demo {
+  margin: 1.2rem 0;
+}
+.md-typeset .uz-demo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .35rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+.md-typeset .uz-demo figcaption {
+  margin-top: .35rem;
+  color: var(--md-default-fg-color--light);
+  font-size: .72rem;
+  line-height: 1.5;
+  text-align: center;
+}
+.md-typeset .uz-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: .8rem;
+  margin-top: .8rem;
+}
+.md-typeset .uz-demo-grid .uz-demo {
+  margin: 0;
+  min-width: 0;
+}
+.md-typeset .uz-demo-grid img {
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: var(--md-code-bg-color);
+}

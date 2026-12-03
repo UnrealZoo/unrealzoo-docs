@@ -11,6 +11,10 @@
 
 ## 支持的机器人与策略
 
+<!-- feature-media:robots -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_microduck.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_microduck.gif" alt="Micro Duck 预训练运动控制" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Micro Duck 预训练运动控制</figcaption></figure>
+<!-- /feature-media:robots -->
+
 | 使用方式 | 实际策略与接口 |
 | --- | --- |
 | Go1 运动控制 | ONNX 速度策略，输出 12 个关节动作。下载工具提供 `go1_velocity` 和 `go1_rough_velocity`；统一演示默认使用速度策略。 |
@@ -59,6 +63,10 @@ python example/mujoco/mujoco_robot_demo.py go1 checkpoint --policy example/mujoc
 第二条命令需要下文所述的 UE 会话已经运行。源码核对并不能证明下载服务可用、策略效果良好或硬件性能达标。
 
 ## 启动与单机器人控制
+
+<!-- feature-media:control -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_keyboard.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_keyboard.gif" alt="UnrealZoo 中的 Go1 键盘控制" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>UnrealZoo 中的 Go1 键盘控制</figcaption></figure>
+<!-- /feature-media:control -->
 
 ### 连接手动启动的环境
 
@@ -122,6 +130,12 @@ finally:
 控制周期为 `timestep * control_decimation`：Go1 和 MicroDuck 默认为 `0.005 * 4`，G1 为 `0.002 * 10`，均为 20 ms。单独修改其中一个参数会改变策略时序；修改命令行 `--hz` 只会改变循环节奏，不会修改已编译的物理配置。调整前请阅读[物理配置细节](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/mujoco/docs/PHYSICS.md)，不要凭假定的策略频率调参。
 
 ## Go1 视觉跑酷
+
+<!-- feature-media:parkour -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif" alt="Go1 跑酷：第三人称与深度视图" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Go1 跑酷：第三人称与深度视图</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif" alt="Go1 跑酷：第三人称视图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Go1 跑酷：第三人称视图</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif" alt="Go1 跑酷：深度观测" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Go1 跑酷：深度观测</figcaption></figure>
+<!-- /feature-media:parkour -->
 
 先安装 PyTorch 可选依赖。以下离线检查会加载检查点并进行推理，不需要运行 UE 服务：
 

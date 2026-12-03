@@ -37,6 +37,11 @@ For Bash use `export UnrealEnv=/path/to/UnrealEnv`. Shared Navigation launch opt
 
 ## 1. LiDAR observations and pose-conditioned mapping
 
+<!-- feature-media:lidar -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/lidar_street_slam.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/lidar_street_slam.gif" alt="LiDAR street mapping demonstration" width="960" height="365" loading="lazy" decoding="async"></a><figcaption>LiDAR street mapping demonstration</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/lidar_street_slam.png"><img src="../assets/feature-demos/gym/doc/figs/new_features/lidar_street_slam.png" alt="Player camera, sensor-local point scan and accumulated 2D voxel map" width="2466" height="935" loading="lazy" decoding="async"></a><figcaption>Player camera, sensor-local point scan and accumulated 2D voxel map</figcaption></figure>
+<!-- /feature-media:lidar -->
+
 ### Launch the street-mapping dashboard
 
 ```bash
@@ -70,6 +75,10 @@ It returns an `N x 4` float32 XYZI cloud. XYZ are **sensor-local metres**; Unrea
 **Calibration limit:** the shared LiDAR metadata does not include the LiDAR component's capture pose. Street mapping assumes identity camera-to-LiDAR extrinsics for its spawned camera. For a displaced/rotated sensor, apply calibrated extrinsics and convert centimetres to metres exactly once; do not treat a plausible plot as proof of correct calibration.[2][3]
 
 ## 2. Occupancy: observation contract versus visualization
+
+<!-- feature-media:occupancy -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/perception/live_occupancy_panorama_depth.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/perception/live_occupancy_panorama_depth.gif" alt="Synchronized occupancy and panoramic depth observation" width="960" height="270" loading="lazy" decoding="async"></a><figcaption>Synchronized occupancy and panoramic depth observation</figcaption></figure>
+<!-- /feature-media:occupancy -->
 
 A compatible runtime supplies dense boolean grids in C order with axes `[x, y_up, z]`. These grid axes are not the Unreal world XYZ convention. Query the specification before feeding a model:[1][2]
 
@@ -108,6 +117,11 @@ The CPU viewer uses NumPy/OpenCV projection instead of ModernGL. `--no-display` 
 Both viewers follow camera location/yaw every frame unless `--origin-cm X Y Z` and/or `--yaw-degrees` override them. Their manual shared-memory readers implement Windows mappings and Linux `/dev/shm`; there is no TCP fallback in these viewers and no implemented macOS mapping path. Reduce extent or increase voxel size before requesting a large dense grid.[2][3]
 
 ## 3. Camera capture, transport, and recording
+
+<!-- feature-media:camera -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif" alt="Cine Camera manual focus demonstration" width="512" height="288" loading="lazy" decoding="async"></a><figcaption>Cine Camera manual focus demonstration</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif" alt="Cine Camera MQRC focus demonstration" width="512" height="288" loading="lazy" decoding="async"></a><figcaption>Cine Camera MQRC focus demonstration</figcaption></figure>
+<!-- /feature-media:camera -->
 
 Use the [capture transport reference](https://docs.unrealcv.org/en/latest/reference/unrealzoo_capture_transport.html) and [Python transport table](https://docs.unrealcv.org/en/latest/reference/python_client_shared_transport.html) for the full contract. Automatic transport selection belongs to the high-level API/version manager, not arbitrary raw `Client.request` strings.[4]
 
@@ -162,6 +176,11 @@ python example/new_features/record_feature_gif.py --source window --window-title
 
 ## 4. Drone appearance and 3D navigation
 
+<!-- feature-media:drone -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif" alt="Runtime drone mesh switching" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Runtime drone mesh switching</figcaption></figure>
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif" alt="Drone flight: avoidance, climbing, turning and descending" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Drone flight: avoidance, climbing, turning and descending</figcaption></figure>
+<!-- /feature-media:drone -->
+
 ### Change visuals without respawning the pawn
 
 ```bash
@@ -207,6 +226,10 @@ Before submitting the goal, inspect `nav_update_collision`: its JSON `ReturnValu
 
 ## 5. Character social animations
 
+<!-- feature-media:social -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/social_animation.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/social_animation.gif" alt="Runtime character social animations" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Runtime character social animations</figcaption></figure>
+<!-- /feature-media:social -->
+
 Use a compatible `BP_Character` and its cooked social-animation bundle—not the drone appearance system. Replace `<actor>` with the actual character instance:
 
 ```text
@@ -218,6 +241,10 @@ vbp <actor> set_social_anim SpeakOnPhone
 The input is the **case-sensitive suffix after `AM_`**: `AM_MakeJokes` becomes `MakeJokes`. Names such as `Selfy`, `DrinkCoffe`, and `DrinkCoffy` are intentional identifiers, not spelling to normalize. Unknown or uncooked names are errors; generic Blueprint dispatch does not prove that this actor implements the function or has the animation. Use the [complete upstream argument list](https://github.com/UnrealZoo/unrealzoo-gym/blob/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/example/new_features/README.md#5-character-social-animations) rather than inventing names.[1][2]
 
 ## 6. External 3DGS and PAK content
+
+<!-- feature-media:3dgs -->
+<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/3dgs_dynamic_load.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/3dgs_dynamic_load.gif" alt="External 3DGS environment loaded with a supported actor" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>External 3DGS environment loaded with a supported actor</figcaption></figure>
+<!-- /feature-media:3dgs -->
 
 Runtime loading consumes an **already imported and cooked** Gaussian-splat scene. It does not import raw PLY on each reset. Match the target UnrealZoo **engine version, platform, plugin build, and content dependencies** when cooking; the PAK tutorial's UE5.6 example is not a compatibility guarantee for a UE5.7 runtime.[1][2][6]
 

@@ -1,0 +1,494 @@
+{
+  "assets": 49,
+  "image_decodes": [
+    {
+      "path": "doc/figs/new_features/mujoco_microduck.gif",
+      "decoded_frames": 90,
+      "duration_ms": 9000
+    },
+    {
+      "path": "doc/figs/new_features/mujoco_go1_keyboard.gif",
+      "decoded_frames": 672,
+      "duration_ms": 44800
+    },
+    {
+      "path": "doc/figs/new_features/mujoco_go1_parkour.gif",
+      "decoded_frames": 401,
+      "duration_ms": 40100
+    },
+    {
+      "path": "doc/figs/new_features/mujoco_go1_parkour_third_person.gif",
+      "decoded_frames": 369,
+      "duration_ms": 24600
+    },
+    {
+      "path": "doc/figs/new_features/mujoco_go1_parkour_depth.gif",
+      "decoded_frames": 233,
+      "duration_ms": 15540
+    },
+    {
+      "path": "doc/figs/new_features/lidar_street_slam.gif",
+      "decoded_frames": 246,
+      "duration_ms": 30760
+    },
+    {
+      "path": "doc/figs/new_features/lidar_street_slam.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "doc/figs/new_features/perception/live_occupancy_panorama_depth.gif",
+      "decoded_frames": 85,
+      "duration_ms": 10630
+    },
+    {
+      "path": "doc/figs/new_features/cine-focus-mqrc-demo-v4.gif",
+      "decoded_frames": 70,
+      "duration_ms": 10000
+    },
+    {
+      "path": "doc/figs/new_features/cine-focus-mqrc-demo.gif",
+      "decoded_frames": 70,
+      "duration_ms": 10000
+    },
+    {
+      "path": "doc/figs/new_features/drone_mesh_switch.gif",
+      "decoded_frames": 398,
+      "duration_ms": 26540
+    },
+    {
+      "path": "doc/figs/new_features/drone_3d_navigation_v3.1.4.gif",
+      "decoded_frames": 230,
+      "duration_ms": 23600
+    },
+    {
+      "path": "doc/figs/new_features/social_animation.gif",
+      "decoded_frames": 213,
+      "duration_ms": 21300
+    },
+    {
+      "path": "doc/figs/new_features/3dgs_dynamic_load.gif",
+      "decoded_frames": 535,
+      "duration_ms": 35670
+    },
+    {
+      "path": "examples/complex_scene_navigation/MCP_Scene_Nav_1080x576.gif",
+      "decoded_frames": 100,
+      "duration_ms": 16000
+    },
+    {
+      "path": "examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/complex_scene_navigation/02_first_sakura_reached.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/complex_scene_navigation/03_second_sakura_close_range.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/complex_scene_navigation/04_detached_camera_front_framing.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/complex_scene_navigation/05_detached_camera_left_framing.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/complex_scene_navigation/06_detached_camera_right_framing.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/complex_scene_navigation/07_final_character_and_sakura.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/scene_caption/MCP_Scene_Caption_1080x576.gif",
+      "decoded_frames": 153,
+      "duration_ms": 18360
+    },
+    {
+      "path": "examples/scene_caption/north.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/scene_caption/east.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/scene_caption/south.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/scene_caption/west.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/scene_caption/up.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/scene_caption/down.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/change_character_appearance/MCP_set_app_1080x576.gif",
+      "decoded_frames": 169,
+      "duration_ms": 20280
+    },
+    {
+      "path": "examples/change_character_appearance/scene_capture_camera0_02361BD7497A7A2B.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/change_character_appearance/scene_capture_camera0_0AFAD5F74A646BBB.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/change_character_appearance/scene_capture_camera0_1770029B466F96B5.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/change_character_appearance/scene_capture_camera0_220DDDD84A4CE6B4.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/change_character_appearance/scene_capture_camera0_2666930E4792C594.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/change_character_appearance/scene_capture_camera0_288557AF4FE4C721.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/change_character_appearance/scene_capture_camera0_752B949D4BE1825E.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/change_character_appearance/scene_capture_camera0_91C39BDB47E3D6B2.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/change_character_appearance/scene_capture_camera0_BD21E84447B2618F.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/change_character_appearance/scene_capture_camera0_EDE9EA1E4A5D8B99.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "artifacts/runtime_mcp_scene_generation.gif",
+      "decoded_frames": 16,
+      "duration_ms": 2010
+    },
+    {
+      "path": "examples/scene_generation_demo/images/00_pre_generation_top_down.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/scene_generation_demo/images/01_top_down.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/scene_generation_demo/images/02_x_positive_down_45.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/scene_generation_demo/images/03_x_negative_down_45.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/scene_generation_demo/images/04_y_positive_down_45.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/scene_generation_demo/images/05_y_negative_down_45.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    },
+    {
+      "path": "examples/scene_generation_demo/images/06_hero_view.png",
+      "decoded_frames": 1,
+      "duration_ms": 0
+    }
+  ],
+  "remote_checks": [
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_microduck.gif",
+      "status": 200,
+      "content_length": "6784388"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_keyboard.gif",
+      "status": 200,
+      "content_length": "14245577"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif",
+      "status": 200,
+      "content_length": "2656633"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif",
+      "status": 200,
+      "content_length": "7673968"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif",
+      "status": 200,
+      "content_length": "2014346"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/lidar_street_slam.gif",
+      "status": 200,
+      "content_length": "3900020"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/lidar_street_slam.png",
+      "status": 200,
+      "content_length": "724112"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/perception/live_occupancy_panorama_depth.gif",
+      "status": 200,
+      "content_length": "7418949"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif",
+      "status": 200,
+      "content_length": "1500358"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif",
+      "status": 200,
+      "content_length": "1437866"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif",
+      "status": 200,
+      "content_length": "12884630"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif",
+      "status": 200,
+      "content_length": "22918152"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/social_animation.gif",
+      "status": 200,
+      "content_length": "8571358"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/3dgs_dynamic_load.gif",
+      "status": 200,
+      "content_length": "12553050"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/MCP_Scene_Nav_1080x576.gif",
+      "status": 200,
+      "content_length": "17504487"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png",
+      "status": 200,
+      "content_length": "459432"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/02_first_sakura_reached.png",
+      "status": 200,
+      "content_length": "474490"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/03_second_sakura_close_range.png",
+      "status": 200,
+      "content_length": "447857"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/04_detached_camera_front_framing.png",
+      "status": 200,
+      "content_length": "400851"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/05_detached_camera_left_framing.png",
+      "status": 200,
+      "content_length": "475219"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/06_detached_camera_right_framing.png",
+      "status": 200,
+      "content_length": "527744"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/07_final_character_and_sakura.png",
+      "status": 200,
+      "content_length": "553502"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/MCP_Scene_Caption_1080x576.gif",
+      "status": 200,
+      "content_length": "28608625"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/north.png",
+      "status": 200,
+      "content_length": "529523"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/east.png",
+      "status": 200,
+      "content_length": "540342"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/south.png",
+      "status": 200,
+      "content_length": "525507"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/west.png",
+      "status": 200,
+      "content_length": "532277"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/up.png",
+      "status": 200,
+      "content_length": "251120"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/down.png",
+      "status": 200,
+      "content_length": "419637"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/MCP_set_app_1080x576.gif",
+      "status": 200,
+      "content_length": "34700133"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_02361BD7497A7A2B.png",
+      "status": 200,
+      "content_length": "437900"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_0AFAD5F74A646BBB.png",
+      "status": 200,
+      "content_length": "436081"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_1770029B466F96B5.png",
+      "status": 200,
+      "content_length": "465728"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_220DDDD84A4CE6B4.png",
+      "status": 200,
+      "content_length": "435980"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_2666930E4792C594.png",
+      "status": 200,
+      "content_length": "434181"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_288557AF4FE4C721.png",
+      "status": 200,
+      "content_length": "434890"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_752B949D4BE1825E.png",
+      "status": 200,
+      "content_length": "434918"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_91C39BDB47E3D6B2.png",
+      "status": 200,
+      "content_length": "436508"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_BD21E84447B2618F.png",
+      "status": 200,
+      "content_length": "437232"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_EDE9EA1E4A5D8B99.png",
+      "status": 200,
+      "content_length": "436469"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif",
+      "status": 200,
+      "content_length": "1331499"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/00_pre_generation_top_down.png",
+      "status": 200,
+      "content_length": "1038749"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/01_top_down.png",
+      "status": 200,
+      "content_length": "1053521"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/02_x_positive_down_45.png",
+      "status": 200,
+      "content_length": "1103123"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/03_x_negative_down_45.png",
+      "status": 200,
+      "content_length": "1143424"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/04_y_positive_down_45.png",
+      "status": 200,
+      "content_length": "1164600"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/05_y_negative_down_45.png",
+      "status": 200,
+      "content_length": "1182833"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/06_hero_view.png",
+      "status": 200,
+      "content_length": "1144517"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.mp4",
+      "status": 200,
+      "content_length": "935106"
+    }
+  ],
+  "gif_frames_decoded": 4050,
+  "local_png_bytes": 19082267
+}
