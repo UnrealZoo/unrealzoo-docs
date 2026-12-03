@@ -26,11 +26,27 @@ python -c "import gym_unrealcv, unrealcv; print('gym_unrealcv OK; unrealcv', unr
 
 ## 2. 下载并配置二进制包
 
-| 二进制包 | 下载入口 | 适用场景 |
+请按本机操作系统选择 **UE5.7 完整包**（约 70 GB），搭配 `v3.1` 代码分支。下载前请核对下表中的平台与补丁版本。
+
+| 操作系统 | ModelScope · ZIP 下载 | Hugging Face · 文件页面 |
 | --- | --- | --- |
-| **当前 UE5.7 完整包**（约 70 GB） | [ModelScope](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE5/files) · [Hugging Face](https://huggingface.co/datasets/UnrealZoo/UnrealZoo_UE5) | 搭配 v3.1 分支使用新特性 |
-| 上一版 UE5.6 包 | [ModelScope](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE5/tree/master/UnrealZoo_UE5_6_v3.0.0) | 已有的 v3.0 工作流 |
-| 旧版 UE4/UE5 示例包 | [UE4 资源库](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE4/files) · [UE5 资源库](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE5/files) | 原 Notion 示例，需选择对应旧包 |
+| **Linux** | [UE5.7 · Linux · v3.1.5](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE5/resolve/master/UnrealZoo_UE5_7_v3.1.5/UnrealZoo_UE5_7_Linux_v3.1.5.zip) | [UE5.7 · Linux · v3.1.3](https://huggingface.co/datasets/UnrealZoo/UnrealZoo_UE5/blob/main/UnrealZoo_UE5_7_Linux_v3.1.3.zip) |
+| **Windows（Win64）** | [UE5.7 · Win64 · v3.1.5](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE5/resolve/master/UnrealZoo_UE5_7_v3.1.5/UnrealZoo_UE5_7_Win64_v3.1.5.zip) | [UE5.7 · Win64 · v3.1.3](https://huggingface.co/datasets/UnrealZoo/UnrealZoo_UE5/blob/main/UnrealZoo_UE5_7_Win64_v3.1.3.zip) |
+| **macOS** | [UE5.7 · Mac · v3.1.1](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE5/resolve/master/UnrealZoo_UE5_7_v3.1.1/UnrealZoo_UE5_7_Mac_v3.1.1.zip) | 暂未发布 UE5.7 macOS 包，请使用 ModelScope。 |
+
+!!! note "下载时核对具体版本，不要把两个渠道视为完全同步"
+    当前两个渠道的补丁版本不同，已在链接中标明。macOS 的 UE5.7 包已在 ModelScope 上架，但 [Hugging Face UE5 文件列表](https://huggingface.co/datasets/UnrealZoo/UnrealZoo_UE5/tree/main)中尚无对应包。UE4 Mac 示例包**不能替代**当前 UE5.7 工作流所需的二进制包。
+
+??? note "上一版与旧版示例下载"
+    已有 `v3.0` 工作流可继续使用[上一版 UE5.6 包](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE5/tree/master/UnrealZoo_UE5_6_v3.0.0)。下列 **UE4 示例包仅用于旧版 Notion 教程**，不适用于本页当前 `v3.1` / UE5.7 启动步骤：
+
+    | 操作系统 | ModelScope · ZIP 下载 | Hugging Face · 文件页面 |
+    | --- | --- | --- |
+    | Linux | [UE4 · Linux · 0527_25](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE4/resolve/master/UE4_ExampleScene_Linux_0527_25.zip) | [UE4 · Linux · 0527_25](https://huggingface.co/datasets/UnrealZoo/UnrealZoo_UE4/blob/main/UE4_ExampleScene_Linux_0527_25.zip) |
+    | Windows | [UE4 · Win · 0422_25](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE4/resolve/master/UE4_ExampleScene_Win_0422_25.zip) | [UE4 · Win · 0422_25](https://huggingface.co/datasets/UnrealZoo/UnrealZoo_UE4/blob/main/UE4_ExampleScene_Win_0422_25.zip) |
+    | macOS | [UE4 · Mac](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE4/resolve/master/UE4_ExampleScene_Mac.zip) | [UE4 · Mac](https://huggingface.co/datasets/UnrealZoo/UnrealZoo_UE4/blob/main/UE4_ExampleScene_Mac.zip) |
+
+    其他历史构建可在 [UE4 资源库](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE4/files)或 [UE5 资源库](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE5/files)中查找，请与对应教程的版本匹配。
 
 请额外预留解压空间，并确认所选包支持本机操作系统。解压后，将 `UnrealEnv` 设置为包含二进制包的目录。
 
