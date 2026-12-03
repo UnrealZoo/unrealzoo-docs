@@ -1,16 +1,22 @@
 # UnrealCV+
 
+## Verified command contract
+
+Checked against UnrealZoo-Gym `v3.1` and UnrealCV client `1.3.2` / default source branch `5.2`. The served [latest open-source command reference](https://docs.unrealcv.org/en/latest/reference/commands.html) and [UnrealCV Dev for UnrealZoo](https://docs.unrealcv.org/en/latest/unrealcv_plus/overview.html) are separate contracts; the latter is development-only unless a command is also in the former. Neither installing a client nor using a newer Python method upgrades a packaged server. Latest served docs can differ from the default Git branch.
+
+
+
 > 📌 Usage guidance of UnrealCV+.
 
 UnrealCV+ is built upon UnrealCV and aims to help researchers build and use virtual worlds based on Unreal Engine (UE4/UE5). It extends the Unreal Engine project with a plugin by providing:
 
 1. A set of commands to interact with the virtual world.
 1. Communication between the UE environment and an external program, such as Python.
-UnrealCV+ can be used in two ways:
+Choose the integration route by the capabilities you need:
 
-  - The first one is using a compiled game binary with UnrealCV+ embedded. This is as simple as running a game, no knowledge of Unreal Engine is required. 
-  - The second is installing the UnrealCV+ plugin to Unreal Engine  (UE4/UE5) and using the editor of UE to build a new virtual world.
-# 📦 Install UnrealCV Client
+- **Use UnrealZoo features:** run an UnrealZoo binary with the required server capabilities and connect through the Python client.
+- **Build your own Unreal project:** follow the [open-source UnrealCV plugin installation guide](https://docs.unrealcv.org/en/latest/plugin/install.html). UnrealZoo development extensions are **not a second public plugin distribution** and are not automatically included with the core plugin. Check the actual server inventory before using them.
+## 📦 Install UnrealCV Client
 
 
 We recommend you use Anaconda to install and manage your Python environment. CV2 is used for image processing, like extracting object masks and bounding boxes. Matplotlib is used for visualization.
@@ -18,46 +24,51 @@ We recommend you use Anaconda to install and manage your Python environment. CV2
 Run the command in terminal to install UnrealCV+ client: 
 
 ```bash
-pip install 'unrealcv>=1.2.0'
+python -m pip install 'unrealcv==1.3.2'
 ```
 
-Note: UnrealCV client versions 1.1.7 and earlier do not support UnrealCV+ APIs.
+For Gym, prefer `python -m pip install -e .` in the `v3.1` gym checkout: its `pyproject.toml` pins `unrealcv==1.3.2` and `gym==0.10.9`, with Python >=3.9. Standalone installation above installs the client only, not the UE plugin or scene binaries.
 
-# 🐍 Python APIs
+## 🐍 Python APIs
 
 
-# Launch the UE Binary
+### Launch the UE Binary
 
 ```python
 from unrealcv.launcher import RunUnreal
 
+# Replace with the executable path relative to $UnrealEnv and a packaged map.
+env_bin = 'YOUR_PACKAGE/PROJECT/Binaries/Linux/PROJECT'
+env_map = None  # None uses the packaged default map
 ue_binary = RunUnreal(ENV_BIN=env_bin, ENV_MAP=env_map)
 
- env_ip, env_port = ue_binary.start(args.use_docker, parse_resolution(args.resolution), args.display, args.use_opengl, args.offscreen, args.nullrhi, str(args.gpu_id))
+env_ip, env_port = ue_binary.start(
+    docker=False, resolution=(640, 480), offscreen=False, gpu_id=None
+)
 ```
 
-## Connect to UE Environment
+### Connect to UE Environment
 
 ```python
 from unrealcv.api import UnrealCv_API
 
 # connect to the launched UE environment
 # mode: 'tcp' or 'unix', 'unix' is only for local machine in Linux
-unrealcv = UnrealCv_API(port=9000, ip='127.0.0.1', resolution=(640,480), 'tcp')
+unrealcv = UnrealCv_API(port=9000, ip='127.0.0.1', resolution=(640, 480), mode='tcp')
 
 # examples of calling functions by Python APIs
 # get the number of cameras
 print(unrealcv.get_camera_num())
 
 # get a color image
-img = unrealcv.get_image(cam_id=0, mode='lit', show=True)
+img = unrealcv.get_image(cam_id=0, viewmode='lit', mode='bmp', show=True)
 
 # disconnect to UE environment
 unrealcv.client.disconnect()
 ```
 
 
-# 🆕 Improvement in UnrealCV+
+## 🆕 Improvement in UnrealCV+
 
 > 📌 We have enhanced the FPS (frames per second) in multi-agent settings and image rendering by incorporating parallel processes into the UnrealCV Server. Note that FPS can be further improved by reducing the image resolution, lowering the rendering quality, and decreasing the number of agents in the environment.
 
@@ -70,7 +81,7 @@ We enhanced the overall image rendering speed by up to 120%.
 | <video controls loop muted playsinline preload="none" title="UnrealCV" poster="../assets/ucvplus_color_old.jpg" src="../assets/ucvplus_color_old.mp4" style="max-width:100%;border-radius:6px"></video> | <video controls loop muted playsinline preload="none" title="UnrealCV+" poster="../assets/ucvplus_color_new.jpg" src="../assets/ucvplus_color_new.mp4" style="max-width:100%;border-radius:6px"></video> |
 | <video controls loop muted playsinline preload="none" title="UnrealCV" poster="../assets/ucvplus_color_old_labeled.jpg" src="../assets/ucvplus_color_old_labeled.mp4" style="max-width:100%;border-radius:6px"></video> | <video controls loop muted playsinline preload="none" title="UnrealCV+" poster="../assets/ucvplus_color_new_labeled.jpg" src="../assets/ucvplus_color_new_labeled.mp4" style="max-width:100%;border-radius:6px"></video> |
 
-## Multi-agent Interaction Speed (UnrealCV vs. UnrealCV+)
+### Multi-agent Interaction Speed (UnrealCV vs. UnrealCV+)
 
 Improving FPS in multi-agent settings can effectively enhance the training and inference of vision-based multi-agent models.
 
@@ -81,18 +92,33 @@ Improving FPS in multi-agent settings can effectively enhance the training and i
 
 ---
 
-# 🆕 Features in UnrealCV+
+## 🆕 Features in UnrealCV+
 
-The examples below use the high-level Python wrapper UnrealCv_API.
+These optional examples use `UnrealCvPlusAPI`, a subclass of the base `UnrealCv_API`. In client 1.3.2, PAK, panoramic, recording and annotation methods live on `UnrealCvPlusAPI`, not on the base API or socket `Client`. `spawn_object_from_path()` remains on the base API but still needs an extended server command. A Python method does **not** prove runtime support. Run the capability check below before each workflow.
 
-Using unrealcv.Client(...) here would be incorrect, because the UnrealCV+ convenience methods such as mount_pak(), capture_panoramic(), start_simple_recording(), spawn_object_from_path(), and annotate_world() are implemented on UnrealCv_API, not on the low-level socket Client.
 
-## Common Setup
+
+Authoritative feature references: [command inventory](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/commands.html), [PAK](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/pak-commands.html), [panoramic](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/panoramic-camera.html), [recording](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/video-recording-pipeline.html), [spawning](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/object-spawning-from-path.html), [annotation](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/annotation-system.html). Retained performance videos are historical demonstrations, not a guarantee for every build.
+
+The linked upstream feature pages still contain some legacy `Client` convenience-method snippets. For the pinned 1.3.2 client, follow the source-checked `UnrealCvPlusAPI` examples here; do not copy those legacy wrapper names verbatim.
+
+### Common Setup
+
+Run this setup first; later examples reuse `require_commands`. Paths are on the **UE server machine**, not automatically on the Python client. Replace camera IDs, actor names, asset paths and output directories with values from your package; create writable output directories first. Use TCP by default; Unix mode is a local Linux compatibility path, not WebSocket.
 
 ```python
-from unrealcv import UnrealCv_API
+from unrealcv import UnrealCvPlusAPI
 
-api = UnrealCv_API(
+def require_commands(api, required):
+    response = api.client.request('vget /unrealcv/commands')
+    if not isinstance(response, str) or response.lower().startswith('error'):
+        raise RuntimeError('Server cannot report command templates; check its build/help')
+    templates = set(response.splitlines())
+    missing = set(required) - templates
+    if missing:
+        raise RuntimeError(f'Unsupported server command templates: {sorted(missing)}')
+
+api = UnrealCvPlusAPI(
     port=9000,
     ip='127.0.0.1',
     resolution=(640, 480),
@@ -101,11 +127,11 @@ api = UnrealCv_API(
 
 ---
 
-## PAK Mounting
+### PAK Mounting
 
 The PAK mounting system allows you to load additional content at runtime without rebuilding the project. This is useful for dynamically extending your scene with external assets.
 
-### Usage
+#### Usage
 
 The PAK system supports:
 
@@ -113,12 +139,14 @@ The PAK system supports:
 - Listing mounted PAKs and checking mount status
 - Enumerating files and assets within PAKs
 - Scanning and registering assets for use
-### Example
+#### Example
 
 ```python
-from unrealcv import UnrealCv_API
+from unrealcv import UnrealCvPlusAPI
 
-api = UnrealCv_API(port=9000, ip='127.0.0.1', resolution=(640, 480))
+api = UnrealCvPlusAPI(port=9000, ip='127.0.0.1', resolution=(640, 480))
+
+require_commands(api, ['vset /pak/mount [str] [uint]', 'vget /pak/ismounted [str]', 'vget /pak/mounted', 'vget /pak/files [str]', 'vget /pak/assets_in_pak [str]', 'vset /pak/scan [str] [uint]', 'vget /pak/load [str]', 'vset /pak/register [str] [str]', 'vset /pak/unmount [str]'])
 
 pak_path = 'C:/Content/ExtraAssets.pak'
 
@@ -158,28 +186,34 @@ api.unmount_pak(pak_path)
 
 ---
 
-## Panoramic Camera
+### Panoramic Camera
 
 Panoramic camera capture generates 360-degree equirectangular images from a point in your scene, useful for VR previews and virtual tours.
 
 ![](assets/b6761932f19a.jpg)
 
-### Usage
+#### Usage
 
 - Configure per-camera cube map resolution for quality control
 - Capture panoramic images directly to file
 - Optionally specify output dimensions
 It is recommended to use a value of 2^n for resolution and output width and height; otherwise, cracks may appear during image stitching.
 
-### Example
+#### Example
 
 ```python
-from unrealcv import UnrealCv_API
+from unrealcv import UnrealCvPlusAPI
 
-api = UnrealCv_API(port=9000, ip='127.0.0.1', resolution=(640, 480))
+api = UnrealCvPlusAPI(port=9000, ip='127.0.0.1', resolution=(640, 480))
 
 # Use a valid camera identifier.
 # Legacy numeric camera ids like 0 also work in many cases.
+require_commands(api, [
+    'vset /camera/[camera_id]/panoramic/resolution [uint]',
+    'vget /camera/[camera_id]/panoramic [str]',
+    'vget /camera/[camera_id]/panoramic [str] [uint] [uint]',
+])
+
 cam_id = 0
 
 # Set panoramic camera resolution (cube map face resolution)
@@ -200,34 +234,36 @@ api.capture_panoramic(cam_id, 'C:/captures/panoramic.exr')
 
 ---
 
-## Video Recording Pipeline
+### Video Recording Pipeline
 
 The C++ video recording pipeline provides high-performance capture with configurable settings for large-scale generation workflows. Frame rate is dynamically controlled based on in-game time dilation.
 
 ![](assets/81d43ff3deef.jpg)
 
-### Usage
+#### Usage
 
 - start_simple_recording(): Start recording with output path, FPS, duration, and channels
 - stop_recording(): Stop an active recording
 - is_recording(): Check if a camera is currently recording
 - Global settings for movie-quality rendering, viewport capture, warmup frames, and tick intervals
-### Example
+#### Example
 
 ```python
 import time
-from unrealcv import UnrealCv_API
+from unrealcv import UnrealCvPlusAPI
 
 # Use your port num (9000 in default), check with 'vget /unrealcv/status' in the console
-api = UnrealCv_API(port=9000, ip='127.0.0.1', resolution=(640, 480))
+api = UnrealCvPlusAPI(port=9000, ip='127.0.0.1', resolution=(640, 480))
 
+
+require_commands(api, ['vset /captureactor/[camera_id]/record [str] [uint] [float] [str]', 'vget /captureactor/[camera_id]/is_recording'])
 
 cam_id = 0  # id 0 is your main viewport
 
 # Configure global recording settings
 # api.set_use_movie_quality_rendering(False)  # not funcional in v3.0
 # api.set_record_via_viewport(False)          # not funcional in v3.0
-api.set_warmup_frames(10)
+# Warmup controls vary by build; consult the linked recording reference.
 
 # Start recording a 5-second clip at 30 FPS
 # Record options can be: 'lit', 'mask', 'depth', 'normal', 'flow', etc.
@@ -256,20 +292,23 @@ print('Recording completed!')
 
 ---
 
-## Object Spawning from Path
+### Object Spawning from Path
 
 Spawn assets directly using full asset paths, which is more convenient for runtime content loading than class-based spawning.
 
-### Usage
+#### Usage
 
 - spawn_object_from_path(): Spawn from full asset path with optional auto-annotation
 - set_new_obj(): Still works for class-based spawning and can auto-retry on path-like input
-### Example
+#### Example
 
 ```python
-from unrealcv import UnrealCv_API
+from unrealcv import UnrealCvPlusAPI
 
-api = UnrealCv_API(port=9000, ip='127.0.0.1', resolution=(640, 480))
+api = UnrealCvPlusAPI(port=9000, ip='127.0.0.1', resolution=(640, 480))
+
+require_commands(api, ['vset /objects/spawn_from_path [str] [str]',
+                       'vset /objects/spawn_from_path_wo_annotation [str] [str]'])
 
 # Spawn an object from its full asset path
 # Format: /Game/Path/To/Asset.AssetName
@@ -290,22 +329,24 @@ api.set_new_obj('/Game/Props/Table.Table', 'MyTable')
 
 ---
 
-## Annotation System
+### Annotation System
 
 The annotation system provides scene labeling for semantic segmentation and object detection training workflows.
 
-### Usage
+#### Usage
 
 - annotate_object(): Label a single actor
 - annotate_world(): Annotate all actors in the scene
 - clear_world_annotation(): Remove all annotations
 - Cache management for performance optimization
-### Example
+#### Example
 
 ```python
-from unrealcv import UnrealCv_API
+from unrealcv import UnrealCvPlusAPI
 
-api = UnrealCv_API(port=9000, ip='127.0.0.1', resolution=(640, 480))
+api = UnrealCvPlusAPI(port=9000, ip='127.0.0.1', resolution=(640, 480))
+
+require_commands(api, ['vset /annotation/object/[str]', 'vset /annotation/world', 'vset /annotation/world/clear', 'vset /annotation/cache/enable [uint]', 'vset /annotation/cache/clear'])
 
 # Annotate a specific actor by name
 api.annotate_object('Chair_01')

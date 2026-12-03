@@ -14,22 +14,26 @@ cd "$(dirname "$0")/.."
 PY=python3
 ASSETS_EN=docs/en/assets
 ASSETS_ZH=docs/zh/assets
+ASSETS_ARCHIVE=docs/en/notion/assets
 
-echo "==> [1/3] 媒体完整性关卡"
-$PY tools/verify_media.py --asset-dir "$ASSETS_EN" --asset-dir "$ASSETS_ZH"
+echo "==> [1/4] 媒体完整性关卡"
+$PY tools/verify_media.py --asset-dir "$ASSETS_EN" --asset-dir "$ASSETS_ZH" --asset-dir "$ASSETS_ARCHIVE"
 
 if [ "${1:-}" = "--check-only" ]; then
   echo "==> 只校验模式，跳过构建"
   exit 0
 fi
 
-echo "==> [2/3] 构建静态站点"
+echo "==> [2/4] 构建静态站点"
 $PY -m mkdocs build
 
-echo "==> [3/3] 构建后资源引用自检"
+echo "==> [3/4] 构建后资源引用自检"
 $PY tools/check_asset_refs.py || {
   echo "!! 构建产物存在失效资源引用，构建视为失败" >&2
   exit 1
 }
+
+echo "==> [4/4] 页面链接、锚点与标题自检"
+$PY tools/check_site.py
 
 echo "==> OK：媒体关卡通过，站点已构建到 site/"

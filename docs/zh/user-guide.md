@@ -1,8 +1,10 @@
-# UnrealZoo 用户指南 (v3.0)
+# UnrealZoo 用户指南
 
-**版本**: v3.0-stage  
+> 执行示例已按 gym `v3.1` 源码静态核对。使用 Python >=3.9，并从该分支安装；依赖固定为 `gym==0.10.9`、`unrealcv==1.3.2`。地图 JSON 应匹配下载的二进制包；源码存在平台字段不代表每个平台都有已发布的二进制。下方 v3.0 配置示例是历史迁移说明，不是当前包清单。本次未验证实际仿真执行。另见[快速开始](getting-started.md)、[版本兼容](version-compatibility.md)、[当前示例索引](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/README.md)及 [UnrealCV 运行时能力检查](unrealcv.md)。
+
+**历史版本**: v3.0-stage
 **最后更新**: 2026-04-15  
-**代码参考**: [CHANGELOG.md](CHANGELOG.md)
+**代码参考**: [CHANGELOG.md](changelog.md)
 
 ---
 
@@ -42,9 +44,9 @@ export UnrealEnv=/your/path/to/UnrealEnv
 ### 2.2 安装项目
 
 ```bash
-git clone https://github.com/UnrealZoo/unrealzoo-gym.git
+git clone --branch v3.1 https://github.com/UnrealZoo/unrealzoo-gym.git
 cd unrealzoo-gym
-pip install -e .
+python -m pip install -e .
 ```
 
 ### 2.3 运行 Baseline
@@ -79,8 +81,8 @@ python example/navigation/keyboard/navigation_keyboard_human.py \
 
 | 平台 | 下载链接 |
 |----------|---------------|
-| ModelScope | [待添加] |
-| 百度网盘 | [待添加] |
+| ModelScope | [版本与包兼容性](version-compatibility.md) |
+| 百度网盘 | 可用下载镜像见[快速开始](getting-started.md) |
 
 下载后解压到本地路径，例如 `/media/wuk/T9/UnrealEnv/`。
 
@@ -125,8 +127,8 @@ Unreal{Task}-{MapName}-{ActionType}{ObservationType}-v{reset}
 | `reset` | v0-v6 | 重置变体，**默认 v0** |
 
 > ⚠️ **关于 reset 字段的说明**：
-> - 仅 `FlexibleRoom` 支持 `v1-v6`（随机化背景与障碍物）
-> - 其他地图统一使用 `v0`
+> - 源码为任务地图注册 `v0-v6`，但注册不代表增强功能可用。
+> - `RandomPopulationWrapper` 为 `FlexibleRoom` 和 `track_train` 配置增强列表；其他地图除非核实所需资源，否则优先用 `v0`。
 
 ---
 
@@ -200,8 +202,8 @@ python example/multi_agent/HeterogeneousCooperation/Aerial-Ground-Cooperative.py
 |-----|----------|-------------|
 | `I` | 前进 | 朝面向方向移动 |
 | `K` | 后退 | 朝后方移动 |
-| `J` | 左移 | 向左平移 |
-| `L` | 右移 | 向右平移 |
+| `J` | 左移 | 左转 |
+| `L` | 右移 | 右转 |
 | `↑`（上箭头） | 抬头 | 增大俯仰角 |
 | `↓`（下箭头） | 低头 | 减小俯仰角 |
 
@@ -222,13 +224,10 @@ python example/multi_agent/HeterogeneousCooperation/Aerial-Ground-Cooperative.py
 交互动作通过 `animation_dict` 映射到 API。可在代码中自定义按键：
 
 ```python
-# 示例：修改 navigation_keyboard_human.py 中的按键映射
-if event.key == pygame.K_f:  # 原 F 键开门
-    action['animation'] = 'open_door'
-
-# 改为 X 键开门
-if event.key == pygame.K_x:
-    action['animation'] = 'open_door'
+# navigation_keyboard_human.py uses pynput + key_state, not pygame.
+# Add 'x': False to key_state, then replace its F branch in get_key_action():
+if key_state['x']:
+    action[2] = 3  # index of open_door in the configured animation_action list
 ```
 
 可用的 `animation` 动作名称：
@@ -241,7 +240,7 @@ if event.key == pygame.K_x:
 - `'liedown'` → 躺下
 - `'drop'` → 丢弃
 
-完整映射定义见：`gym_unrealcv/envs/agent/character.py`，`animation_dict`
+完整映射定义见：[`gym_unrealcv/envs/agent/character.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/gym_unrealcv/envs/agent/character.py)，`animation_dict`
 
 ### 5.2 无人机导航（连续动作）
 
@@ -268,6 +267,8 @@ Wrapper 用于**在不修改环境源码的情况下动态调整环境行为**�
 
 ### 6.1 ConfigUEWrapper — 启动参数配置
 
+`nullrhi=True` 会关闭渲染，不能验证图像观测；`offscreen=True` 仍需可用的渲染后端。画质及 Lumen 效果依赖实际引擎包与相机指令；wrapper 接收参数不代表后端支持。
+
 控制 Unreal 二进制的启动方式。
 
 ```python
@@ -284,7 +285,7 @@ env = configUE.ConfigUEWrapper(
     render_quality=7,         # 渲染质量 0-7（7 为最高）
     use_lumen=False,          # 是否启用 Lumen 全局光照
     sleep_time=5,             # 启动后等待时间（秒）
-    comm_mode='tcp'           # 通信模式：'tcp' / 'websocket'
+    comm_mode='tcp'           # 通信模式：'tcp' / 'unix'
 )
 ```
 
@@ -305,7 +306,7 @@ from gym_unrealcv.envs.wrappers import augmentation
 # 固定 4 个智能体
 env = augmentation.RandomPopulationWrapper(env, 4, 4, random_target=False)
 
-# 每个 episode 随机 5-10 个智能体
+# 每个 episode 随机 5-9 个智能体（num_max 为排除上界）
 env = augmentation.RandomPopulationWrapper(env, 5, 10, random_target=False)
 ```
 
@@ -324,7 +325,7 @@ env = time_dilation.TimeDilationWrapper(env, reference_fps=30, update_steps=60)
 
 **典型场景**：与外部系统同步，或加速/减速仿真。
 
-> **完整 Wrapper API**：见 `doc/wrapper.md`
+> **完整 Wrapper API**：见 [`doc/wrapper.md`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/wrapper.md)
 
 ---
 
@@ -457,10 +458,10 @@ obs = env.reset()
 
 | 文档 | 内容 |
 |----------|---------|
-| `example/README.md` | 完整 demo 索引 |
-| `doc/wrapper.md` | 所有 Wrapper API |
-| `doc/addEnv.md` | 添加自定义环境 |
-| `CHANGELOG.md` | 版本变更日志 |
+| [`example/README.md`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/README.md) | 完整 demo 索引 |
+| [`doc/wrapper.md`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/wrapper.md) | 所有 Wrapper API |
+| [`doc/addEnv.md`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/addEnv.md) | 添加自定义环境 |
+| [`CHANGELOG.md`](changelog.md) | 版本变更日志 |
 
 ---
 
@@ -506,4 +507,4 @@ obs = env.reset()
 ]
 ```
 
-完整模板定义参考：`generate_env_config.py`
+完整模板定义参考：[`generate_env_config.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/generate_env_config.py)

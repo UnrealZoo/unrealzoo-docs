@@ -1,110 +1,93 @@
 # 快速开始
 
-## 下载 UE 二进制文件
+先跑通一个可由 Python 控制的 UnrealZoo 环境，再根据研究任务选择后续指南。
 
-### 下载示例二进制文件
+!!! tip "代码分支与二进制包必须匹配"
+    新用户建议采用下方的 **v3.1 代码 + UE5.7 完整包** 路径。原 Notion 中的 UE4/UE5 示例保留在[旧版 Notion 示例](#legacy-demo-packages)中。不要混用旧示例的脚本、地图名与新版本二进制包；详见[版本兼容](version-compatibility.md)。
 
-> 📌 提供轻量级二进制文件供下载体验。
+## 1. 安装 Python 接口
 
-UE4 示例包含 6 个地图（<3GB）：
-
-UE5 示例包含 4 个地图（约 10GB）：
-
-> 📌 全局光照和光线追踪默认开启。
-
-### 下载完整版二进制文件（需要超过 60GB 存储空间）
-
-## 安装 UnrealCV+ 客户端
+需要 Git、Python 3.9+ 和适用于本机操作系统的二进制包。上游快速开始推荐使用 Conda；目前新特性示例主要在 Windows 上验证。项目支持多个平台，不代表每个包都提供所有平台的构建。
 
 ```bash
-pip install unrealcv
-```
-
-## 安装 UnrealZoo-Gym
-
-从以下地址下载 unrealzoo-gym 仓库：
-
-https://github.com/UnrealZoo/unrealzoo-gym
-
-```bash
-git clone https://github.com/UnrealZoo/unrealzoo-gym.git
+git clone --branch v3.1 https://github.com/UnrealZoo/unrealzoo-gym.git
 cd unrealzoo-gym
-pip install -e 
+conda create -n unrealzoo python=3.9 -y
+conda activate unrealzoo
+python -m pip install --upgrade pip
+python -m pip install -e .
 ```
 
-将下载的二进制文件移动到 UnrealEnv 文件夹（二进制文件默认存放位置），文件夹结构如下：
+当前 `v3.1` 项目固定依赖 **OpenAI Gym 0.10.9** 和 **UnrealCV 1.3.2**，使用 Gym 的四返回值 `step()` 接口，而非 Gymnasium 接口。可编辑安装会同时安装该客户端；请勿在未核对兼容性时单独升级。在同一环境中验证两个包都可导入：
 
-```markdown
-gym-unrealcv/
-├── docs/                  
-├── example/                
-├── gym_unrealcv/              
-│   ├── envs/    
-│   |   |——agent/     
-|   |   |——UnrealEnv/                    # 二进制文件默认位置
-|   |   |  |——Collection_WinNoEditor/    # 二进制文件夹
-|   |   |——setting/
-|   |   |  |——env_config/                # 环境配置 json 文件位置  
-...
-generate_env_config.py                   # 生成环境配置 json 文件
-...
+```bash
+python -c "import gym_unrealcv, unrealcv; print('gym_unrealcv OK; unrealcv', unrealcv.__version__)"
 ```
 
-## 运行示例代码
+## 2. 下载并配置二进制包
 
-> 📌 示例二进制文件中可用的 Env_Name：
+| 二进制包 | 下载入口 | 适用场景 |
+| --- | --- | --- |
+| **当前 UE5.7 完整包**（约 70 GB） | [ModelScope](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE5/files) · [Hugging Face](https://huggingface.co/datasets/UnrealZoo/UnrealZoo_UE5) | 搭配 v3.1 分支使用新特性 |
+| 上一版 UE5.6 包 | [ModelScope](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE5/tree/master/UnrealZoo_UE5_6_v3.0.0) | 已有的 v3.0 工作流 |
+| 旧版 UE4/UE5 示例包 | [UE4 资源库](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE4/files) · [UE5 资源库](https://modelscope.cn/datasets/UnrealZoo/UnrealZoo-UE5/files) | 原 Notion 示例，需选择对应旧包 |
 
-| UE4 | UE5 |
+请额外预留解压空间，并确认所选包支持本机操作系统。解压后，将 `UnrealEnv` 设置为包含二进制包的目录。
+
+=== "Linux / macOS"
+
+    ```bash
+    export UnrealEnv=/path/to/UnrealEnv
+    ```
+
+=== "Windows CMD"
+
+    ```cmd
+    set "UnrealEnv=D:\path\to\UnrealEnv"
+    ```
+
+=== "Windows PowerShell"
+
+    ```powershell
+    $env:UnrealEnv = "D:\path\to\UnrealEnv"
+    ```
+
+在**稍后运行示例的同一个终端**中检查路径：
+
+```bash
+python -c "import os; p=os.environ.get('UnrealEnv'); assert p and os.path.isdir(p), f'Invalid UnrealEnv: {p}'; print('UnrealEnv:', p)"
+```
+
+## 3. 启动第一个环境
+
+在 `unrealzoo-gym` 仓库根目录执行当前版本的键盘导航示例：
+
+```bash
+python example/navigation/keyboard/navigation_keyboard_human.py -e UnrealNavigation-SuburbNeighborhood_Day-MixedColor-v0
+```
+
+**预期结果：**脚本启动已配置的二进制包，并打开导航环境。步骤依据[上游快速开始](https://github.com/UnrealZoo/unrealzoo-gym/tree/v3.1#-quick-start)整理；运行模拟器需要具备图形能力的机器和已下载的二进制包。
+
+!!! note "区分自动启动与手动连接"
+    标准 Gym 示例会自动启动配置好的二进制包；Go1 及部分录制、运行时工具则要求先手动启动二进制包或 Editor，再由脚本连接。若鼠标光标被游戏捕获，按 Tab 上方的反引号键释放。
+
+## 4. 按任务继续阅读
+
+- **理解观测和动作：**[Gym 接口](gym-interface.md)、[UnrealCV+](unrealcv.md)。
+- **挑选场景：**[场景画廊](scene-gallery.md)、[环境列表](environment-list.md)、[环境命名规范](environment-naming-convention.md)。
+- **控制实体与环境：**[可操控对象](playable-entities.md)、[导航系统](navigation-system.md)、[天气系统](weather-system.md)。
+- **搭建实验：**[主动视觉追踪](active-visual-tracking.md)、[VLM 智能体](vlm-agent.md)、[人类演示](human-demonstration.md)。
+
+## 首次运行排错
+
+| 现象 | 优先检查 |
 | --- | --- |
-| track_train | Map_ChemicalPlant_1 |
-| Greek_Island | Old_Town |
-| ContainerYard_Day | MiddleEast |
-| ContainerYard_Night | Demo_Roof |
-| SuburbNeighborhood_Day |  |
-| SuburbNeighborhood_Night |  |
+| `ModuleNotFoundError` | 激活安装时使用的环境，用同一解释器的 `python -m pip` 安装。 |
+| 找不到示例脚本 | 从仓库根目录运行，并确认脚本存在于当前分支；下方旧版脚本不适用于所有新分支。 |
+| `UnrealEnv` 无效或找不到二进制包 | 执行上方路径检查，核对解压层级、平台与包版本。 |
+| 环境名不存在或功能不可用 | 核对代码、二进制包、任务注册与地图名，参见[版本兼容](version-compatibility.md)。 |
+| 连接失败 | 检查示例是否要求手动启动，以及是否有其他会话占用相同端口，参见[用户指南](user-guide.md)。 |
 
-### 1. 运行随机智能体
+## 旧版 Notion 示例 {#legacy-demo-packages}
 
-```bash
-python ./example/random_agent_multi.py -e UnrealTrack-track_train-ContinuousColor-v0
-```
-
-> 📌 如果游戏启动后鼠标光标消失，请按 `（Tab 键上方的按键）将鼠标光标从游戏中释放。
-
-### 2. 运行基于规则的跟踪智能体
-
-```bash
-python ./example/tracking_demo.py -e UnrealTrack-Greek_Island-ContinuousColor-v0
-```
-
-### 3. 运行键盘智能体
-
-a. 控制跟踪智能体：
-
-```bash
-python ./example/keyboard_agent.py -e UnrealTrack-Old_Town-MixedColor-v0
-```
-
-> 📌 使用 "I"、"J"、"K" 和 "L" 键控制人类跟踪者，逐步紧跟目标人物。
-
-b. 控制导航智能体：
-
-```bash
-python ./example/keyboard_agent.py -e UnrealNavigation-Demo_Roof-MixedColor-v0
-```
-
-> 📌 使用 "I"、"J"、"K" 和 "L" 键控制智能体移动。
-
-空格（␣）：跳跃。
-
-上箭头（⬆️）：向上看。
-
-下箭头（⬇️）：向下看。
-
-（双击"跳跃"将触发智能体攀爬）
-
-> 📌 探索所有场景
-
-查看所有可用环境？访问场景画廊，浏览 100+ 高度逼真场景，按类别筛选，为研究找到合适的环境。
-
-💡 提示：场景画廊中可找到完整的环境名称列表及其支持的任务。每个环境都有一个遵循命名规范的唯一 ID（详见环境命名规范）。
+原 Notion 的 UE4/UE5 示例地图清单、截图、目录结构与历史命令，完整保留在[原始入门文档存档](notion/91c9ba4a-8b78-4db5-8f6f-c9920d1bc779.md)中。这些内容描述旧版发布，**不是当前推荐的执行路径**；使用当前代码分支时，请采用上方安装与启动流程。

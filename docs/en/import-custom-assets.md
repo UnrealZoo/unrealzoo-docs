@@ -1,8 +1,10 @@
 # Import Custom Assets
 
+> **Package-specific workflow:** the UE5.6/v3.0 paths below are historical examples, not universal current paths. Cook for the same UE version and platform as your binary; see [compatibility](version-compatibility.md). Auto-mount/scan depends on the packaged build, not the Python client. Use `UnrealCvPlusAPI` and exact `/pak/` template checks for explicit runtime mounting; see [UnrealCV](unrealcv.md) and the [current PAK reference](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/pak-commands.html). Mounting does not prove an asset is registered or spawnable.
+
 > 📌 Usage guidance for importing custom asset PAK files into UnrealZoo.
 
-# Import Custom Assets into UnrealZoo
+## Import Custom Assets into UnrealZoo
 
 > UnrealZoo supports loading custom Unreal Engine assets through standard Unreal Engine PAK files.
 
@@ -25,7 +27,7 @@ Users only need to package their assets into a .pak file and place it into the U
 - Basic familiarity with Unreal Engine asset creation
 ---
 
-# Step 1. Create a PAK File
+## Step 1. Create a PAK File
 
 UnrealZoo follows Unreal Engine's standard PAK loading mechanism.
 
@@ -33,7 +35,7 @@ Please refer to Epic Games' official tutorial:
 
 Official Tutorial
 
-https://dev.epicgames.com/community/learning/tutorials/7Bj8/unreal-engine-example-project-loading-pak-files-at-runtime
+[Official Tutorial](https://dev.epicgames.com/community/learning/tutorials/7Bj8/unreal-engine-example-project-loading-pak-files-at-runtime)
 
 The general process is:
 
@@ -43,7 +45,7 @@ The general process is:
 1. Package them into a .pak file.
 ---
 
-## 1. Organize Assets
+### 1. Organize Assets
 
 Place all assets that should be exported into a PAK under a dedicated folder.
 
@@ -60,7 +62,7 @@ Content/
 
 ---
 
-## 2. Create a Primary Asset Label
+### 2. Create a Primary Asset Label
 
 In the Content Browser:
 
@@ -100,7 +102,7 @@ Next, add all assets intended for packaging into the PAK file to the Explicit As
 
 ---
 
-## 3. Configure Packaging
+### 3. Configure Packaging
 
 Open:
 
@@ -125,7 +127,7 @@ If “Use Io Store” is Enabled, please disable it.
 
 ---
 
-## 4. Configure Asset Manager
+### 4. Configure Asset Manager
 
 Open:
 
@@ -144,7 +146,7 @@ Disable:
 
 ---
 
-## 5. Package the Project
+### 5. Package the Project
 
 Package the project using the typical workflow:
 
@@ -173,7 +175,7 @@ Unreal Editor will notify you when the packaging is completed:
 
 ---
 
-## 6. Locate the Generated PAK
+### 6. Locate the Generated PAK
 
 After packaging, the generated PAK file can be found under:
 
@@ -189,13 +191,13 @@ Example output:
 
 ![](assets/8418fdd89d5e.jpg)
 
-# Step 2. Import into UnrealZoo
+## Step 2. Import into UnrealZoo
 
 After creating your .pak file, importing it into UnrealZoo only requires copying the file into the correct directory.
 
 ---
 
-## Copy the PAK File
+### Copy the PAK File
 
 Place the generated .pak file into UnrealZoo's PAK directory.
 
@@ -215,7 +217,7 @@ Multiple PAK files can be placed in this directory simultaneously.
 
 ---
 
-## Start UnrealZoo
+### Start UnrealZoo
 
 Launch UnrealZoo normally.
 

@@ -1,5 +1,7 @@
 # 导入自定义资产
 
+> **流程依赖具体包：** 下方 UE5.6/v3.0 路径为该历史版本保留，不是通用的当前路径。资源必须按二进制**相同 UE 版本及目标平台**进行 Cook（见[版本兼容](version-compatibility.md)），并使用实际包的 `Content/Paks`。自动挂载/资源扫描取决于打包构建，安装 Python 客户端并不保证支持。显式运行时挂载应使用 `UnrealCvPlusAPI`，并按 [UnrealCV](unrealcv.md) 检查准确 `/pak/` 模板；另见[当前 PAK 指令](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/pak-commands.html)。挂载成功不代表资源已 Cook、注册或可生成，应继续检查挂载状态与资源列表。
+
 > 📌 将自定义资产 PAK 文件导入 UnrealZoo 的使用指南。
 
 UnrealZoo 支持通过标准 Unreal Engine PAK 文件加载自定义 Unreal Engine 资产。只需将资产打包为 .pak 文件并放入 UnrealZoo 的 Paks 目录，UnrealZoo 将在启动时自动挂载并扫描这些资产。
@@ -29,7 +31,7 @@ UnrealZoo 遵循 Unreal Engine 的标准 PAK 加载机制。请参考 Epic Games
 
 官方教程
 
-https://dev.epicgames.com/community/learning/tutorials/7Bj8/unreal-engine-example-project-loading-pak-files-at-runtime
+[Official Tutorial](https://dev.epicgames.com/community/learning/tutorials/7Bj8/unreal-engine-example-project-loading-pak-files-at-runtime)
 
 大致流程如下：
 
@@ -135,4 +137,4 @@ Edit
 
 - PrimaryAssetLabel - Is Editor Only
 
-![](assets/c9faf7802f3c.png
+![](assets/c9faf7802f3c.jpg)

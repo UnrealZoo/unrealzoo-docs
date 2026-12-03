@@ -5,10 +5,13 @@ Bilingual (EN / 中文) documentation for UnrealZoo, built with [MkDocs Material
 ## Local preview
 
 ```bash
-pip install -r requirements.txt
-mkdocs serve            # http://127.0.0.1:8000
-# or build a static site and serve it
-mkdocs build && python3 -m http.server 8000
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+mkdocs serve -a 127.0.0.1:8000   # http://127.0.0.1:8000
+# Or build through all integrity gates, then serve the output directory:
+bash scripts/build_docs.sh
+python tools/serve_preview.py --port 8000  # Supports byte ranges and seeking
 ```
 
 ## Repository layout
@@ -84,10 +87,51 @@ Declares which Notion page holds which media and what the file is called in the 
 resumes partial downloads, validates before renaming `.part` → final name, and writes
 `tools/media-manifest.json` with the expected frame count and duration for later comparison.
 
+## Reading-experience checks
+
+```bash
+python -m unittest discover -s tests -v
+mkdocs build --strict
+python tools/check_site.py
+```
+
+`check_site.py` checks all built local page/asset links, fragment IDs, duplicate IDs,
+and single-page H1 structure; it is also mandatory in `scripts/build_docs.sh`.
+External links are not fetched during this reproducible offline check.
+For an interactive regression pass, open `/scene-gallery/` or `/zh/scene-gallery/`
+and run the contents of `tests/gallery-browser-smoke.js` in the browser console.
+It exercises pagination and keyboard focus (including the last batch), global
+search, empty/reset states, dialog semantics, Escape/focus restoration, deferred
+video, and viewport overflow. It throws on failure and returns the passed checks.
+
 ## i18n
 
 Locales live in `docs/en/` and `docs/zh/`. Navigation is kept in sync with `nav_translations`
 in `mkdocs.yml`, so the sidebar shows the matching language in both locales.
+
+## Legacy source coverage
+
+`reports/notion-coverage.md` and its machine-readable JSON map the public Notion
+snapshot to a separate, search-excluded historical archive. Current executable
+examples follow the source audit in `reports/upstream-command-audit.md`; original
+commands are preserved for reference, not promoted to current recommendations.
+
+All currently reachable uploaded image/video blocks have local files in this
+preview; external video embeds remain source hyperlinks, not offline mirrors.
+The source-specific archive media occupies about 675 MB after restoration of
+complete animated uploads. The root video is now **96.4 MB / 91.9 MiB (formerly
+307 MiB)**, with its 1080p/25 fps video preserved, below both the requested
+100 MB ceiling and GitHub's 100 MiB file limit. It is no longer Git-ignored.
+Original media backups remain outside the repository. See
+`reports/main-video-under100.json` and `reports/video-optimization.md` for the
+two-pass compression, quality review and playback checks.
+
+Animated GIFs need special care: Notion's public image proxy truncated all 27
+animations to 60 frames. They have been replaced by playback MP4s derived from
+the complete uploads, preserving all 12,734 frames and variable timing. Their
+source and derivative manifest is `reports/gif-video-optimization.json`.
+The larger complete playback set must not be compared to the incomplete proxy
+previews as if the additional restored animation were a compression regression.
 
 ## Deployment
 

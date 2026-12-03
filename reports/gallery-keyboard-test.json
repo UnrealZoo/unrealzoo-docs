@@ -1,0 +1,26 @@
+[
+  {
+    "before": 24,
+    "after": 48,
+    "focusedIndex": 24,
+    "buttonHidden": false
+  },
+  {
+    "before": 48,
+    "after": 72,
+    "focusedIndex": 48,
+    "buttonHidden": false
+  },
+  {
+    "before": 72,
+    "after": 96,
+    "focusedIndex": 72,
+    "buttonHidden": false
+  },
+  {
+    "before": 96,
+    "after": 110,
+    "focusedIndex": 96,
+    "buttonHidden": true
+  }
+]

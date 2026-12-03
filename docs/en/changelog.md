@@ -1,6 +1,8 @@
 # Changelog
 
-# Changelog
+> Historical notes below are not a runtime contract. Optional perception, LiDAR, recording, PAK and annotation commands require exact server-template checks. Current extended Python APIs use `UnrealCvPlusAPI`; see [UnrealCV](unrealcv.md) and the [development command inventory](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/commands.html).
+
+## Changelog
 
 All notable changes to this project are documented in this file.
 
@@ -20,7 +22,7 @@ This stage update focuses on task unification, mixed-population support, keyboar
   - Drone supports `DronePoseTracker` auto-follow and keyboard override.
   - Stable per-episode formation setup, +2m drone spawn height, and 2x2 observation mosaic.
 - Added keyboard animal tracking demo: `example/tracking/basic/tracking_keyboard_animal.py`.
-- Added platform binary template workflow in `generate_env_config.py`:
+- Added platform binary template workflow in [`generate_env_config.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/generate_env_config.py):
   - `ENV_BIN_TEMPLATE_LINUX`
   - `ENV_BIN_TEMPLATE_WIN`
   - `ENV_BIN_TEMPLATE_MAC`
@@ -30,7 +32,7 @@ This stage update focuses on task unification, mixed-population support, keyboar
 
 ### Changed
 
-- Refactored `generate_env_config.py` to support:
+- Refactored [`generate_env_config.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/generate_env_config.py) to support:
   - template-based binary path generation,
   - unified agent templates with `asset_path` (instead of fixed pre-placed actor entries),
   - UE5 backup field reuse (`height`, `safe_start`, `reset_area`).
@@ -57,7 +59,7 @@ This stage update focuses on task unification, mixed-population support, keyboar
   - navigation
   - multi_agent
   - legacy/wip areas
-- Updated `example/README.md` with new categorized demo index.
+- Updated [`example/README.md`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/README.md) with new categorized demo index.
 - Updated root `README.md` example commands to the new paths.
 
 ### Fixed
@@ -73,13 +75,13 @@ This stage update focuses on task unification, mixed-population support, keyboar
 - For generated JSONs, users should select or set navigation targets before running target-dependent navigation workflows.
 - Mixed-population scenarios should explicitly set `env.unwrapped.agents_category` **before** population wrappers apply.
   - Incorrect timing: `env.reset()` → `agents_category = [...]` → wrapper (will not work)
-  - Correct timing: `agents_category = [...]` → `env.reset()` → wrapper
+  - Correct timing: `agents_category = [...]` → wrapper → `env.reset()`
 - Older workflows that relied on fixed `agents.{name}` pre-placement should migrate to template-based `agents.{category}` + runtime population.
   - **Why migrate**: Template-based spawn decouples map JSON from instance count, enabling dynamic population changes and mixed-category experiments without editing JSON.
 
 ### Note
 
-- Some legacy demos were moved/replaced; prefer new paths listed in `example/README.md`.
+- Some legacy demos were moved/replaced; prefer new paths listed in [`example/README.md`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/README.md).
 
 ### UnrealCV+ Plugin
 
@@ -151,11 +153,11 @@ Summary of notable UnrealCV+ changes in v3.0 stage.
 
 ---
 
-# UnrealZoo v3.1 Changelog
+## UnrealZoo v3.1 Changelog
 
 Status: **Development snapshot**  
 Version: **v3.1**
-Scope baseline: changes after [`v3.0-stage`](CHANGELOG_v4.md)
+Scope baseline: changes after [`v3.0-stage`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/CHANGELOG_v4.md)
 
 This document fixes the feature boundary for the next major UnrealZoo update
 before the root README, tutorials, GIFs, and example index are reorganized.
@@ -178,7 +180,7 @@ and [feature overview](https://docs.unrealcv.org/en/latest/unrealcv_plus/overvie
   manual-release APIs.
 - **Requires the updated v3.1.4 environment package containing this feature;**
   updating the Python repository alone is insufficient. See the
-  [usage guide](../example/new_features/README.md#3d-drone-navigation-v314).
+  [usage guide](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/README.md#3d-drone-navigation-v314).
 
 ## Release highlights
 
@@ -262,7 +264,7 @@ and [feature overview](https://docs.unrealcv.org/en/latest/unrealcv_plus/overvie
 - Animation-name examples include `AirKiss`, `DrinkAndTalk`, `FemaleLaugh`,
   `Reading`, `Selfy`, `SmallTalk`, `Smoking`, and `SpeakOnPhone`.
 - The input is the case-sensitive suffix after `AM_`; see the
-  [complete argument list](../example/new_features/README.md#5-character-social-animations).
+  [complete argument list](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/README.md#5-character-social-animations).
 
 #### 6. User-supplied 3DGS environments through dynamic PAK loading
 
@@ -353,15 +355,15 @@ cycle.
 
 ## Examples and media
 
-- [`suburb_street_slam.py`](../example/new_features/suburb_street_slam.py)
+- [`suburb_street_slam.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/suburb_street_slam.py)
   demonstrates player-controlled LiDAR street mapping.
-- [`lidar_visualization.py`](../example/new_features/lidar_visualization.py)
+- [`lidar_visualization.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/lidar_visualization.py)
   visualizes individual LiDAR observations and accumulated maps.
-- [`parkour/demo.py`](../example/mujoco/parkour/demo.py) demonstrates MuJoCo Go1
+- [`parkour/demo.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/mujoco/parkour/demo.py) demonstrates MuJoCo Go1
   control in an Unreal-rendered scene.
-- [`realtime_scene_occupancy_gpu.py`](../example/new_features/realtime_scene_occupancy_gpu.py)
+- [`realtime_scene_occupancy_gpu.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/realtime_scene_occupancy_gpu.py)
   renders live [shared-memory](https://docs.unrealcv.org/en/latest/reference/unrealzoo_capture_transport.html) occupancy data in four GPU-instanced views.
-- [`drone_mesh_switch_demo.py`](../example/new_features/drone_mesh_switch_demo.py)
+- [`drone_mesh_switch_demo.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/drone_mesh_switch_demo.py)
   cycles the available drone appearances on a live pawn.
 - The packaged-binary command
   `vset /action/game/level /Game/3dgs/custom_3dgs` demonstrates loading an
