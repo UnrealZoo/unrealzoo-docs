@@ -53,7 +53,7 @@ Explore keyboard control, navigation, and agent–world interaction.
 ### RGB-D, LiDAR & occupancy perception
 Connect to the environment and choose the observations your experiment needs.
 
-[UnrealCV+ APIs](unrealcv.md) · [New perception capabilities](whats-new.md)
+[UnrealCV+ APIs](unrealcv.md) · [Perception & customization guide](perception-and-customization.md)
 
 **Runtime:** check package compatibility; launch behavior depends on the example.
 </section>
@@ -62,7 +62,7 @@ Connect to the environment and choose the observations your experiment needs.
 ### MuJoCo robot physics
 Explore Go1 and Micro Duck integration alongside Unreal-rendered worlds.
 
-[Robot capabilities and updates](whats-new.md) · [Package compatibility](version-compatibility.md)
+[MuJoCo robot guide](mujoco.md) · [Package compatibility](version-compatibility.md)
 
 **Runtime:** start the binary or Unreal Editor manually for these examples.
 </section>
@@ -80,7 +80,7 @@ Investigate visual navigation, tracking, and the limitations of real-time model 
 ### Runtime MCP agents
 Connect an MCP-compatible agent for scene inspection and task control.
 
-[Runtime MCP overview](whats-new.md) · [Supported packages](version-compatibility.md)
+[Runtime MCP guide](runtime-mcp.md) · [Supported packages](version-compatibility.md)
 
 **Runtime:** connect to an already running environment.
 </section>

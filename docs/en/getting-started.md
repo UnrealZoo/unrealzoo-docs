@@ -94,6 +94,12 @@ python example/navigation/keyboard/navigation_keyboard_human.py -e UnrealNavigat
 - **Control entities:** [Playable entities](playable-entities.md), [navigation](navigation-system.md), and [weather](weather-system.md).
 - **Build an experiment:** [Active visual tracking](active-visual-tracking.md), [VLM agents](vlm-agent.md), and [human demonstrations](human-demonstration.md).
 
+## New-feature workflows
+
+- [MuJoCo robots](mujoco.md): physics ownership, robot policies, locomotion, and visual Parkour.
+- [Runtime MCP](runtime-mcp.md): connect an agent to the packaged runtime, discover tools, and control the scene safely.
+- [Perception & customization](perception-and-customization.md): LiDAR, occupancy, camera transport, drones, and external 3DGS/PAK assets.
+
 ## Troubleshooting the first run
 
 | Symptom | Check |

@@ -12,7 +12,4 @@
 
 ## 下载渠道
 
-| 渠道 | 说明 |
-|---|---|
-| **ModelScope** | 中国镜像，高速下载 |
-| **Hugging Face** | 国际主镜像 |
+ModelScope 与 Hugging Face 提供的平台构建和补丁版本可能不同。请从[快速开始](getting-started.md)选择适用于本机操作系统的实际包，不要默认两个渠道已同步。

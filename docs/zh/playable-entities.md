@@ -57,7 +57,7 @@
 
 ## API：
 
-[Human](human.md) · [Animal](animal.md) · [Drivable Vehicles](drivable-vehicles.md) · [Drone](drone.md) · [Mobile Robots](mobile-robots.md) · [Pickable Object](pickable-object.md)
+[人类](human.md) · [动物](animal.md) · [可驾驶车辆](drivable-vehicles.md) · [无人机](drone.md) · [移动机器人](mobile-robots.md) · [可拾取物体](pickable-object.md)
 
 我们利用 Unreal Engine 中的蓝图函数来构建这些用于控制智能体的 API。开发者可按照 UnrealCV 命令系统，通过内置控制台或 Python 代码中的 UnrealCV 直接调用：
 

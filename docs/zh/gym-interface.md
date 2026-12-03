@@ -19,18 +19,18 @@ python -m pip install -e .
 ```python
 import gym 
 import gym_unrealcv
-env = gym.make('UnrealTrack-SuburbNeighborhood_Day-ContinuousMask-v0') # build an environment
+env = gym.make('UnrealTrack-SuburbNeighborhood_Day-ContinuousMask-v0') # 创建环境
 from gym_unrealcv.envs.wrappers import configUE, augmentation
 env = configUE.ConfigUEWrapper(env, resolution=(240, 240), comm_mode='tcp')
 env = augmentation.RandomPopulationWrapper(env, num_min=2, num_max=2)
-# Environment Name: Unreal{Task}-{Scene_Name}-{Action Space}{Observation Space}-{version}
+# 环境名：Unreal{Task}-{Scene_Name}-{Action Space}{Observation Space}-{version}
 ```
 
 本节介绍 UnrealZoo-Gym 中环境实例的命名约定。理解此格式对于正确初始化训练环境至关重要。
 
 ### 📝 命名格式
 
-```plain text
+```text
 Unreal{task}-{MapName}-{ActionSpace}{ObservationType}-v{version}
 ```
 
@@ -71,30 +71,30 @@ Unreal{task}-{MapName}-{ActionSpace}{ObservationType}-v{version}
 import gym
 import gym_unrealcv
 
-# Visual tracking with continuous control, RGB observation
+# 连续控制的视觉跟踪，使用 RGB 观测
 env = gym.make('UnrealTrack-track_train-ContinuousColor-v0')
 
-# Same task with discrete actions
+# 相同任务，使用离散动作
 env = gym.make('UnrealTrack-track_train-DiscreteColor-v0')
 ```
 
 #### 示例 2：带交互动作的导航
 
 ```python
-# Navigation with mixed action space (supports pick/drop/climb)
+# 使用混合动作空间导航，支持拾取、放下和攀爬
 env = gym.make('UnrealNavigation-Demo_Roof-MixedColor-v0')
 
-# Navigation with RGB-D observation
+# 使用 RGB-D 观测导航
 env = gym.make('UnrealNavigation-Old_Town-MixedRgbd-v0')
 ```
 
 #### 示例 3：带位姿的动物跟踪
 
 ```python
-# Track an animal with pose observation instead of images
+# 使用位姿观测而非图像跟踪动物
 env = gym.make('UnrealTrack-Greek_Island-ContinuousPose-v0')
 env.unwrapped.agents_category = ['animal']
-# Registered Pose example only; verify observation support for this task/build.
+# 此处仅示范已注册的 Pose 环境；须按实际任务和构建核实观测支持。
 ```
 
 ### 🗺️ 可用地图名称
@@ -112,11 +112,11 @@ v3.1 为任务地图注册 `v0`–`v6`，初次运行使用 `v0`。`RandomPopula
 使用 `step()` 和 `reset()` 方法与环境交互。`step()` 方法接收一个动作，返回观测、奖励、完成标志（指示回合是否结束）以及 info（额外信息，可用于调试）。`reset()` 方法将环境重置为初始状态并返回初始观测。
 
 ```python
-obs = env.reset() # reset the environment and get the initial observation
+obs = env.reset() # 重置环境并取得初始观测
 
-actions = [space.sample() for space in env.action_space]  # one action per agent
+actions = [space.sample() for space in env.action_space]  # 每个智能体对应一个动作
 
-# take the action and get the reward and new observation from the environment
+# 执行动作，取得环境返回的奖励与新观测
 obs, reward, done, info = env.step(actions)
 ```
 
@@ -128,7 +128,7 @@ obs, reward, done, info = env.step(actions)
 import cv2
 
 img = env.render(mode='rgb_array')
-# OpenCV expects BGR; do not swap channels before cv2.imshow.
+# OpenCV 使用 BGR；不要在 cv2.imshow 前再次交换通道。
 cv2.imshow('show', img)
 
 obs, rewards, done, info = env.step(actions)
@@ -148,7 +148,7 @@ env.close()
 
 此外还提供若干 wrapper，可用于以各种方式修改环境，包括在启动时配置 UE 二进制文件、控制模拟时间、设置提前结束条件、随机化种群。
 
-### Wrappers
+### 封装器
 
 此外还提供若干 wrapper，可用于以各种方式修改环境。
 

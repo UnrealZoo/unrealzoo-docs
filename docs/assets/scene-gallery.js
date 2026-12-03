@@ -20,12 +20,22 @@
     return out.sort();
   }
 
+  function labelValue(value) {
+    return (L.valueLabels || {})[value] || value;
+  }
+
   function populate(select, values, label) {
-    var opts = ['<option value="">' + label + '</option>'];
+    select.textContent = '';
+    var placeholder = document.createElement('option');
+    placeholder.value = '';
+    placeholder.textContent = label;
+    select.appendChild(placeholder);
     values.forEach(function (v) {
-      opts.push('<option value="' + v.replace(/"/g, '&quot;') + '">' + v + '</option>');
+      var option = document.createElement('option');
+      option.value = v;
+      option.textContent = labelValue(v);
+      select.appendChild(option);
     });
-    select.innerHTML = opts.join('');
   }
 
   // A shared table anchor remains reachable even after its details are closed.
@@ -192,12 +202,12 @@
         box.appendChild(a);
       }
       var rows = [
-        [L.category || 'Category', (s.cats || []).join(', ')],
-        [L.scale || 'Scale', (s.scale || []).join(', ')],
-        [L.style || 'Style', (s.style || []).join(', ')],
-        [L.dynamics || 'Dynamics', (s.dyn || []).join(', ')],
-        [L.agents || 'Agents', (s.agents || []).join(', ')],
-        [L.task || 'Tasks', (s.tasks || []).join(', ')],
+        [L.category || 'Category', (s.cats || []).map(labelValue).join(', ')],
+        [L.scale || 'Scale', (s.scale || []).map(labelValue).join(', ')],
+        [L.style || 'Style', (s.style || []).map(labelValue).join(', ')],
+        [L.dynamics || 'Dynamics', (s.dyn || []).map(labelValue).join(', ')],
+        [L.agents || 'Agents', (s.agents || []).map(labelValue).join(', ')],
+        [L.task || 'Tasks', (s.tasks || []).map(labelValue).join(', ')],
         [L.ue || 'UE', s.ue]
       ];
       rows.forEach(function (r) {
@@ -210,7 +220,7 @@
       if (s.cost) {
         var pc = el('div', 'sg-modal-kv');
         pc.appendChild(el('b', null, (L.cost || 'Cost') + ':'));
-        pc.appendChild(document.createTextNode(s.cost));
+        pc.appendChild(document.createTextNode(labelValue(s.cost)));
         box.appendChild(pc);
       }
       if (s.note) {
@@ -257,8 +267,8 @@
     /* ---- 渲染 ---- */
     function matches(s, q) {
       if (q) {
-        var hay = [s.name].concat(s.cats, s.scale, s.style, s.dyn, s.agents, s.tasks, [s.ue], [s.cost])
-          .join(' ').toLowerCase();
+        var terms = [s.name].concat(s.cats, s.scale, s.style, s.dyn, s.agents, s.tasks, [s.ue], [s.cost]);
+        var hay = terms.concat(terms.map(labelValue)).join(' ').toLowerCase();
         if (hay.indexOf(q) < 0) return false;
       }
       if (selC.value && (s.cats || []).indexOf(selC.value) < 0) return false;
@@ -296,7 +306,7 @@
         nm.onclick = function (ev) { ev.preventDefault(); openDetail(s); };
         meta.appendChild(nm);
         var tags = el('div', 'sg-tags');
-        (s.cats || []).slice(0, 3).forEach(function (t) { tags.appendChild(el('span', 'sg-tag', t)); });
+        (s.cats || []).slice(0, 3).forEach(function (t) { tags.appendChild(el('span', 'sg-tag', labelValue(t))); });
         if (s.ue && s.ue !== '—') tags.appendChild(el('span', 'sg-tag', s.ue));
         meta.appendChild(tags);
         if (s.source) {

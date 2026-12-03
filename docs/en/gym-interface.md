@@ -8,8 +8,9 @@
 
 You can install gym_unrealcv using pip in the source folder:
 
+```bash
 python -m pip install -e .
-
+```
 
 ## 2. Creating an Environment:
 
@@ -29,7 +30,7 @@ This page describes the naming convention for creating environment instances in 
 
 ### 📝 Naming Format
 
-```plain text
+```text
 Unreal{task}-{MapName}-{ActionSpace}{ObservationType}-v{version}
 ```
 

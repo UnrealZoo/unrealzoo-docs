@@ -1,0 +1,494 @@
+{
+  "scope": [
+    "docs/en/perception-and-customization.md",
+    "docs/zh/perception-and-customization.md"
+  ],
+  "verification_environment": {
+    "initial_python_mkdocs": "module unavailable",
+    "successful_mkdocs": "repository .venv/bin/mkdocs build --site-dir /home/zfw/.hermes/cache/scratch/perception-docs-build; exit 0",
+    "build_notes": "MkDocs printed unlisted Notion-page informational messages and Material end-of-life notice; no reported link errors for these pages."
+  },
+  "gym_sha": "01f56d4180c8dba2f5ca65430a61cb59e76b2ba0",
+  "unrealcv_sha": "67d466a246c7bacffab5392312b0746191fa5c10",
+  "commands": [
+    {
+      "command": "python example/new_features/suburb_street_slam.py --width 640 --height 360 --transport auto",
+      "script": "example/new_features/suburb_street_slam.py",
+      "status": "isolated_upstream_argparse_pass",
+      "provided_flags": [
+        "--width",
+        "--height",
+        "--transport"
+      ],
+      "script_local_flags": [
+        "--diagnostic-every",
+        "--map-half-height",
+        "--map-max-range",
+        "--map-min-range",
+        "--max-map-points",
+        "--max-render-points",
+        "--max-steps",
+        "--no-show",
+        "--save",
+        "--timeout",
+        "--transport",
+        "--voxel-size"
+      ],
+      "parsed": {
+        "env_id": "UnrealNavigation-SuburbNeighborhood_Day-MixedColor-v0",
+        "binary": null,
+        "map": null,
+        "port": 9000,
+        "width": 640,
+        "height": 360,
+        "offscreen": false,
+        "render_quality": 5,
+        "sleep_time": 20.0,
+        "seed": 10,
+        "comm_mode": "tcp",
+        "transport": "auto",
+        "timeout": 30.0,
+        "voxel_size": 0.15,
+        "map_half_height": 0.3,
+        "map_min_range": 0.5,
+        "map_max_range": 40.0,
+        "max_map_points": 150000,
+        "max_render_points": 60000,
+        "diagnostic_every": 30,
+        "max_steps": 0,
+        "no_show": false,
+        "save": null
+      }
+    },
+    {
+      "command": "python example/new_features/suburb_street_slam.py --transport npy --max-steps 30 --no-show --save artifacts/street-map.png",
+      "script": "example/new_features/suburb_street_slam.py",
+      "status": "isolated_upstream_argparse_pass",
+      "provided_flags": [
+        "--transport",
+        "--max-steps",
+        "--no-show",
+        "--save"
+      ],
+      "script_local_flags": [
+        "--diagnostic-every",
+        "--map-half-height",
+        "--map-max-range",
+        "--map-min-range",
+        "--max-map-points",
+        "--max-render-points",
+        "--max-steps",
+        "--no-show",
+        "--save",
+        "--timeout",
+        "--transport",
+        "--voxel-size"
+      ],
+      "parsed": {
+        "env_id": "UnrealNavigation-SuburbNeighborhood_Day-MixedColor-v0",
+        "binary": null,
+        "map": null,
+        "port": 9000,
+        "width": 640,
+        "height": 360,
+        "offscreen": false,
+        "render_quality": 5,
+        "sleep_time": 20.0,
+        "seed": 10,
+        "comm_mode": "tcp",
+        "transport": "npy",
+        "timeout": 30.0,
+        "voxel_size": 0.15,
+        "map_half_height": 0.3,
+        "map_min_range": 0.5,
+        "map_max_range": 40.0,
+        "max_map_points": 150000,
+        "max_render_points": 60000,
+        "diagnostic_every": 30,
+        "max_steps": 30,
+        "no_show": true,
+        "save": "artifacts/street-map.png"
+      }
+    },
+    {
+      "command": "python example/new_features/lidar_visualization.py --host 127.0.0.1 --port 9000 --camera-id 1 --transport npy --once --no-show --save artifacts/lidar.png",
+      "script": "example/new_features/lidar_visualization.py",
+      "status": "isolated_upstream_argparse_pass",
+      "provided_flags": [
+        "--host",
+        "--port",
+        "--camera-id",
+        "--transport",
+        "--once",
+        "--no-show",
+        "--save"
+      ],
+      "script_local_flags": [
+        "--camera-id",
+        "--control-mode",
+        "--far",
+        "--horizontal-fov",
+        "--host",
+        "--interval",
+        "--max-map-points",
+        "--max-points",
+        "--max-pose-span-cm",
+        "--max-pose-span-deg",
+        "--move-speed",
+        "--near",
+        "--no-keyboard",
+        "--no-show",
+        "--once",
+        "--port",
+        "--print-metadata",
+        "--save",
+        "--slice-height",
+        "--timeout",
+        "--transport",
+        "--turn-speed",
+        "--vertical-fov",
+        "--view",
+        "--voxel-size"
+      ],
+      "parsed": {
+        "host": "127.0.0.1",
+        "port": 9000,
+        "camera_id": 1,
+        "transport": "npy",
+        "timeout": 30.0,
+        "interval": 0.0,
+        "once": true,
+        "max_points": 50000,
+        "voxel_size": 0.1,
+        "max_map_points": 250000,
+        "view": "mapping",
+        "horizontal_fov": 100.0,
+        "vertical_fov": 70.0,
+        "near": 0.1,
+        "far": 50.0,
+        "slice_height": 0.2,
+        "move_speed": 2.0,
+        "turn_speed": 75.0,
+        "control_mode": "external",
+        "no_keyboard": false,
+        "max_pose_span_cm": 0.1,
+        "max_pose_span_deg": 0.1,
+        "save": "artifacts/lidar.png",
+        "no_show": true,
+        "print_metadata": false
+      }
+    },
+    {
+      "command": "python example/new_features/realtime_scene_occupancy_gpu.py --camera-id 0 --method mesh --extent-m 10 --voxel-size-m 0.3 --max-frames 30",
+      "script": "example/new_features/realtime_scene_occupancy_gpu.py",
+      "status": "isolated_upstream_argparse_pass",
+      "provided_flags": [
+        "--camera-id",
+        "--method",
+        "--extent-m",
+        "--voxel-size-m",
+        "--max-frames"
+      ],
+      "script_local_flags": [
+        "--camera-id",
+        "--extent-m",
+        "--host",
+        "--include-dynamic",
+        "--max-frames",
+        "--method",
+        "--origin-cm",
+        "--port",
+        "--surface-only",
+        "--target-fps",
+        "--voxel-size-m",
+        "--window-height",
+        "--window-width",
+        "--yaw-degrees"
+      ],
+      "parsed": {
+        "host": "127.0.0.1",
+        "port": 9000,
+        "camera_id": "0",
+        "target_fps": 10.0,
+        "extent_m": 10.0,
+        "voxel_size_m": 0.3,
+        "method": "mesh",
+        "include_dynamic": false,
+        "origin_cm": null,
+        "yaw_degrees": null,
+        "window_width": 1600,
+        "window_height": 1000,
+        "surface_only": true,
+        "max_frames": 30
+      }
+    },
+    {
+      "command": "python example/new_features/realtime_scene_occupancy.py --camera-id 0 --method bounds --extent-m 10 --voxel-size-m 0.3 --max-frames 1 --no-display --output artifacts/occupancy.png",
+      "script": "example/new_features/realtime_scene_occupancy.py",
+      "status": "isolated_upstream_argparse_pass",
+      "provided_flags": [
+        "--camera-id",
+        "--method",
+        "--extent-m",
+        "--voxel-size-m",
+        "--max-frames",
+        "--no-display",
+        "--output"
+      ],
+      "script_local_flags": [
+        "--camera-id",
+        "--extent-m",
+        "--host",
+        "--include-dynamic",
+        "--max-frames",
+        "--max-points",
+        "--method",
+        "--no-display",
+        "--origin-cm",
+        "--output",
+        "--port",
+        "--target-fps",
+        "--voxel-size-m",
+        "--window-height",
+        "--window-width",
+        "--yaw-degrees"
+      ],
+      "parsed": {
+        "host": "127.0.0.1",
+        "port": 9000,
+        "target_fps": 8.0,
+        "extent_m": 10.0,
+        "voxel_size_m": 0.3,
+        "method": "bounds",
+        "max_points": 75000,
+        "window_width": 1600,
+        "window_height": 1000,
+        "include_dynamic": false,
+        "camera_id": "0",
+        "origin_cm": null,
+        "yaw_degrees": null,
+        "output": "artifacts/occupancy.png",
+        "max_frames": 1,
+        "no_display": true
+      }
+    },
+    {
+      "command": "python example/new_features/record_feature_gif.py --source window --window-title \"UnrealZoo\" --duration 8 --fps 12 --output artifacts/feature.gif",
+      "script": "example/new_features/record_feature_gif.py",
+      "status": "isolated_upstream_argparse_pass",
+      "provided_flags": [
+        "--source",
+        "--window-title",
+        "--duration",
+        "--fps",
+        "--output"
+      ],
+      "script_local_flags": [
+        "--camera-fov",
+        "--camera-height",
+        "--camera-id",
+        "--camera-mode",
+        "--camera-width",
+        "--colors",
+        "--countdown",
+        "--duration",
+        "--follow-distance",
+        "--follow-height",
+        "--follow-look-height",
+        "--follow-side",
+        "--follow-smoothing",
+        "--fps",
+        "--frames-dir",
+        "--host",
+        "--output",
+        "--port",
+        "--region",
+        "--source",
+        "--third-person-actor",
+        "--title",
+        "--width",
+        "--window-title"
+      ],
+      "parsed": {
+        "source": "window",
+        "output": "artifacts/feature.gif",
+        "duration": 8.0,
+        "fps": 12.0,
+        "countdown": 3,
+        "width": 960,
+        "colors": 128,
+        "title": "",
+        "frames_dir": null,
+        "host": "127.0.0.1",
+        "port": 9000,
+        "camera_id": "0",
+        "camera_mode": "lit",
+        "third_person_actor": "",
+        "camera_width": 960,
+        "camera_height": 540,
+        "camera_fov": 75.0,
+        "follow_distance": 3.0,
+        "follow_side": 0.7,
+        "follow_height": 1.4,
+        "follow_look_height": 0.15,
+        "follow_smoothing": 0.35,
+        "window_title": "UnrealZoo",
+        "region": null
+      }
+    },
+    {
+      "command": "python example/new_features/drone_mesh_switch_demo.py --interval 2 --cycles 2 --render",
+      "script": "example/new_features/drone_mesh_switch_demo.py",
+      "status": "isolated_upstream_argparse_pass",
+      "provided_flags": [
+        "--interval",
+        "--cycles",
+        "--render"
+      ],
+      "script_local_flags": [
+        "--cycles",
+        "--interval",
+        "--no-reset",
+        "--order",
+        "--render"
+      ],
+      "parsed": {
+        "env_id": "UnrealNavigation-SuburbNeighborhood_Day-MixedColor-v0",
+        "binary": null,
+        "map": null,
+        "port": 9000,
+        "width": 640,
+        "height": 360,
+        "offscreen": false,
+        "render_quality": 5,
+        "sleep_time": 20.0,
+        "seed": 10,
+        "comm_mode": "tcp",
+        "interval": 2.0,
+        "cycles": 2,
+        "order": "0,1,2,3,4,5",
+        "render": true,
+        "no_reset": false
+      }
+    },
+    {
+      "command": "python example/new_features/cycle_placed_drone_appearances.py --host 127.0.0.1 --port 9000 --actor bp_drone_customized_C_1 --appearances 0,1,2,3,4,5 --cycles 1",
+      "script": "example/new_features/cycle_placed_drone_appearances.py",
+      "status": "isolated_upstream_argparse_pass",
+      "provided_flags": [
+        "--host",
+        "--port",
+        "--actor",
+        "--appearances",
+        "--cycles"
+      ],
+      "script_local_flags": [
+        "--actor",
+        "--appearances",
+        "--cycles",
+        "--host",
+        "--interval",
+        "--name-pattern",
+        "--port"
+      ],
+      "parsed": {
+        "host": "127.0.0.1",
+        "port": 9000,
+        "interval": 3.0,
+        "appearances": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "cycles": 1,
+        "actor": [
+          "bp_drone_customized_C_1"
+        ],
+        "name_pattern": "bp_drone_customized"
+      }
+    }
+  ],
+  "checked_script_paths": [
+    "example/new_features/cycle_placed_drone_appearances.py",
+    "example/new_features/drone_mesh_switch_demo.py",
+    "example/new_features/lidar_visualization.py",
+    "example/new_features/realtime_scene_occupancy.py",
+    "example/new_features/realtime_scene_occupancy_gpu.py",
+    "example/new_features/record_feature_gif.py",
+    "example/new_features/suburb_street_slam.py"
+  ],
+  "shared_navigation_parser": "example/gym_navigation_demo.py:add_navigation_arguments and validate_navigation_arguments",
+  "api_signature_checks": [
+    {
+      "method": "__init__",
+      "status": "AST_signature_bind_pass",
+      "source": "client/python/unrealcv/api.py"
+    },
+    {
+      "method": "start_simple_recording",
+      "status": "AST_signature_bind_pass",
+      "source": "client/python/unrealcv/plus_api.py"
+    },
+    {
+      "method": "set_warmup_frames",
+      "status": "AST_signature_bind_pass",
+      "source": "client/python/unrealcv/plus_api.py"
+    },
+    {
+      "method": "start_simple_recording",
+      "status": "AST_signature_bind_pass",
+      "source": "client/python/unrealcv/plus_api.py"
+    },
+    {
+      "method": "is_recording",
+      "status": "AST_signature_bind_pass",
+      "source": "client/python/unrealcv/plus_api.py"
+    },
+    {
+      "method": "supports_command",
+      "status": "AST_signature_bind_pass",
+      "source": "client/python/unrealcv/plus_api.py"
+    },
+    {
+      "method": "stop_recording",
+      "status": "AST_signature_bind_pass",
+      "source": "client/python/unrealcv/plus_api.py"
+    }
+  ],
+  "executed_real_command_builders": {
+    "start": "vset /captureactor/0/record C:/recordings/scene01 30 5.0 lit,mask",
+    "warmup": "vset /captureactor/warmup_frames 10",
+    "status": "vget /captureactor/0/is_recording",
+    "stop": "vset /captureactor/0/stop_record"
+  },
+  "executed_occupancy_region_builder": "vget /scene/occupancy_shared_region mesh -5.1 5.1 -5.1 5.1 -5.1 5.1 0.3 0 0 0 0 0",
+  "bilingual_code_fences_identical": true,
+  "bilingual_link_targets_identical": true,
+  "local_links_checked": true,
+  "forthcoming_same_branch_links": [
+    "mujoco.md",
+    "runtime-mcp.md"
+  ],
+  "raw_command_evidence": {
+    "lidar/occupancy/drone/navigation/social/level": "gym example/new_features/README.md and doc/CHANGELOG_v3.1.md; Blueprint navigation contract is documented, not available in open-source plugin source",
+    "pak_mount_scan_assets": "unrealcv docs/tutorials/pak-workflow.rst; optional UnrealZoo extension, not open-source baseline guarantee"
+  },
+  "caveats": [
+    "No simulator, GPU, server connection, binary/package inventory, image, recording-output or sensor-calibration test performed.",
+    "Gym street and drone scripts launch processes; the general changelog attach-to-PIE statement does not override actual launch helpers.",
+    "A registered task ID does not establish cooked map/actor availability.",
+    "Gym pyproject requires Python >=3.9 and unrealcv==1.3.2; audited UnrealCV source is not proof all wheel installations expose the same Plus methods.",
+    "Recording and panorama convenience APIs belong to UnrealCvPlusAPI, not socket Client, despite upstream served-doc snippets.",
+    "DataRecording/VideoRecordingPipeline.py does not start a recording despite its completion print.",
+    "Occupancy GPU means GPU-instanced visualization, not demonstrated server GPU voxelization; both viewers use custom shared_region requests.",
+    "Shared viewers only implement Windows/Linux mapping and no TCP fallback; their defaults differ in resolution and extent.",
+    "LiDAR shared metadata lacks component capture pose; identity camera-to-sensor extrinsics assumed by street demo.",
+    "3D navigation requires updated v3.1.4 environment content; Python upgrade alone is insufficient.",
+    "PAKs must match target engine, platform, plugin and content dependencies; filesystem/package/object paths are distinct.",
+    "Social-animation names are case-sensitive and depend on cooked content; preserve original identifiers.",
+    "record_feature_gif imports Pillow, which is not explicitly listed in gym pyproject; window capture is Windows-only."
+  ]
+}

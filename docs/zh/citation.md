@@ -13,4 +13,6 @@
 
 ## 许可证与致谢
 
-本项目遵循 MIT 许可证。第三方依赖及其许可证见仓库的 THIRD_PARTY_NOTICES 文件。
+本仓库自行编写的文档与辅助代码采用 [Apache-2.0 许可证](https://github.com/UnrealZoo/unrealzoo-docs/blob/main/LICENSE)；[unrealzoo-gym 代码](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/LICENSE)同样采用 Apache-2.0。
+
+Unreal Engine、第三方场景资产、模型、策略权重与依赖仍分别遵循各自的许可证或分发条款。Apache-2.0 不会额外授予这些第三方内容的使用或再分发权利；使用和分享前请核对其原始来源与授权。

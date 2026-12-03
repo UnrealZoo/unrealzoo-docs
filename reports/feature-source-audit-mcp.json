@@ -1,0 +1,130 @@
+{
+  "feature": "Runtime MCP",
+  "pages": [
+    "docs/en/runtime-mcp.md",
+    "docs/zh/runtime-mcp.md"
+  ],
+  "sources": [
+    {
+      "repository": "https://github.com/unrealcv/unrealcv-runtime-mcp",
+      "sha": "02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3",
+      "files": [
+        "README.md",
+        "reference.md",
+        "examples/scene_generation_demo/tools.json",
+        "examples/scene_generation_demo/requests.jsonl",
+        "examples/complex_scene_navigation/procedure.md"
+      ]
+    },
+    {
+      "repository": "https://github.com/UnrealZoo/unrealzoo-gym",
+      "sha": "01f56d4180c8dba2f5ca65430a61cb59e76b2ba0",
+      "files": [
+        "README.md",
+        "README_ch.md",
+        "example/gym_navigation_demo.py"
+      ]
+    },
+    {
+      "repository": "https://github.com/unrealcv/unrealcv",
+      "sha": "67d466a246c7bacffab5392312b0746191fa5c10",
+      "files": [
+        "docs/unrealcv_plus/runtime-mcp.md"
+      ]
+    }
+  ],
+  "actual_checks": {
+    "bilingual_fenced_blocks_identical": true,
+    "fenced_blocks_per_language": 9,
+    "json_examples_parse": true,
+    "toml_configuration_parses": true,
+    "bash_examples_syntax_checked": true,
+    "archived_schema_argument_fields": [
+      {
+        "tool": "scene.overview",
+        "archived_schema_present": true,
+        "argument_fields_checked": true
+      },
+      {
+        "tool": "scene.inspect_actor",
+        "archived_schema_present": true,
+        "argument_fields_checked": true
+      },
+      {
+        "tool": "scene.capture_view",
+        "archived_schema_present": true,
+        "argument_fields_checked": true
+      },
+      {
+        "tool": "unrealcv.exec",
+        "archived_schema_present": true,
+        "argument_fields_checked": true
+      }
+    ],
+    "archived_schema_tool_count": 23,
+    "external_links": [
+      {
+        "url": "https://docs.unrealcv.org/en/latest/reference/commands.html",
+        "status": 200,
+        "final_url": "https://docs.unrealcv.org/en/latest/reference/commands.html"
+      },
+      {
+        "url": "https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/commands.html",
+        "status": 200,
+        "final_url": "https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/commands.html"
+      },
+      {
+        "url": "https://docs.unrealcv.org/en/latest/unrealcv_plus/runtime-mcp.html",
+        "status": 200,
+        "final_url": "https://docs.unrealcv.org/en/latest/unrealcv_plus/runtime-mcp.html"
+      },
+      {
+        "url": "https://github.com/UnrealZoo/unrealzoo-gym/blob/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/README.md",
+        "status": 200,
+        "final_url": "https://github.com/UnrealZoo/unrealzoo-gym/blob/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/README.md"
+      },
+      {
+        "url": "https://github.com/unrealcv/unrealcv-runtime-mcp",
+        "status": 200,
+        "final_url": "https://github.com/unrealcv/unrealcv-runtime-mcp"
+      },
+      {
+        "url": "https://github.com/unrealcv/unrealcv-runtime-mcp/blob/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/reference.md",
+        "status": 200,
+        "final_url": "https://github.com/unrealcv/unrealcv-runtime-mcp/blob/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/reference.md"
+      },
+      {
+        "url": "https://github.com/unrealcv/unrealcv-runtime-mcp/blob/main/reference.md",
+        "status": 200,
+        "final_url": "https://github.com/unrealcv/unrealcv-runtime-mcp/blob/main/reference.md"
+      },
+      {
+        "url": "https://github.com/unrealcv/unrealcv-runtime-mcp/tree/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3",
+        "status": 200,
+        "final_url": "https://github.com/unrealcv/unrealcv-runtime-mcp/tree/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3"
+      },
+      {
+        "url": "https://github.com/unrealcv/unrealcv-runtime-mcp/tree/main/examples/scene_generation_demo",
+        "status": 200,
+        "final_url": "https://github.com/unrealcv/unrealcv-runtime-mcp/tree/main/examples/scene_generation_demo"
+      }
+    ],
+    "http_links_all_200": true,
+    "current_repository_has_python_cli": false,
+    "current_repository_has_skill_directory": false
+  },
+  "findings": [
+    "Current public README supports direct Streamable HTTP at http://127.0.0.1:29998/mcp with JSON-RPC, JSON/SSE, sessions and protocol negotiation.",
+    "Hosted latest UnrealCV page and pinned UnrealCV source still describe older framed TCP, Python CLI, skill directory and staging ownership; public organization repository exists and current checkout lacks these CLI/skill paths.",
+    "Public current reference describes 36 tools while archived tools.json contains 23: guide intentionally makes live tools/list authoritative.",
+    "No public C++ server implementation, standalone server CLI, universal enable/port flag or authentication guarantee located.",
+    "Windows launch example uses executable layout recognized by pinned gym source; actual extraction directory is a placeholder."
+  ],
+  "caveats": [
+    "No Unreal Engine binary launched.",
+    "No real listener initialized; curl requests checked for syntax and protocol alignment only.",
+    "No runtime MCP tools, navigation, mutation, capture, GPU, or simulator behavior exercised.",
+    "Archived schema verifies example required/allowed field names, not live build capabilities.",
+    "Parent handles site navigation, complete build/tests, commit and deployment."
+  ]
+}
