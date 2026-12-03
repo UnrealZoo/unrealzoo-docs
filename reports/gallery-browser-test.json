@@ -1,0 +1,52 @@
+[
+  {
+    "checks": [
+      "gallery initialized",
+      "first batch has 24 cards",
+      "expansion focuses first new card after 24",
+      "expansion focuses first new card after 48",
+      "expansion focuses first new card after 72",
+      "expansion focuses first new card after 96",
+      "last expansion retains meaningful focus",
+      "empty state shown",
+      "reset restores first batch",
+      "search finds scenes across catalogue",
+      "accessible dialog opens",
+      "dialog owns focus and locks background scroll",
+      "external video deferred until requested",
+      "Escape closes and restores focus and scroll",
+      "no document-level horizontal overflow"
+    ],
+    "passed": 15,
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "language": "en"
+  },
+  {
+    "checks": [
+      "gallery initialized",
+      "first batch has 24 cards",
+      "expansion focuses first new card after 24",
+      "expansion focuses first new card after 48",
+      "expansion focuses first new card after 72",
+      "expansion focuses first new card after 96",
+      "last expansion retains meaningful focus",
+      "empty state shown",
+      "reset restores first batch",
+      "search finds scenes across catalogue",
+      "accessible dialog opens",
+      "dialog owns focus and locks background scroll",
+      "external video deferred until requested",
+      "Escape closes and restores focus and scroll",
+      "no document-level horizontal overflow"
+    ],
+    "passed": 15,
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "language": "zh"
+  }
+]

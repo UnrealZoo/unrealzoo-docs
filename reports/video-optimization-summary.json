@@ -1,0 +1,57 @@
+{
+  "mp4_logical_files": 100,
+  "mp4_unique": 54,
+  "actions": {
+    "unchanged": 44,
+    "reencoded": 9,
+    "lossless_faststart": 1
+  },
+  "mp4_bytes_before": 608825143,
+  "mp4_bytes_after": 305734781,
+  "mp4_saving_percent": 49.78282606833798,
+  "main_before_MiB": 307.12626361846924,
+  "main_after_MiB": 91.89646053314209,
+  "main_saving_percent": 70.07860563585619,
+  "main_ssim_full": 0.975158,
+  "main_source_video": {
+    "width": 1920,
+    "height": 1080,
+    "frames": 4331,
+    "video_duration": 173.24,
+    "audio": 1,
+    "fps": "25/1",
+    "codec": "h264",
+    "pix_fmt": "yuv420p"
+  },
+  "main_output_video": {
+    "width": 1920,
+    "height": 1080,
+    "frames": 4331,
+    "video_duration": 173.24,
+    "audio": 1,
+    "fps": "25/1",
+    "codec": "h264",
+    "pix_fmt": "yuv420p"
+  },
+  "gif": {
+    "animations": 27,
+    "truncated_proxy_count": 27,
+    "proxy_bytes": 104669181,
+    "complete_original_bytes": 670725797,
+    "playback_bytes": 349093314,
+    "complete_original_frames": 12734,
+    "playback_frames": 12734,
+    "ssim_sample_min": 0.948386,
+    "ssim_sample_max": 0.997364
+  },
+  "gif_saving_percent_from_complete_original": 47.95290183240112,
+  "gif_before_MiB": 639.6539659500122,
+  "gif_after_MiB": 332.9213275909424,
+  "archive_media_bytes_after": 675276839,
+  "range_test": {
+    "status": 206,
+    "content_range": "bytes 1000000-1001023/182454873",
+    "body_bytes": 1024
+  },
+  "main_after_MB": 96.360423
+}

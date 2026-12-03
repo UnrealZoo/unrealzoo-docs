@@ -1,0 +1,104 @@
+[
+  {
+    "path": "docs/en/notion/assets/1552621c-4d8a-802e-8629-c62b142784d0.mp4",
+    "original_audio": {
+      "sha256": "6d42e2de6c16e0fac717c62b1fc2a86733e791576c5fba271d69b6293301bcd8",
+      "packets": 1004
+    },
+    "output_audio": {
+      "sha256": "6d42e2de6c16e0fac717c62b1fc2a86733e791576c5fba271d69b6293301bcd8",
+      "packets": 1004
+    },
+    "identical": true
+  },
+  {
+    "path": "docs/en/notion/assets/1b12621c-4d8a-80be-8af0-e71582701756.mp4",
+    "original_audio": {
+      "sha256": "427a203454ef81379adabf0f0bc461223f53066c907961087f67e0a703527a3e",
+      "packets": 7466
+    },
+    "output_audio": {
+      "sha256": "427a203454ef81379adabf0f0bc461223f53066c907961087f67e0a703527a3e",
+      "packets": 7466
+    },
+    "identical": true
+  },
+  {
+    "path": "docs/en/notion/assets/1d24ef94-3dd6-4fd0-a8ce-a781452cb896.mp4",
+    "original_audio": {
+      "sha256": "da7e57c93bb7f731afc92f734b553b5713291bc0e0f2828834277f24cc9df852",
+      "packets": 743
+    },
+    "output_audio": {
+      "sha256": "da7e57c93bb7f731afc92f734b553b5713291bc0e0f2828834277f24cc9df852",
+      "packets": 743
+    },
+    "identical": true
+  },
+  {
+    "path": "docs/en/notion/assets/82093475-2953-4070-8acc-2b930bd63cfd.mp4",
+    "original_audio": {
+      "sha256": "f81bce5ee1f75a013ecd4c1d2909ec014fee8f8416de1f0bca4dfc968b49371d",
+      "packets": 495
+    },
+    "output_audio": {
+      "sha256": "f81bce5ee1f75a013ecd4c1d2909ec014fee8f8416de1f0bca4dfc968b49371d",
+      "packets": 495
+    },
+    "identical": true
+  },
+  {
+    "path": "docs/en/notion/assets/8cb71647-44b5-476f-9f83-3a2e99a74b71.mp4",
+    "original_audio": {
+      "sha256": "e2c2df8f9ef05e4aac6934d974c44a7b97b61228bb97811b132d9d1538597bef",
+      "packets": 682
+    },
+    "output_audio": {
+      "sha256": "e2c2df8f9ef05e4aac6934d974c44a7b97b61228bb97811b132d9d1538597bef",
+      "packets": 682
+    },
+    "identical": true
+  },
+  {
+    "path": "docs/en/notion/assets/9a79df9e-5f5d-42bc-a058-38d25a209d60.mp4",
+    "original_audio": {
+      "sha256": "9f817cabbd7ec272eec32f5c004e6c97198be9f221e6e38e78f4a10ecbbf034f",
+      "packets": 541
+    },
+    "output_audio": {
+      "sha256": "9f817cabbd7ec272eec32f5c004e6c97198be9f221e6e38e78f4a10ecbbf034f",
+      "packets": 541
+    },
+    "identical": true
+  },
+  {
+    "path": "docs/en/notion/assets/ab99f33e-0d34-49ca-a04e-5a1884b73b2e.mp4",
+    "original_audio": null,
+    "output_audio": null,
+    "identical": true
+  },
+  {
+    "path": "docs/en/notion/assets/b120f7db-d2f1-4de9-8542-2ffe234686f4.mp4",
+    "original_audio": null,
+    "output_audio": null,
+    "identical": true
+  },
+  {
+    "path": "docs/en/notion/assets/bff6005d-1d1d-45b2-ba40-4d07d0c2881a.mp4",
+    "original_audio": {
+      "sha256": "7a86e395bae5eaf1bcf9a04c6311a9789a8802597e6b6fa133f0e49562773181",
+      "packets": 607
+    },
+    "output_audio": {
+      "sha256": "7a86e395bae5eaf1bcf9a04c6311a9789a8802597e6b6fa133f0e49562773181",
+      "packets": 607
+    },
+    "identical": true
+  },
+  {
+    "path": "docs/en/notion/assets/fce7cedc-0abb-4e21-bcd6-6973c1ff0184.mp4",
+    "original_audio": null,
+    "output_audio": null,
+    "identical": true
+  }
+]

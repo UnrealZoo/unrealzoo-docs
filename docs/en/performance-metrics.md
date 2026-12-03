@@ -14,7 +14,7 @@
 Capture-throughput and serialized end-to-end values measure different parts of
 the observation workflow and should not be compared as the same metric. Actual
 Gym step performance also depends on the scene, enabled modalities, agent count,
-and hardware. See the [v3.1 changelog](doc/CHANGELOG_v3.1.md) for the recorded
+and hardware. See the [v3.1 changelog](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/CHANGELOG_v3.1.md) for the recorded
 benchmark scope.
 
 ---

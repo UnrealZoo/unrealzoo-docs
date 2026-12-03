@@ -1,63 +1,65 @@
 # Playable Entities
 
-# Interactive embodied agents
+> **Build-dependent Blueprint reference.** The tables and demo actor/class names below preserve the original UnrealZoo examples; they are not a universal UnrealCV command contract. Use exact actor names from `vget /objects` and class/asset paths from your matching map JSON. The generic `vbp` dispatcher does not enumerate each actor’s Blueprint functions. Check the packaged Blueprint (or `vreflect <actor> functions` only when that reflection command is supported). Current Python mappings: [Character_API](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/gym_unrealcv/envs/agent/character.py); [open-source vs development commands](unrealcv.md). Do not run raw `vbp` lines as Python: enter them in the UE console or send the string with `api.client.request(...)`.
+
+## Interactive embodied agents
 
 We've created a range of interactive agents to address different training needs, like object tracking, autonomous driving, indoor/outdoor navigation, and drone tasks. Researchers can easily choose the agent types and environments they need for training. Our platform covers six main types of agents: virtual humans, animals, cars, motorcycles, and drones.
 
 Each agent type shares most API interfaces, including control of movement, navigation, and texture adjustments. Plus, we are developing interaction features among agents.
 
-# Showcase of different agents
+## Showcase of different agents
 
-## Human Character 🚶🏻‍♂️🚶🏻‍♀️
+### Human Character 🚶🏻‍♂️🚶🏻‍♀️
 
  A diverse range of mesh bodies for virtual characters are used to construct rich and highly realistic environments. These virtual characters can be employed to create dense crowds and simulate real urban scenes, and each character can be controlled and randomly change appearance through our API interfaces.
 
 ![](assets/8053ac76164eb85556855d05dacea84.png)
 
 
-## Animals 🐘 🐕 🐎 🐧 🐢 🐖 🐏 🐂
+### Animals 🐘 🐕 🐎 🐧 🐢 🐖 🐏 🐂
 
 
 ![](assets/bbf0fa8c2237b1140eb85a8bcd25fcb.png)
 
-## Vehicle 🏍️ 🚗
+### Vehicle 🏍️ 🚗
 
 We also have developed various types of vehicles including cars and motorcycles. These can be utilized for additional tasks such as autonomous driving and simulating dynamic traffic scenes.
 
-### UE4
+#### UE4
 
 ![](assets/e2b28bdef79dd1988b8a29621e91b8c.png)
 
-### UE5 
+#### UE5
 
 💡Please note that, in the latest UE5 version, to support more realistic chaos system, each vehicle has its own class name, set_app cannot change the appearance anymore. If you want to use another vehicle, please spawn a new instance vehicle.
 
 ![](assets/image.png)
 
-## Drone 🛩️
+### Drone 🛩️
 
 The drone can be controlled like vehicles through our APIs. It can be used for multi-agent collaboration or anomaly detection tasks, etc.
 
 ![](assets/6bb42da16d76f3d2235b7176c6acb4a.png)
 
 
-## Mobile Robot 🤖
+### Mobile Robot 🤖
 
 
 ![](assets/Untitled.png)
 
 
-## Pickable Object 🧸
+### Pickable Object 🧸
 
 human character could use set_pickup to pick/drop the item, researchers could use api to set them anywhere in the map and use set_app to change its appearance. 
 
 ![](assets/image.png)
 
-# APIs: 
+## APIs:
 
 We utilize the BluePrint Function in Unreal Engine to construct these APIs for controlling the agent. Developers could directly call them via UnrealCV in the built-in console or Python code, following the UnrealCV command system:
 
-```python
+```text
 vbp [obj_name] [func_name] [arg1] [arg2] …
 ```
 
@@ -69,6 +71,8 @@ arg  is the input parameter for the blueprint function, such as the goal locatio
 
 
 > 💡The following linked pages detail the Blueprint APIs for each type of playable entity
+
+[Human](human.md) · [Animal](animal.md) · [Drivable Vehicles](drivable-vehicles.md) · [Drone](drone.md) · [Mobile Robots](mobile-robots.md) · [Pickable Object](pickable-object.md)
 
 
 Class Name：BP_Character_C 
@@ -91,16 +95,6 @@ Class Name: BP_animal_C
 | set_acc | {acceleration} |  | set the max acceleration of the agent object |
 | set_phy  | {value} |  | simulate physics, 0: turn off, 1 :turn on |
 | set_app  | {id} |  | set the appearance of the agent object, id: 0~27 |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-
 Mobile Rbots share the same class with human characters (BP_character_C), developers could directly use set_app to change the mesh into robotdog(id:20~33).
 
 
@@ -118,12 +112,9 @@ Mobile Rbots share the same class with human characters (BP_character_C), develo
 | set_app  | {id} |  | set the appearance of the agent object, id: 20~33 |
 | set_photo_mode |  |  | Switch the perspective to the first-person view of the agent. Change it back to the third-person view while executing the command a second time. |
 | generate_nav_goal |  | { ”nav_goal”: “X=0.00 Y=0.00 Z=0.00” } | generate a reachable goal location around the agent, return the location. |
-|  |  |  |  |
 | get_hit |  | { ”hitresult”: “true(or false)” } | get the hit flag(with other target or static object) of the agent object, return true or false. |
 | get_speed |  | { ”speed”: “0.000” } | get the agent’s linear velocity, return value |
 | get_angle |  | { ”angle”: “0.000” } | get the agent’s angular velocity, return value |
-|  |  |  |  |
-
 Class Name: BP_Drone01_C
 
 | BP_function | input  | output  | help |
@@ -136,16 +127,6 @@ Class Name: BP_Drone01_C
 | set_phy  | {value} |  | simulate physics, 0: turn off, 1 :turn on |
 | set_cam | {x} {y} {z} {row} {pitch} {yaw}  |  | set the camera pose relative to the actor |
 | set_viewport |  |  | After executing this command, the Game window will display the agent's first-person perspective. Enter the command again to switch the window to display the free-roaming perspective. |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-
-
 This interactive must be incorporated with a human character
 
 vbp {character name} set_pickup 
@@ -160,27 +141,27 @@ vbp {instance_name} {bp_function} {args1} {args2} ...
 | is_picked |  | { “is_picked”：“0” } | return the object state, is picked or not (0/1) |
 | set_app  | {id} |  | set the appearance of the agent object, id: 0~20 |
 
-## 💡Hint
+### 💡Hint
 
 You could manually spawn pickable objects and set their location by calling the unrealcv api:
 
-self.unrealcv.set_new_obj(self, class_name, obj_name) 
+self.unrealcv.set_new_obj(class_name, obj_name)
 
-self.unrealcv.set_obj_location(self, obj, loc)
+self.unrealcv.set_obj_location(obj, loc)
 
 Example:
 
-self.unrealcv.set_new_obj(self, BP_GrabMoveDrop_C, pickable_object_1)  
+self.unrealcv.set_new_obj('BP_GrabMoveDrop_C', 'pickable_object_1')
 
-self.unrealcv.set_obj_location(self, pickable_object_1, [0,0,100])
+self.unrealcv.set_obj_location('pickable_object_1', [0, 0, 100])
 
 
 
-# Examples
+## Examples
 
 ### 1. Basic movement control
 
-```python
+```text
 vbp bp_character_2 set_move 0 100
 vbp bp_character_2 set_move 20 100
 # Control the movement of the agent step by step, 
@@ -193,7 +174,7 @@ vbp bp_character_2 set_move 20 100
 
 ### 2. Advanced movement control
 
-```python
+```text
 # For further complex environment exploration task 
 
 vbp bp_character_2 set_crouch 
@@ -203,7 +184,7 @@ vbp bp_character_2 set_move 0 100
 
 <video controls playsinline preload="metadata" width="640" src="../assets/Collection_-_虚幻编辑器_2024-04-22_11-12-05_set_crouch.mp4" style="max-width:100%"></video>
 
-```python
+```text
 vbp bp_character_2 set_move 45 100
 vbp bp_character_2 set_jump 
 # while agent faces some low obstacles, the agent could jump and climb over the obstacles
@@ -211,7 +192,7 @@ vbp bp_character_2 set_jump
 
 <video controls playsinline preload="metadata" width="640" src="../assets/Collection_-_虚幻编辑器_2024-04-22_11-25-50_jump.mp4" style="max-width:100%"></video>
 
-```python
+```text
 vbp bp_character_2 set_liedown 100 0
 vbp bp_character_2 set_standup 
 # Simulate the actions of falling down， given the direction of falling, 
@@ -222,15 +203,15 @@ vbp bp_character_2 set_standup
 
 ### 3. Control movement via navigation system
 
-```python
-vbp bp_character_2 nav_to_object bp_animal_2 200
+```text
+vbp bp_character_2 nav_to_target bp_animal_2 200
 # using navigation system control the bp_character move to a specific object (bp_animal_2),
 # and stop when reaching a radius range of 200 
 ```
 
 <video controls playsinline preload="metadata" width="640" src="../assets/Collection_-_虚幻编辑器_2024-04-23_15-29-46_nav_to_object_natrue.mp4" style="max-width:100%"></video>
 
-```python
+```text
 vbp Sport_2 set_viewport
 vbp bp_basecar_2 nav_to_goal -1620 -3071 487
 vbp Sport_2 set_viewport
@@ -244,7 +225,7 @@ vbp Sport_2 set_viewport
 
 ### 4. Pick/Drop up an object
 
-```python
+```text
 vbp bp_character_2 set_pickup
 # Display the Third-person view of human agent.
 # When the human agent reached in the range of interactive object, 
@@ -258,13 +239,15 @@ vbp bp_character_2 set_pickup
 
 ### 5. Open a door
 
-```python
-vbp bp_character_2 set_opendoor 1 #open door
-vbp bp_character_2 set_opendoor 0 #close door
+```text
+# open door
+vbp bp_character_2 set_open_door 1
+# close door
+vbp bp_character_2 set_open_door 0
 
 # Display the First-person view of human agent.
 # When the human agent reached in the range of interactive door, 
-#'set_opendoor' command or press keyboard 'E' will trigger the door interaction animation. 
+#'set_open_door' command or press keyboard 'E' will trigger the door interaction animation.
 ```
 
 <video controls playsinline preload="metadata" width="640" src="../assets/Open_Door.mp4" style="max-width:100%"></video>

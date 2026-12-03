@@ -1,5 +1,7 @@
 # 更新日志
 
+> 下方保留历史发布记录，并非当前运行时契约。可选感知、LiDAR、录制、PAK 与标注功能需核对服务端准确模板；当前客户端扩展 API 使用 `UnrealCvPlusAPI`。见 [UnrealCV](unrealcv.md) 与[权威开发指令清单](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/commands.html)。
+
 本文件记录本项目所有值得注意的变更。
 
 ## [v3.0-stage] - 2026-04-13
@@ -18,7 +20,7 @@
   - 无人机支持 `DronePoseTracker` 自动跟随和键盘覆盖。
   - 稳定的逐回合编队设置，无人机生成高度 +2m，以及 2x2 观测拼接。
 - 新增键盘动物追踪示例：`example/tracking/basic/tracking_keyboard_animal.py`。
-- `generate_env_config.py` 新增平台二进制模板工作流：
+- [`generate_env_config.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/generate_env_config.py) 新增平台二进制模板工作流：
   - `ENV_BIN_TEMPLATE_LINUX`
   - `ENV_BIN_TEMPLATE_WIN`
   - `ENV_BIN_TEMPLATE_MAC`
@@ -28,7 +30,7 @@
 
 ### 变更
 
-- 重构 `generate_env_config.py` 以支持：
+- 重构 [`generate_env_config.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/generate_env_config.py) 以支持：
   - 基于模板的二进制路径生成；
   - 使用 `asset_path` 的统一智能体模板（替代固定的预置 actor 条目）；
   - UE5 备份字段复用（`height`、`safe_start`、`reset_area`）。
@@ -55,7 +57,7 @@
   - navigation
   - multi_agent
   - legacy/wip 区域
-- 更新 `example/README.md`，加入新的分类示例索引。
+- 更新 [`example/README.md`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/README.md)，加入新的分类示例索引。
 - 更新根目录 `README.md` 的示例命令为新路径。
 
 ### 修复
@@ -71,13 +73,13 @@
 - 对于生成的 JSON，用户应在运行依赖目标的导航工作流之前选择或设置导航目标。
 - 混合种群场景应在种群包装器应用**之前**显式设置 `env.unwrapped.agents_category`。
   - 错误时序：`env.reset()` → `agents_category = [...]` → wrapper（将不会生效）
-  - 正确时序：`agents_category = [...]` → `env.reset()` → wrapper
+  - 正确时序：`agents_category = [...]` → wrapper → `env.reset()`
 - 依赖固定 `agents.{name}` 预置的旧工作流应迁移到基于模板的 `agents.{category}` + 运行时种群。
   - **为何迁移**：基于模板的生成将地图 JSON 与实例数量解耦，从而无需编辑 JSON 即可实现动态种群变化和混合类别实验。
 
 ### 注意
 
-- 部分旧示例已被移动/替换；请优先使用 `example/README.md` 中列出的新路径。
+- 部分旧示例已被移动/替换；请优先使用 [`example/README.md`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/README.md) 中列出的新路径。
 
 ### UnrealCV+ 插件
 
@@ -145,11 +147,11 @@ v3.0 阶段 UnrealCV+ 重要变更摘要。
 
 ---
 
-# UnrealZoo v3.1 更新日志
+## UnrealZoo v3.1 更新日志
 
 状态：**开发快照**
 版本：**v3.1**
-范围基线：[`v3.0-stage`](CHANGELOG_v4.md) 之后的变更
+范围基线：[`v3.0-stage`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/CHANGELOG_v4.md) 之后的变更
 
 本文档在根 README、教程、GIF 和示例索引重组之前，确定下一次 UnrealZoo 重大更新的功能边界。
 它将终端用户的 UnrealZoo 功能与发布中包含的更广泛的 UnrealCV+ 平台改进区分开来。
@@ -161,7 +163,7 @@ UnrealCV+ 标签意味着某项能力首先在 UnrealZoo 构建中开发和验�
 
 - 为 `BP_Drone_customized` 新增目标导向的 3D 飞行，具备碰撞避免、路径平滑，并通过现有基于物理的飞行控制实现自动朝向。
 - 新增 `nav_update_collision`，用于在 reset 期间缩放或外观变化后刷新碰撞包络，同时提供导航状态、停止和手动释放 API。
-- **需要包含此功能的更新版 v3.1.4 环境包；** 仅更新 Python 仓库是不够的。请参阅[使用指南](../example/new_features/README.md#3d-drone-navigation-v314)。
+- **需要包含此功能的更新版 v3.1.4 环境包；** 仅更新 Python 仓库是不够的。请参阅[使用指南](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/README.md#3d-drone-navigation-v314)。
 
 ## 发布亮点
 
@@ -224,7 +226,7 @@ UnrealCV+ 标签意味着某项能力首先在 UnrealZoo 构建中开发和验�
 - 新增社交动作的 montage 播放和停止处理。
 - 将 `SocialAnimsBundle2` 内容打包到 UnrealZoo 构建中，包括派对、女性和车内动画组。
 - 动画名称示例包括 `AirKiss`、`DrinkAndTalk`、`FemaleLaugh`、`Reading`、`Selfy`、`SmallTalk`、`Smoking` 和 `SpeakOnPhone`。
-- 输入为 `AM_` 之后区分大小写的后缀；请参阅[完整参数列表](../example/new_features/README.md#5-character-social-animations)。
+- 输入为 `AM_` 之后区分大小写的后缀；请参阅[完整参数列表](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/README.md#5-character-social-animations)。
 
 #### 6. 通过动态 PAK 加载用户提供的 3DGS 环境
 
@@ -283,14 +285,14 @@ UnrealCV+ 标签意味着某项能力首先在 UnrealZoo 构建中开发和验�
 
 ## 示例与媒体
 
-- [`suburb_street_slam.py`](../example/new_features/suburb_street_slam.py)
+- [`suburb_street_slam.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/suburb_street_slam.py)
   演示操控者控制的 LiDAR 街道建图。
-- [`lidar_visualization.py`](../example/new_features/lidar_visualization.py)
+- [`lidar_visualization.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/lidar_visualization.py)
   可视化单个 LiDAR 观测和累积地图。
-- [`parkour/demo.py`](../example/mujoco/parkour/demo.py) 演示 Unreal 渲染场景中的 MuJoCo Go1 控制。
-- [`realtime_scene_occupancy_gpu.py`](../example/new_features/realtime_scene_occupancy_gpu.py)
+- [`parkour/demo.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/mujoco/parkour/demo.py) 演示 Unreal 渲染场景中的 MuJoCo Go1 控制。
+- [`realtime_scene_occupancy_gpu.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/realtime_scene_occupancy_gpu.py)
   在四个 GPU 实例化视图中渲染实时[共享内存](https://docs.unrealcv.org/en/latest/reference/unrealzoo_capture_transport.html)占据数据。
-- [`drone_mesh_switch_demo.py`](../example/new_features/drone_mesh_switch_demo.py)
+- [`drone_mesh_switch_demo.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/drone_mesh_switch_demo.py)
   在活动 pawn 上循环切换可用的无人机外观。
 - 打包二进制命令
   `vset /action/game/level /Game/3dgs/custom_3dgs` 演示在保留 UnrealZoo 接口的同时加载外部 3DGS 关卡。

@@ -5,7 +5,7 @@
 }
 .sg-toolbar {
   position: sticky;
-  top: 0;
+  top: 2.4rem; /* Keep filters below the fixed Material header. */
   z-index: 20;
   background: var(--md-default-bg-color, #fff);
   padding: 12px 0 10px;
@@ -164,7 +164,13 @@
   margin-bottom: 10px;
 }
 .sg-modal-head h3 { margin: 0; font-size: 1.15rem; }
+.sg-modal details { border: 1px solid var(--uz-border, #dce3ea); border-radius: 8px; padding: 8px 12px; margin-bottom: 12px; }
+.sg-modal summary { cursor: pointer; font-size: .82rem; padding: 4px 0; }
+.sg-modal :is(button, a, summary):focus-visible { outline: 2px solid var(--md-accent-fg-color, #087f8c); outline-offset: 3px; }
+.sg-modal a { color: var(--md-typeset-a-color, #086c80); }
 .sg-modal-close {
+  min-width: 44px;
+  min-height: 44px;
   font-size: 1.3rem;
   line-height: 1;
   cursor: pointer;
@@ -199,3 +205,15 @@
   white-space: nowrap;
 }
 .sg-link:hover { text-decoration: underline; }
+.sg-more {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  border: 1px solid var(--md-default-fg-color--lighter, #ccc);
+  border-radius: 8px;
+  background: var(--md-default-bg-color, #fff);
+  color: var(--md-default-fg-color, #333);
+  cursor: pointer;
+}
+.sg-more[hidden] { display: none; }
+[id^="scene-"] { scroll-margin-top: 5rem; }

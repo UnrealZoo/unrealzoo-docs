@@ -28,9 +28,37 @@
     select.innerHTML = opts.join('');
   }
 
-  fetch(dataUrl).then(function (r) { return r.json(); }).then(function (data) {
+  // A shared table anchor remains reachable even after its details are closed.
+  function revealAnchor() {
+    var id;
+    try { id = decodeURIComponent(window.location.hash.slice(1)); } catch (e) { return; }
+    var target = document.getElementById(id);
+    if (!target) return;
+    var parent = target.parentElement;
+    while (parent) {
+      if (parent.tagName === 'DETAILS') parent.open = true;
+      parent = parent.parentElement;
+    }
+    target.scrollIntoView();
+  }
+  window.addEventListener('hashchange', revealAnchor);
+  if (window.location.hash) revealAnchor();
+
+  fetch(dataUrl).then(function (r) {
+    if (!r.ok) throw new Error('Gallery data: ' + r.status);
+    return r.json();
+  }).then(function (data) {
     L = data.labels || data;
     var scenes = data.scenes || [];
+    // Native details start open for no-JS readers; the grid is the compact view.
+    if (!window.location.hash) {
+      var tableAnchor = document.getElementById('scene-abandoned-district');
+      var tableParent = tableAnchor;
+      while (tableParent) {
+        if (tableParent.tagName === 'DETAILS') tableParent.open = false;
+        tableParent = tableParent.parentElement;
+      }
+    }
 
     /* ---- 工具栏 ---- */
     var bar = el('div', 'sg-toolbar');
@@ -38,10 +66,12 @@
     var search = el('input', 'sg-search');
     search.type = 'search';
     search.placeholder = L.search || 'Search scenes...';
+    search.setAttribute('aria-label', search.placeholder);
     row.appendChild(search);
     var clear = el('button', 'sg-btn', L.clear || 'Clear');
     row.appendChild(clear);
     var count = el('span', 'sg-count', '');
+    count.setAttribute('aria-live', 'polite');
     row.appendChild(count);
     bar.appendChild(row);
 
@@ -53,30 +83,71 @@
     populate(selSt, uniq(scenes.map(function (s) { return s.style; }).reduce(function (a, b) { return a.concat(b); }, [])), L.style || 'Style');
     populate(selT, uniq(scenes.map(function (s) { return s.tasks; }).reduce(function (a, b) { return a.concat(b); }, [])), L.task || 'Task');
     populate(selU, uniq(scenes.map(function (s) { return s.ue; })), L.ue || 'UE');
-    [selC, selS, selSt, selT, selU].forEach(function (s) { frow.appendChild(s); });
+    [selC, selS, selSt, selT, selU].forEach(function (s, i) {
+      s.setAttribute('aria-label', [L.category || 'Category', L.scale || 'Scale', L.style || 'Style', L.task || 'Task', L.ue || 'UE'][i]);
+      frow.appendChild(s);
+    });
     bar.appendChild(frow);
     root.appendChild(bar);
 
     /* ---- 网格 ---- */
     var grid = el('div', 'sg-grid');
     root.appendChild(grid);
+    var pageSize = 24;
+    var limit = pageSize;
+    var more = el('button', 'sg-more', data.lang === 'zh' ? '显示更多场景' : 'Show more scenes');
+    more.type = 'button';
+    more.addEventListener('click', function () {
+      var previousCount = grid.querySelectorAll('.sg-card').length;
+      limit += pageSize;
+      render();
+      var titles = grid.querySelectorAll('.sg-name');
+      if (titles[previousCount]) titles[previousCount].focus();
+    });
+    root.appendChild(more);
 
     /* ---- 弹层 ---- */
     var modal = el('div', 'sg-modal');
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.setAttribute('aria-labelledby', 'sg-detail-title');
+    var previousFocus = null;
+    var previousOverflow = '';
     var box = el('div', 'sg-modal-box');
     modal.appendChild(box);
     document.body.appendChild(modal);
     modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
+    document.addEventListener('keydown', function (e) {
+      if (!modal.classList.contains('open')) return;
+      if (e.key === 'Escape') { e.preventDefault(); closeModal(); return; }
+      if (e.key === 'Tab') {
+        var focusable = Array.prototype.filter.call(box.querySelectorAll('button, a[href], summary, video[controls], iframe'), function (node) { return node.getClientRects().length > 0; });
+        if (!focusable.length) return;
+        var first = focusable[0], last = focusable[focusable.length - 1];
+        if (e.shiftKey && (document.activeElement === first || !modal.contains(document.activeElement))) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && (document.activeElement === last || !modal.contains(document.activeElement))) { e.preventDefault(); first.focus(); }
+      }
+    });
 
-    function closeModal() { modal.classList.remove('open'); box.innerHTML = ''; }
+    function closeModal() {
+      if (!modal.classList.contains('open')) return;
+      modal.classList.remove('open');
+      box.innerHTML = '';
+      document.body.style.overflow = previousOverflow;
+      if (previousFocus && previousFocus.isConnected) previousFocus.focus();
+    }
 
     function openDetail(s) {
+      previousFocus = document.activeElement;
+      previousOverflow = document.body.style.overflow;
       box.innerHTML = '';
       var head = el('div', 'sg-modal-head');
       var h3 = el('h3', null, s.name);
+      h3.id = 'sg-detail-title';
       head.appendChild(h3);
       var x = el('button', 'sg-modal-close', '×');
+      x.type = 'button';
+      x.setAttribute('aria-label', data.lang === 'zh' ? '关闭详情' : 'Close details');
       x.onclick = closeModal;
       head.appendChild(x);
       box.appendChild(head);
@@ -88,15 +159,23 @@
         box.appendChild(im);
       }
       if (s.videoEmbed) {
+        var demo = document.createElement('details');
+        var summary = el('summary', null, L.video || 'Demo video');
+        demo.appendChild(summary);
         var fr = document.createElement('iframe');
-        fr.src = s.videoEmbed;
         fr.loading = 'lazy';
         fr.allowFullscreen = true;
         fr.title = s.name;
-        box.appendChild(fr);
+        demo.appendChild(fr);
+        demo.addEventListener('toggle', function () {
+          if (demo.open && !fr.getAttribute('src')) fr.src = s.videoEmbed;
+        });
+        box.appendChild(demo);
       } else if (s.videoLocal) {
         var vd = document.createElement('video');
-        vd.src = assetBase + s.videoLocal;
+        // Local demo clips live beside the scenes directory, not inside it.
+        vd.src = assetBase + s.videoLocal.replace(/^scenes\//, '');
+        vd.preload = 'none';
         vd.controls = true;
         vd.loop = true;
         vd.muted = true;
@@ -156,11 +235,23 @@
         links.appendChild(document.createTextNode(' · '));
       });
       var l3 = el('a', null, L.table || 'Full attribute table');
-      l3.href = s.anchor || '#';
-        l3.onclick = function () { closeModal(); };
+      l3.href = s.anchor || '#scene-list';
+      l3.onclick = function () {
+        closeModal();
+        // Also reveal a closed table when the current hash is unchanged.
+        var target = s.anchor && document.getElementById(s.anchor.slice(1));
+        var parent = target;
+        while (parent) {
+          if (parent.tagName === 'DETAILS') parent.open = true;
+          parent = parent.parentElement;
+        }
+      };
       links.appendChild(l3);
       box.appendChild(links);
       modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      box.scrollTop = 0;
+      x.focus();
     }
 
     /* ---- 渲染 ---- */
@@ -185,6 +276,7 @@
       scenes.forEach(function (s) {
         if (!matches(s, q)) return;
         shown++;
+        if (shown > limit) return;
         var card = el('div', 'sg-card');
         if (s.img) {
           var im = el('img', 'sg-thumb');
@@ -221,15 +313,19 @@
       if (!shown) {
         grid.appendChild(el('div', 'sg-empty', L.noResult || 'No scene matches your filters.'));
       }
-      count.textContent = shown + ' / ' + scenes.length;
+      count.textContent = data.lang === 'zh'
+        ? '显示 ' + Math.min(shown, limit) + ' / ' + shown + ' 个结果 · 共 ' + scenes.length + ' 个场景'
+        : 'Showing ' + Math.min(shown, limit) + ' of ' + shown + ' results · ' + scenes.length + ' scenes total';
+      more.hidden = shown <= limit;
     }
 
-    search.addEventListener('input', render);
-    [selC, selS, selSt, selT, selU].forEach(function (s) { s.addEventListener('change', render); });
+    function resetPage() { limit = pageSize; render(); }
+    search.addEventListener('input', resetPage);
+    [selC, selS, selSt, selT, selU].forEach(function (s) { s.addEventListener('change', resetPage); });
     clear.addEventListener('click', function () {
       search.value = '';
       [selC, selS, selSt, selT, selU].forEach(function (s) { s.value = ''; });
-      render();
+      resetPage();
     });
     render();
   }).catch(function (e) {

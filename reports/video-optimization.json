@@ -1,0 +1,1871 @@
+[
+  {
+    "source_sha256": "6cf1c818dd7deb551c2dfb7dfa66a7ad0698c85771b6135962e03423cbcd891a",
+    "paths": [
+      "docs/en/assets/85ea109a40109f68a5b11bab3ec51734.mp4",
+      "docs/zh/assets/85ea109a40109f68a5b11bab3ec51734.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 1311770,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 1311770,
+    "output_sha256": "6cf1c818dd7deb551c2dfb7dfa66a7ad0698c85771b6135962e03423cbcd891a",
+    "source_probe": {
+      "width": 1280,
+      "height": 768,
+      "frames": 399,
+      "video_duration": 13.3,
+      "audio": 1,
+      "fps": "30/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 768,
+      "frames": 399,
+      "video_duration": 13.3,
+      "audio": 1,
+      "fps": "30/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "4d2dcb9869745650b397b2f05568446f24e2240383a9012ca8e4bf940b2d051d",
+    "paths": [
+      "docs/en/assets/Car_humanDemonstration.mp4",
+      "docs/zh/assets/Car_humanDemonstration.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 5921580,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 5921580,
+    "output_sha256": "4d2dcb9869745650b397b2f05568446f24e2240383a9012ca8e4bf940b2d051d",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 780,
+      "video_duration": 32.5325,
+      "audio": 1,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 780,
+      "video_duration": 32.5325,
+      "audio": 1,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "e4fb82ff2ae8d9f1922d0443bae3df44bc6c644f46911c3418edc3105bc42dc9",
+    "paths": [
+      "docs/en/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_10-29-14_set_move_2.mp4",
+      "docs/zh/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_10-29-14_set_move_2.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 553112,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 553112,
+    "output_sha256": "e4fb82ff2ae8d9f1922d0443bae3df44bc6c644f46911c3418edc3105bc42dc9",
+    "source_probe": {
+      "width": 1280,
+      "height": 704,
+      "frames": 348,
+      "video_duration": 11.6116,
+      "audio": 1,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 704,
+      "frames": 348,
+      "video_duration": 11.6116,
+      "audio": 1,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "cbe19e6372c85a22fb632065e8d2b97d206826c833f28393f7b21a4db86df11a",
+    "paths": [
+      "docs/en/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_10-35-27_liedown.mp4",
+      "docs/zh/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_10-35-27_liedown.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 627821,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 627821,
+    "output_sha256": "cbe19e6372c85a22fb632065e8d2b97d206826c833f28393f7b21a4db86df11a",
+    "source_probe": {
+      "width": 1280,
+      "height": 704,
+      "frames": 390,
+      "video_duration": 13.013,
+      "audio": 1,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 704,
+      "frames": 390,
+      "video_duration": 13.013,
+      "audio": 1,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "2701b7a99cfc47070856661fa78f6c91b00fd3489d8619a4311148f1546b0837",
+    "paths": [
+      "docs/en/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_11-12-05_set_crouch.mp4",
+      "docs/zh/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_11-12-05_set_crouch.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 442856,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 442856,
+    "output_sha256": "2701b7a99cfc47070856661fa78f6c91b00fd3489d8619a4311148f1546b0837",
+    "source_probe": {
+      "width": 1280,
+      "height": 704,
+      "frames": 438,
+      "video_duration": 14.6146,
+      "audio": 1,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 704,
+      "frames": 438,
+      "video_duration": 14.6146,
+      "audio": 1,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "d50737d0d6c05521ba9e0b7cd65bf16e335298e6568ef1d5d4781133ebb7adef",
+    "paths": [
+      "docs/en/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_11-25-50_jump.mp4",
+      "docs/zh/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_11-25-50_jump.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 563896,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 563896,
+    "output_sha256": "d50737d0d6c05521ba9e0b7cd65bf16e335298e6568ef1d5d4781133ebb7adef",
+    "source_probe": {
+      "width": 1280,
+      "height": 704,
+      "frames": 476,
+      "video_duration": 15.882533,
+      "audio": 1,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 704,
+      "frames": 476,
+      "video_duration": 15.882533,
+      "audio": 1,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "6022c4440adb6697355e2e4f7eb1bbd5a0592fea3cbaf7a31ce8bb32b26303dd",
+    "paths": [
+      "docs/en/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-23_15-29-46_nav_to_object_natrue.mp4",
+      "docs/zh/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-23_15-29-46_nav_to_object_natrue.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 1552560,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 1552560,
+    "output_sha256": "6022c4440adb6697355e2e4f7eb1bbd5a0592fea3cbaf7a31ce8bb32b26303dd",
+    "source_probe": {
+      "width": 1280,
+      "height": 706,
+      "frames": 318,
+      "video_duration": 10.6106,
+      "audio": 1,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 706,
+      "frames": 318,
+      "video_duration": 10.6106,
+      "audio": 1,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "487ff72fe344e1cea0e496ea04991fb8ce58a84071ca932e2fb945bb509b36e7",
+    "paths": [
+      "docs/en/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-23_18-13-10_motorbike_nav_to_goal.mp4",
+      "docs/zh/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-23_18-13-10_motorbike_nav_to_goal.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 5155993,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 5155993,
+    "output_sha256": "487ff72fe344e1cea0e496ea04991fb8ce58a84071ca932e2fb945bb509b36e7",
+    "source_probe": {
+      "width": 1280,
+      "height": 706,
+      "frames": 939,
+      "video_duration": 31.3313,
+      "audio": 1,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 706,
+      "frames": 939,
+      "video_duration": 31.3313,
+      "audio": 1,
+      "fps": "30000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "edff0ece9e57528c9e2f838fd6c3dfd03238873a4f284728419bbde1babc9abe",
+    "paths": [
+      "docs/en/assets/Drone_humanDemonstration.mp4",
+      "docs/zh/assets/Drone_humanDemonstration.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 7964668,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 7964668,
+    "output_sha256": "edff0ece9e57528c9e2f838fd6c3dfd03238873a4f284728419bbde1babc9abe",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 799,
+      "video_duration": 33.324958,
+      "audio": 1,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 799,
+      "video_duration": 33.324958,
+      "audio": 1,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "c3932cb61601282c5ae4429003b74310bbfe71f636a248b11b39d2a00da6eb53",
+    "paths": [
+      "docs/en/assets/GPT_tracking_5.mp4",
+      "docs/zh/assets/GPT_tracking_5.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 909528,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 909528,
+    "output_sha256": "c3932cb61601282c5ae4429003b74310bbfe71f636a248b11b39d2a00da6eb53",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 212,
+      "video_duration": 8.842167,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 212,
+      "video_duration": 8.842167,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "09e49ac62db11e716e7f7593186f22c9852283666a670aacd1015b554e385ad1",
+    "paths": [
+      "docs/en/assets/GPT_tracking_stepwise.mp4",
+      "docs/zh/assets/GPT_tracking_stepwise.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 7404874,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 7404874,
+    "output_sha256": "09e49ac62db11e716e7f7593186f22c9852283666a670aacd1015b554e385ad1",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 4590,
+      "video_duration": 191.44125,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 4590,
+      "video_duration": 191.44125,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "6ad616db22246ce0312d92de321002c1f9a47e924d2188b2481978e32d863eb4",
+    "paths": [
+      "docs/en/assets/MotorBike_humanDemonstration.mp4",
+      "docs/zh/assets/MotorBike_humanDemonstration.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 5336287,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 5336287,
+    "output_sha256": "6ad616db22246ce0312d92de321002c1f9a47e924d2188b2481978e32d863eb4",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 618,
+      "video_duration": 25.77575,
+      "audio": 1,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 618,
+      "video_duration": 25.77575,
+      "audio": 1,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "fa08153ac1ec42dcdcd1a3af7c3596a1eb7b4a0c5a124a6cbdbd197af203c1a8",
+    "paths": [
+      "docs/en/assets/Offline_Suburb.mp4",
+      "docs/zh/assets/Offline_Suburb.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 110439,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 110439,
+    "output_sha256": "fa08153ac1ec42dcdcd1a3af7c3596a1eb7b4a0c5a124a6cbdbd197af203c1a8",
+    "source_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 15,
+      "video_duration": 0.75,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 15,
+      "video_duration": 0.75,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "4b99c6fce361df005a94ed6db8b878c48050a505d09deadf08665a2a66039649",
+    "paths": [
+      "docs/en/assets/Open_Door.mp4",
+      "docs/zh/assets/Open_Door.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 4359477,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 4359477,
+    "output_sha256": "4b99c6fce361df005a94ed6db8b878c48050a505d09deadf08665a2a66039649",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 661,
+      "video_duration": 27.569208,
+      "audio": 1,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 661,
+      "video_duration": 27.569208,
+      "audio": 1,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "8b7b00612b2f6aa3efae01508496f294865bf080a1e73f3f552fbab921f1e7d7",
+    "paths": [
+      "docs/en/assets/Robot_humanDemonstration.mp4",
+      "docs/zh/assets/Robot_humanDemonstration.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 6116343,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 6116343,
+    "output_sha256": "8b7b00612b2f6aa3efae01508496f294865bf080a1e73f3f552fbab921f1e7d7",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 724,
+      "video_duration": 30.196833,
+      "audio": 1,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 724,
+      "video_duration": 30.196833,
+      "audio": 1,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "4e0faeb5e9db647814e374b9f7d970af693d3b00bedd10f32c6c7390ed5677d6",
+    "paths": [
+      "docs/en/assets/avt_interior_1.mp4",
+      "docs/zh/assets/avt_interior_1.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 248501,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 248501,
+    "output_sha256": "4e0faeb5e9db647814e374b9f7d970af693d3b00bedd10f32c6c7390ed5677d6",
+    "source_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 95,
+      "video_duration": 4.75,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 95,
+      "video_duration": 4.75,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "c315c449aedf07396e4c6a16d7c0a7a756c5941785fa10bef6024336919287a6",
+    "paths": [
+      "docs/en/assets/avt_interior_2.mp4",
+      "docs/zh/assets/avt_interior_2.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 220117,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 220117,
+    "output_sha256": "c315c449aedf07396e4c6a16d7c0a7a756c5941785fa10bef6024336919287a6",
+    "source_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 79,
+      "video_duration": 3.95,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 79,
+      "video_duration": 3.95,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "18f667e7ef56afa3f65d4caddf731d14db44da6299a427c484c4678612925216",
+    "paths": [
+      "docs/en/assets/avt_interior_3.mp4",
+      "docs/zh/assets/avt_interior_3.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 291025,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 291025,
+    "output_sha256": "18f667e7ef56afa3f65d4caddf731d14db44da6299a427c484c4678612925216",
+    "source_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 115,
+      "video_duration": 5.75,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 115,
+      "video_duration": 5.75,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "6d6a4b8c78d6d049b48f8bdf71ee79f70180e6af6d983638cdba8d10ee222903",
+    "paths": [
+      "docs/en/assets/avt_interior_4.mp4",
+      "docs/zh/assets/avt_interior_4.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 314478,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 314478,
+    "output_sha256": "6d6a4b8c78d6d049b48f8bdf71ee79f70180e6af6d983638cdba8d10ee222903",
+    "source_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 129,
+      "video_duration": 6.45,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 129,
+      "video_duration": 6.45,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "c687f05e6b331cc8f60554ddaa914f3529293485b7d49b639e09be01faec090c",
+    "paths": [
+      "docs/en/assets/avt_modern_1.mp4",
+      "docs/zh/assets/avt_modern_1.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 1183225,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 1183225,
+    "output_sha256": "c687f05e6b331cc8f60554ddaa914f3529293485b7d49b639e09be01faec090c",
+    "source_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 472,
+      "video_duration": 23.6,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 472,
+      "video_duration": 23.6,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "6e71502a826dcff83b7fa4ea97cb3150b311c9464a8d681fd13548d39ec6b1da",
+    "paths": [
+      "docs/en/assets/avt_modern_2.mp4",
+      "docs/zh/assets/avt_modern_2.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 732080,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 732080,
+    "output_sha256": "6e71502a826dcff83b7fa4ea97cb3150b311c9464a8d681fd13548d39ec6b1da",
+    "source_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 295,
+      "video_duration": 14.75,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 295,
+      "video_duration": 14.75,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "abeba71cb17fce93aabfcaf02ee205b4e97f06c6515e4ee5cb8c5c5558483751",
+    "paths": [
+      "docs/en/assets/avt_modern_3.mp4",
+      "docs/zh/assets/avt_modern_3.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 151277,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 151277,
+    "output_sha256": "abeba71cb17fce93aabfcaf02ee205b4e97f06c6515e4ee5cb8c5c5558483751",
+    "source_probe": {
+      "width": 160,
+      "height": 160,
+      "frames": 1000,
+      "video_duration": 50.0,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 160,
+      "height": 160,
+      "frames": 1000,
+      "video_duration": 50.0,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "033fb329e26d6af5ebfbe7227131e36e0283ebc451b4c7dab7f85843a1dfe3ed",
+    "paths": [
+      "docs/en/assets/avt_modern_4.mp4",
+      "docs/zh/assets/avt_modern_4.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 193429,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 193429,
+    "output_sha256": "033fb329e26d6af5ebfbe7227131e36e0283ebc451b4c7dab7f85843a1dfe3ed",
+    "source_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 113,
+      "video_duration": 5.65,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 113,
+      "video_duration": 5.65,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "c0ecf4844c71c82b787bb6e12e2acaff4618262cf5f397bbb2f2c7a112af4df6",
+    "paths": [
+      "docs/en/assets/avt_palaces_1.mp4",
+      "docs/zh/assets/avt_palaces_1.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 174431,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 174431,
+    "output_sha256": "c0ecf4844c71c82b787bb6e12e2acaff4618262cf5f397bbb2f2c7a112af4df6",
+    "source_probe": {
+      "width": 160,
+      "height": 160,
+      "frames": 887,
+      "video_duration": 44.35,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 160,
+      "height": 160,
+      "frames": 887,
+      "video_duration": 44.35,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "f94a087abdc67c48a0c54e12e7f7ff7464df1154329b5ef114ee858ca0932bc7",
+    "paths": [
+      "docs/en/assets/avt_palaces_2.mp4",
+      "docs/zh/assets/avt_palaces_2.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 134548,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 134548,
+    "output_sha256": "f94a087abdc67c48a0c54e12e7f7ff7464df1154329b5ef114ee858ca0932bc7",
+    "source_probe": {
+      "width": 160,
+      "height": 160,
+      "frames": 955,
+      "video_duration": 47.75,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 160,
+      "height": 160,
+      "frames": 955,
+      "video_duration": 47.75,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "596d609c60c69ae8ef91e4b0b3d77a521708b32b50b1ab5e387c810f0fb605cd",
+    "paths": [
+      "docs/en/assets/avt_palaces_3.mp4",
+      "docs/zh/assets/avt_palaces_3.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 723504,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 723504,
+    "output_sha256": "596d609c60c69ae8ef91e4b0b3d77a521708b32b50b1ab5e387c810f0fb605cd",
+    "source_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 212,
+      "video_duration": 10.6,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 212,
+      "video_duration": 10.6,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "d8639c3cc808127d1ae68d701d11aea6f21ecab40ed73bafa19ae63d989ee1ca",
+    "paths": [
+      "docs/en/assets/avt_palaces_4.mp4",
+      "docs/zh/assets/avt_palaces_4.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 1347341,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 1347341,
+    "output_sha256": "d8639c3cc808127d1ae68d701d11aea6f21ecab40ed73bafa19ae63d989ee1ca",
+    "source_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 500,
+      "video_duration": 25.0,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 500,
+      "video_duration": 25.0,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "6800a8deba2c5e0c84bfe53e6ce964b10c632ad798a889227a06677dacab48a4",
+    "paths": [
+      "docs/en/assets/avt_wilds_1.mp4",
+      "docs/en/assets/output.mp4",
+      "docs/zh/assets/avt_wilds_1.mp4",
+      "docs/zh/assets/output.mp4"
+    ],
+    "copies": 4,
+    "original_bytes": 94688,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 94688,
+    "output_sha256": "6800a8deba2c5e0c84bfe53e6ce964b10c632ad798a889227a06677dacab48a4",
+    "source_probe": {
+      "width": 160,
+      "height": 160,
+      "frames": 1000,
+      "video_duration": 50.0,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 160,
+      "height": 160,
+      "frames": 1000,
+      "video_duration": 50.0,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "3558bd68bf7cec5a247aa6f31833525ce5a5672a312b00fd352feabbfd0cb51e",
+    "paths": [
+      "docs/en/assets/avt_wilds_2.mp4",
+      "docs/zh/assets/avt_wilds_2.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 1275501,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 1275501,
+    "output_sha256": "3558bd68bf7cec5a247aa6f31833525ce5a5672a312b00fd352feabbfd0cb51e",
+    "source_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 500,
+      "video_duration": 25.0,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 500,
+      "video_duration": 25.0,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "5463fec58fe217c316495ac3f08e0b16b8cbe5a87e72a8316349bb5bcd7ab7c6",
+    "paths": [
+      "docs/en/assets/avt_wilds_3.mp4",
+      "docs/zh/assets/avt_wilds_3.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 188291,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 188291,
+    "output_sha256": "5463fec58fe217c316495ac3f08e0b16b8cbe5a87e72a8316349bb5bcd7ab7c6",
+    "source_probe": {
+      "width": 160,
+      "height": 160,
+      "frames": 1000,
+      "video_duration": 50.0,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 160,
+      "height": 160,
+      "frames": 1000,
+      "video_duration": 50.0,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "9a8a95d7a04430612e603ca24bef0a9c12b77e5568f7291e6f67871bb5621fc5",
+    "paths": [
+      "docs/en/assets/avt_wilds_4.mp4",
+      "docs/zh/assets/avt_wilds_4.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 691339,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 691339,
+    "output_sha256": "9a8a95d7a04430612e603ca24bef0a9c12b77e5568f7291e6f67871bb5621fc5",
+    "source_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 294,
+      "video_duration": 14.7,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 480,
+      "height": 480,
+      "frames": 294,
+      "video_duration": 14.7,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "6a1efc90d4b2d9fa008e7a809c6612a490f05237d68bf80838de0aa7554db83b",
+    "paths": [
+      "docs/en/assets/flexibleroom-demo.mp4",
+      "docs/zh/assets/flexibleroom-demo.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 1539432,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 1539432,
+    "output_sha256": "6a1efc90d4b2d9fa008e7a809c6612a490f05237d68bf80838de0aa7554db83b",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 581,
+      "video_duration": 23.24,
+      "audio": 1,
+      "fps": "25/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 581,
+      "video_duration": 23.24,
+      "audio": 1,
+      "fps": "25/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "8bfaa7a6ca9d38e080b8b76cbf537e303ba59b6b270a82b3292643e0c36b8b7f",
+    "paths": [
+      "docs/en/assets/gpt_nav_failure_2.mp4",
+      "docs/zh/assets/gpt_nav_failure_2.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 1511598,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 1511598,
+    "output_sha256": "8bfaa7a6ca9d38e080b8b76cbf537e303ba59b6b270a82b3292643e0c36b8b7f",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 750,
+      "video_duration": 31.28125,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 750,
+      "video_duration": 31.28125,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "138743c6e5fc06ee83dfd4426fe89bbad3711d387a51c66e2f411aef8fbe9c57",
+    "paths": [
+      "docs/en/assets/gpt_navigation_2.mp4",
+      "docs/zh/assets/gpt_navigation_2.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 2554268,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 2554268,
+    "output_sha256": "138743c6e5fc06ee83dfd4426fe89bbad3711d387a51c66e2f411aef8fbe9c57",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 2210,
+      "video_duration": 92.175417,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 2210,
+      "video_duration": 92.175417,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "e0f55fb6aba054dd34b0e606c1fb0a443eece02e7fcee655d26fa6daf0600a59",
+    "paths": [
+      "docs/en/assets/human_humanDemonstration.mp4",
+      "docs/zh/assets/human_humanDemonstration.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 8088620,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 8088620,
+    "output_sha256": "e0f55fb6aba054dd34b0e606c1fb0a443eece02e7fcee655d26fa6daf0600a59",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 1304,
+      "video_duration": 56.097708,
+      "audio": 1,
+      "fps": "6259200/269269",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 1304,
+      "video_duration": 56.097708,
+      "audio": 1,
+      "fps": "6259200/269269",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "026c333b33c1ca071785041ec5f8ca0d60894d5e17311e5fd7a9f4e2b335956d",
+    "paths": [
+      "docs/en/assets/output_1.mp4",
+      "docs/zh/assets/output_1.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 164661,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 164661,
+    "output_sha256": "026c333b33c1ca071785041ec5f8ca0d60894d5e17311e5fd7a9f4e2b335956d",
+    "source_probe": {
+      "width": 160,
+      "height": 160,
+      "frames": 541,
+      "video_duration": 27.05,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 160,
+      "height": 160,
+      "frames": 541,
+      "video_duration": 27.05,
+      "audio": 0,
+      "fps": "20/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "a4f6cb287954e6c2eeab374e5c85c0943f5883f0d61c056908762fc129f0a6f8",
+    "paths": [
+      "docs/en/assets/ucvplus_color_new.mp4",
+      "docs/zh/assets/ucvplus_color_new.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 420016,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 420016,
+    "output_sha256": "a4f6cb287954e6c2eeab374e5c85c0943f5883f0d61c056908762fc129f0a6f8",
+    "source_probe": {
+      "width": 640,
+      "height": 480,
+      "frames": 210,
+      "video_duration": 6.3,
+      "audio": 0,
+      "fps": "100/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 640,
+      "height": 480,
+      "frames": 210,
+      "video_duration": 6.3,
+      "audio": 0,
+      "fps": "100/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "6179e3d23d8b743effc9e327ed4e6c71a51786635b8924f487abcfcd7f498b05",
+    "paths": [
+      "docs/en/assets/ucvplus_color_new_labeled.mp4",
+      "docs/zh/assets/ucvplus_color_new_labeled.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 398920,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 398920,
+    "output_sha256": "6179e3d23d8b743effc9e327ed4e6c71a51786635b8924f487abcfcd7f498b05",
+    "source_probe": {
+      "width": 640,
+      "height": 480,
+      "frames": 254,
+      "video_duration": 7.62,
+      "audio": 0,
+      "fps": "100/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 640,
+      "height": 480,
+      "frames": 254,
+      "video_duration": 7.62,
+      "audio": 0,
+      "fps": "100/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "5dbdadb0cdc9373bef68de3d7c26cc8e689fd6022b062645b3e28ec95d9e0a76",
+    "paths": [
+      "docs/en/assets/ucvplus_color_old.mp4",
+      "docs/zh/assets/ucvplus_color_old.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 302287,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 302287,
+    "output_sha256": "5dbdadb0cdc9373bef68de3d7c26cc8e689fd6022b062645b3e28ec95d9e0a76",
+    "source_probe": {
+      "width": 640,
+      "height": 480,
+      "frames": 101,
+      "video_duration": 6.06,
+      "audio": 0,
+      "fps": "50/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 640,
+      "height": 480,
+      "frames": 101,
+      "video_duration": 6.06,
+      "audio": 0,
+      "fps": "50/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "d3ad845801efb9b67bc0bd2f6c7d1a5db6308f01954fb9bbcfdadf48baea2be4",
+    "paths": [
+      "docs/en/assets/ucvplus_color_old_labeled.mp4",
+      "docs/zh/assets/ucvplus_color_old_labeled.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 199242,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 199242,
+    "output_sha256": "d3ad845801efb9b67bc0bd2f6c7d1a5db6308f01954fb9bbcfdadf48baea2be4",
+    "source_probe": {
+      "width": 640,
+      "height": 480,
+      "frames": 63,
+      "video_duration": 3.78,
+      "audio": 0,
+      "fps": "50/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 640,
+      "height": 480,
+      "frames": 63,
+      "video_duration": 3.78,
+      "audio": 0,
+      "fps": "50/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "1c70b25c79ccc14b348274ea9adb432f717552156d0287c46560350b75017504",
+    "paths": [
+      "docs/en/assets/ucvplus_multi_mask_new.mp4",
+      "docs/zh/assets/ucvplus_multi_mask_new.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 253858,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 253858,
+    "output_sha256": "1c70b25c79ccc14b348274ea9adb432f717552156d0287c46560350b75017504",
+    "source_probe": {
+      "width": 320,
+      "height": 240,
+      "frames": 500,
+      "video_duration": 15.0,
+      "audio": 0,
+      "fps": "100/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 320,
+      "height": 240,
+      "frames": 500,
+      "video_duration": 15.0,
+      "audio": 0,
+      "fps": "100/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "dc8cf8f449d2b2c592b2000371e45d7119554f718eff817b9df80db11a6c640d",
+    "paths": [
+      "docs/en/assets/ucvplus_multi_mask_old.mp4",
+      "docs/zh/assets/ucvplus_multi_mask_old.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 36782,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 36782,
+    "output_sha256": "dc8cf8f449d2b2c592b2000371e45d7119554f718eff817b9df80db11a6c640d",
+    "source_probe": {
+      "width": 320,
+      "height": 240,
+      "frames": 111,
+      "video_duration": 6.66,
+      "audio": 0,
+      "fps": "50/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 320,
+      "height": 240,
+      "frames": 111,
+      "video_duration": 6.66,
+      "audio": 0,
+      "fps": "50/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "fad0659b166a6c9ac973f2c7386bfbc2d741e1f2a417f8d907eff2f15fbe2b4b",
+    "paths": [
+      "docs/en/assets/ucvplus_multi_new.mp4",
+      "docs/zh/assets/ucvplus_multi_new.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 149190,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 149190,
+    "output_sha256": "fad0659b166a6c9ac973f2c7386bfbc2d741e1f2a417f8d907eff2f15fbe2b4b",
+    "source_probe": {
+      "width": 320,
+      "height": 240,
+      "frames": 350,
+      "video_duration": 10.5,
+      "audio": 0,
+      "fps": "100/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 320,
+      "height": 240,
+      "frames": 350,
+      "video_duration": 10.5,
+      "audio": 0,
+      "fps": "100/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "9cec1ad9f37308b9aa29197280c55cce3661716e00f70b1db3f3df0713697d49",
+    "paths": [
+      "docs/en/assets/ucvplus_multi_old.mp4",
+      "docs/zh/assets/ucvplus_multi_old.mp4"
+    ],
+    "copies": 2,
+    "original_bytes": 64269,
+    "action": "unchanged",
+    "reencode_candidate": false,
+    "output_bytes": 64269,
+    "output_sha256": "9cec1ad9f37308b9aa29197280c55cce3661716e00f70b1db3f3df0713697d49",
+    "source_probe": {
+      "width": 320,
+      "height": 240,
+      "frames": 132,
+      "video_duration": 7.92,
+      "audio": 0,
+      "fps": "50/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 320,
+      "height": 240,
+      "frames": 132,
+      "video_duration": 7.92,
+      "audio": 0,
+      "fps": "50/3",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true
+  },
+  {
+    "source_sha256": "914b52982fad25fc57825b863324da5ff3dd27f46f6c7cb574e858bc509f0a9e",
+    "paths": [
+      "docs/en/notion/assets/1552621c-4d8a-802e-8629-c62b142784d0.mp4"
+    ],
+    "copies": 1,
+    "original_bytes": 16181689,
+    "action": "reencoded",
+    "reencode_candidate": true,
+    "crf": 20,
+    "ssim": 0.994913,
+    "output_bytes": 9727742,
+    "output_sha256": "ebba4ad97c9c7c9306616a2b9effb995be283657b481047824c856dceaf0ddb3",
+    "source_backup": "/home/zfw/.hermes/backups/unrealzoo-video-optimization/mp4-originals/914b52982fad25fc57825b863324da5ff3dd27f46f6c7cb574e858bc509f0a9e.mp4",
+    "source_probe": {
+      "width": 1920,
+      "height": 1080,
+      "frames": 581,
+      "video_duration": 23.24,
+      "audio": 1,
+      "fps": "25/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1920,
+      "height": 1080,
+      "frames": 581,
+      "video_duration": 23.24,
+      "audio": 1,
+      "fps": "25/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true,
+    "decoded": true
+  },
+  {
+    "source_sha256": "07fdc789968723d0636eda0554b5b1654f6cdcdbcf8744896ae12c6e67cf0e13",
+    "paths": [
+      "docs/en/notion/assets/1b12621c-4d8a-80be-8af0-e71582701756.mp4"
+    ],
+    "copies": 1,
+    "original_bytes": 322045229,
+    "action": "reencoded",
+    "reencode_candidate": true,
+    "ssim": 0.975158,
+    "output_bytes": 96360423,
+    "output_sha256": "31a95d8af2350439d792f647bcd59a05f30bb78ed5a84e37eda6783d0888fdc7",
+    "source_backup": "/home/zfw/.hermes/backups/unrealzoo-video-optimization/mp4-originals/07fdc789968723d0636eda0554b5b1654f6cdcdbcf8744896ae12c6e67cf0e13.mp4",
+    "source_probe": {
+      "width": 1920,
+      "height": 1080,
+      "frames": 4331,
+      "video_duration": 173.24,
+      "audio": 1,
+      "fps": "25/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1920,
+      "height": 1080,
+      "frames": 4331,
+      "video_duration": 173.24,
+      "audio": 1,
+      "fps": "25/1",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true,
+    "decoded": true,
+    "rate_control": "two-pass average bitrate",
+    "target_video_bitrate": 4136023,
+    "quality_gate_override": "User requested <100 MB, prioritize 1080p over 720p. Full source comparison SSIM 0.975158, visual review accepted.",
+    "previous_output_backup": "/home/zfw/.hermes/backups/unrealzoo-video-optimization/mp4-originals/8f5997971e3593045162238391c17ccdebaf734d0df82c43ca94ca68feabca20.mp4"
+  },
+  {
+    "source_sha256": "dc1becbdef3db5390ae33b3855c4159419efb3d6576946662b621bbda741a37f",
+    "paths": [
+      "docs/en/notion/assets/1d24ef94-3dd6-4fd0-a8ce-a781452cb896.mp4"
+    ],
+    "copies": 1,
+    "original_bytes": 25462203,
+    "action": "reencoded",
+    "reencode_candidate": true,
+    "crf": 20,
+    "ssim": 0.991876,
+    "output_bytes": 9651047,
+    "output_sha256": "b0ea4792ef17a3b1fc407c91f0a08d750796c529a0770c08db7f81feca7d9076",
+    "source_backup": "/home/zfw/.hermes/backups/unrealzoo-video-optimization/mp4-originals/dc1becbdef3db5390ae33b3855c4159419efb3d6576946662b621bbda741a37f.mp4",
+    "source_probe": {
+      "width": 1920,
+      "height": 1056,
+      "frames": 575,
+      "video_duration": 15.8262,
+      "audio": 1,
+      "fps": "2875000/79131",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1920,
+      "height": 1056,
+      "frames": 575,
+      "video_duration": 15.849167,
+      "audio": 1,
+      "fps": "690000/19019",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true,
+    "decoded": true
+  },
+  {
+    "source_sha256": "0d2fbc9f451411b258749a0079c25be52b04b64525dc006cffabb349c915cc66",
+    "paths": [
+      "docs/en/notion/assets/82093475-2953-4070-8acc-2b930bd63cfd.mp4"
+    ],
+    "copies": 1,
+    "original_bytes": 17721528,
+    "action": "lossless_faststart",
+    "reencode_candidate": true,
+    "output_bytes": 16678457,
+    "output_sha256": "ec9d8b6f728157d37041dad657f0f96ed7b521768f183010c07942e5f15c653d",
+    "source_backup": "/home/zfw/.hermes/backups/unrealzoo-video-optimization/mp4-originals/0d2fbc9f451411b258749a0079c25be52b04b64525dc006cffabb349c915cc66.mp4",
+    "source_probe": {
+      "width": 1920,
+      "height": 1060,
+      "frames": 385,
+      "video_duration": 10.548533,
+      "audio": 1,
+      "fps": "206250/5651",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1920,
+      "height": 1060,
+      "frames": 385,
+      "video_duration": 10.5541,
+      "audio": 1,
+      "fps": "3850000/105541",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true,
+    "decoded": true
+  },
+  {
+    "source_sha256": "b5f7314897f120f108c0e035f6086f72c2d2f7a6f0d9fbac832b48fff08bca72",
+    "paths": [
+      "docs/en/notion/assets/8cb71647-44b5-476f-9f83-3a2e99a74b71.mp4"
+    ],
+    "copies": 1,
+    "original_bytes": 9418145,
+    "action": "reencoded",
+    "reencode_candidate": true,
+    "crf": 20,
+    "ssim": 0.997124,
+    "output_bytes": 2956840,
+    "output_sha256": "a0d3492eefcc4d4d99664820830ad3c94c88fa49433a6f3b6d3a3e7b093f332f",
+    "source_backup": "/home/zfw/.hermes/backups/unrealzoo-video-optimization/mp4-originals/b5f7314897f120f108c0e035f6086f72c2d2f7a6f0d9fbac832b48fff08bca72.mp4",
+    "source_probe": {
+      "width": 1920,
+      "height": 1056,
+      "frames": 529,
+      "video_duration": 14.5485,
+      "audio": 1,
+      "fps": "1058000/29097",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1920,
+      "height": 1056,
+      "frames": 529,
+      "video_duration": 14.5479,
+      "audio": 1,
+      "fps": "5290000/145479",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true,
+    "decoded": true
+  },
+  {
+    "source_sha256": "4925edc4b0482035b8cc577c1dd1708848061f17fa68bbadf6ed3ad8e60e5043",
+    "paths": [
+      "docs/en/notion/assets/9a79df9e-5f5d-42bc-a058-38d25a209d60.mp4"
+    ],
+    "copies": 1,
+    "original_bytes": 13203194,
+    "action": "reencoded",
+    "reencode_candidate": true,
+    "crf": 20,
+    "ssim": 0.994736,
+    "output_bytes": 4514241,
+    "output_sha256": "12d79a27a7e095d0de30a49fe91c7e7de18a96beb356a8c0e763f60cda9891fb",
+    "source_backup": "/home/zfw/.hermes/backups/unrealzoo-video-optimization/mp4-originals/4925edc4b0482035b8cc577c1dd1708848061f17fa68bbadf6ed3ad8e60e5043.mp4",
+    "source_probe": {
+      "width": 1920,
+      "height": 1056,
+      "frames": 421,
+      "video_duration": 11.555433,
+      "audio": 1,
+      "fps": "12630000/346663",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1920,
+      "height": 1056,
+      "frames": 421,
+      "video_duration": 11.578233,
+      "audio": 1,
+      "fps": "12630000/347347",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true,
+    "decoded": true
+  },
+  {
+    "source_sha256": "06ceb580f0c97d6547d48811d4f759080eec44bda26effa74956a2f4ebe0b11d",
+    "paths": [
+      "docs/en/notion/assets/ab99f33e-0d34-49ca-a04e-5a1884b73b2e.mp4"
+    ],
+    "copies": 1,
+    "original_bytes": 12297349,
+    "action": "reencoded",
+    "reencode_candidate": true,
+    "crf": 20,
+    "ssim": 0.989488,
+    "output_bytes": 3107988,
+    "output_sha256": "927b9284381b6bd9e6577921982181c2f1adfdc41c25a890c0a9bc2ec53c8db5",
+    "source_backup": "/home/zfw/.hermes/backups/unrealzoo-video-optimization/mp4-originals/06ceb580f0c97d6547d48811d4f759080eec44bda26effa74956a2f4ebe0b11d.mp4",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 212,
+      "video_duration": 8.842167,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 212,
+      "video_duration": 8.842167,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true,
+    "decoded": true
+  },
+  {
+    "source_sha256": "9aae75ca162fb0d08e2baba9bba86d09f0e05e4fe5efb81adb569dbe1d9fe4fe",
+    "paths": [
+      "docs/en/notion/assets/b120f7db-d2f1-4de9-8542-2ffe234686f4.mp4"
+    ],
+    "copies": 1,
+    "original_bytes": 23551441,
+    "action": "reencoded",
+    "reencode_candidate": true,
+    "crf": 20,
+    "ssim": 0.996512,
+    "output_bytes": 8852520,
+    "output_sha256": "c587df3fe117a7543b79f26f78c676dfecaa6e7ccc8ff36575215e330172d7e8",
+    "source_backup": "/home/zfw/.hermes/backups/unrealzoo-video-optimization/mp4-originals/9aae75ca162fb0d08e2baba9bba86d09f0e05e4fe5efb81adb569dbe1d9fe4fe.mp4",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 2210,
+      "video_duration": 92.175417,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 2210,
+      "video_duration": 92.175417,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true,
+    "decoded": true
+  },
+  {
+    "source_sha256": "7b27daad292d6313ff8cc59f1bae6e805674a4532e032ab02a18ff9aff76bbaf",
+    "paths": [
+      "docs/en/notion/assets/bff6005d-1d1d-45b2-ba40-4d07d0c2881a.mp4"
+    ],
+    "copies": 1,
+    "original_bytes": 14415562,
+    "action": "reencoded",
+    "reencode_candidate": true,
+    "crf": 20,
+    "ssim": 0.994841,
+    "output_bytes": 5674505,
+    "output_sha256": "3d4f414970372c1325a3984fb8fa1e857c76d485c53b7d3e3873cb0a4a2e9d98",
+    "source_backup": "/home/zfw/.hermes/backups/unrealzoo-video-optimization/mp4-originals/7b27daad292d6313ff8cc59f1bae6e805674a4532e032ab02a18ff9aff76bbaf.mp4",
+    "source_probe": {
+      "width": 1920,
+      "height": 1056,
+      "frames": 471,
+      "video_duration": 12.937367,
+      "audio": 1,
+      "fps": "14130000/388121",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1920,
+      "height": 1056,
+      "frames": 471,
+      "video_duration": 12.946267,
+      "audio": 1,
+      "fps": "3532500/97097",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true,
+    "decoded": true
+  },
+  {
+    "source_sha256": "cce2b09a0780cf4d3bd659a1a260d73647129373bd27916d577d059ceaebe6b4",
+    "paths": [
+      "docs/en/notion/assets/fce7cedc-0abb-4e21-bcd6-6973c1ff0184.mp4"
+    ],
+    "copies": 1,
+    "original_bytes": 10383183,
+    "action": "reencoded",
+    "reencode_candidate": true,
+    "crf": 20,
+    "ssim": 0.995527,
+    "output_bytes": 4065398,
+    "output_sha256": "5850aa9f0524b7f2a6628f799f2f12eed80577f2fd88b9a3cbe13be906038975",
+    "source_backup": "/home/zfw/.hermes/backups/unrealzoo-video-optimization/mp4-originals/cce2b09a0780cf4d3bd659a1a260d73647129373bd27916d577d059ceaebe6b4.mp4",
+    "source_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 750,
+      "video_duration": 31.28125,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "output_probe": {
+      "width": 1280,
+      "height": 720,
+      "frames": 750,
+      "video_duration": 31.28125,
+      "audio": 0,
+      "fps": "24000/1001",
+      "codec": "h264",
+      "pix_fmt": "yuv420p"
+    },
+    "faststart": true,
+    "decoded": true
+  }
+]

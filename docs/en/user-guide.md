@@ -1,8 +1,10 @@
-# UnrealZoo User Guide (v3.0)
+# UnrealZoo User Guide
 
-**Version**: v3.0-stage  
+> Execution examples were statically checked against the `v3.1` gym source. Use Python >=3.9 and install from that branch; it pins `gym==0.10.9` and `unrealcv==1.3.2`. Match your map JSON to the downloaded binary package. Platform fields in source are not proof that a binary is distributed for every platform. The v3.0 configuration examples below are historical migration illustrations, not a current package manifest. Simulator execution has not been verified here. See [Getting Started](getting-started.md), [version compatibility](version-compatibility.md), [current example index](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/README.md), and [UnrealCV runtime capability checks](unrealcv.md).
+
+**Historical version**: v3.0-stage
 **Last Updated**: 2026-04-15  
-**Code Reference**: [CHANGELOG.md](CHANGELOG.md)
+**Code Reference**: [CHANGELOG.md](changelog.md)
 
 ---
 
@@ -42,9 +44,9 @@ export UnrealEnv=/your/path/to/UnrealEnv
 ### 2.2 Install the Project
 
 ```bash
-git clone https://github.com/UnrealZoo/unrealzoo-gym.git
+git clone --branch v3.1 https://github.com/UnrealZoo/unrealzoo-gym.git
 cd unrealzoo-gym
-pip install -e .
+python -m pip install -e .
 ```
 
 ### 2.3 Run Baseline
@@ -79,8 +81,8 @@ Map binary files can be downloaded from the following sources:
 
 | Platform | Download Link |
 |----------|---------------|
-| ModelScope | [To be added] |
-| Baidu Netdisk | [To be added] |
+| ModelScope | [Version & Package Compatibility](version-compatibility.md) |
+| Baidu Netdisk | See [Getting Started](getting-started.md) for available download mirrors |
 
 After downloading, extract to your local path, e.g., `/media/wuk/T9/UnrealEnv/`.
 
@@ -125,8 +127,8 @@ Unreal{Task}-{MapName}-{ActionType}{ObservationType}-v{reset}
 | `reset` | v0-v6 | Reset variant, **default v0** |
 
 > ⚠️ **Note on reset field**:
-> - Only `FlexibleRoom` supports `v1-v6` (randomized backgrounds and obstacles)
-> - Other maps use `v0` uniformly
+> - Source registers `v0-v6` for task maps; registration does not guarantee usable augmentation.
+> - `RandomPopulationWrapper` configures augmentation lists for both `FlexibleRoom` and `track_train`; prefer `v0` elsewhere unless required assets have been verified.
 
 ---
 
@@ -200,8 +202,8 @@ Applicable to `player` category, supporting movement + interaction.
 |-----|----------|-------------|
 | `I` | Forward | Move in facing direction |
 | `K` | Backward | Move in backward direction |
-| `J` | Left | Strafe left |
-| `L` | Right | Strafe right |
+| `J` | Left | Turn left |
+| `L` | Right | Turn right |
 | `↑` (Up arrow) | Look up | Increase pitch angle |
 | `↓` (Down arrow) | Look down | Decrease pitch angle |
 
@@ -222,13 +224,10 @@ Applicable to `player` category, supporting movement + interaction.
 Interaction actions are mapped to APIs through `animation_dict`. You can customize keys in your code:
 
 ```python
-# Example: Modify key mapping in navigation_keyboard_human.py
-if event.key == pygame.K_f:  # Original F key for door
-    action['animation'] = 'open_door'
-
-# Change to X key for door
-if event.key == pygame.K_x:
-    action['animation'] = 'open_door'
+# navigation_keyboard_human.py uses pynput + key_state, not pygame.
+# Add 'x': False to key_state, then replace its F branch in get_key_action():
+if key_state['x']:
+    action[2] = 3  # index of open_door in the configured animation_action list
 ```
 
 Available `animation` action names:
@@ -241,7 +240,7 @@ Available `animation` action names:
 - `'liedown'` → Lie down
 - `'drop'` → Drop
 
-Full mapping definition in: `gym_unrealcv/envs/agent/character.py`, `animation_dict`
+Full mapping definition in: [`gym_unrealcv/envs/agent/character.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/gym_unrealcv/envs/agent/character.py), `animation_dict`
 
 ### 5.2 Drone Navigation (Continuous Action)
 
@@ -268,6 +267,8 @@ Wrappers are used to **dynamically adjust environment behavior without modifying
 
 ### 6.1 ConfigUEWrapper — Launch Parameter Configuration
 
+`nullrhi=True` disables rendering and cannot validate image observations. `offscreen=True` still needs a functioning rendering backend. Quality and Lumen behavior depend on the packaged engine and camera commands; wrapper parameters do not guarantee support.
+
 Controls how the Unreal binary launches.
 
 ```python
@@ -284,7 +285,7 @@ env = configUE.ConfigUEWrapper(
     render_quality=7,         # Render quality 0-7 (7 is highest)
     use_lumen=False,          # Whether to enable Lumen global illumination
     sleep_time=5,             # Wait time after launch (seconds)
-    comm_mode='tcp'           # Communication mode: 'tcp' / 'websocket'
+    comm_mode='tcp'           # Communication mode: 'tcp' / 'unix'
 )
 ```
 
@@ -305,7 +306,7 @@ from gym_unrealcv.envs.wrappers import augmentation
 # Fixed 4 agents
 env = augmentation.RandomPopulationWrapper(env, 4, 4, random_target=False)
 
-# Random 5-10 agents per episode
+# Random 5-9 agents per episode (num_max is exclusive)
 env = augmentation.RandomPopulationWrapper(env, 5, 10, random_target=False)
 ```
 
@@ -324,7 +325,7 @@ env = time_dilation.TimeDilationWrapper(env, reference_fps=30, update_steps=60)
 
 **Typical Scenario**: Synchronization with external systems, or accelerating/decelerating simulation.
 
-> **Full Wrapper API**: See `doc/wrapper.md`
+> **Full Wrapper API**: See [`doc/wrapper.md`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/wrapper.md)
 
 ---
 
@@ -454,14 +455,14 @@ Three platform fields are written when generating JSON, **automatically selected
 - Verify platform match (don't mix Linux binaries on Windows)
 
 
-## 2. Document Index
+## 10. Document Index
 
 | Document | Content |
 |----------|---------|
-| `example/README.md` | Complete demo index |
-| `doc/wrapper.md` | All Wrapper APIs |
-| `doc/addEnv.md` | Adding custom environments |
-| `CHANGELOG.md` | Version change log |
+| [`example/README.md`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/README.md) | Complete demo index |
+| [`doc/wrapper.md`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/wrapper.md) | All Wrapper APIs |
+| [`doc/addEnv.md`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/addEnv.md) | Adding custom environments |
+| [`CHANGELOG.md`](changelog.md) | Version change log |
 
 ---
 
@@ -507,4 +508,4 @@ Three platform fields are written when generating JSON, **automatically selected
 ]
 ```
 
-Full template definition reference: `generate_env_config.py`
+Full template definition reference: [`generate_env_config.py`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/generate_env_config.py)

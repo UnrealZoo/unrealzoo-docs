@@ -1,0 +1,27 @@
+{
+  "main": {
+    "width": 1920,
+    "height": 1080,
+    "playedSeconds": 2.000157,
+    "totalFrames": 50,
+    "droppedFrames": 0,
+    "error": null,
+    "visible": true
+  },
+  "scope": "Visible local Chromium 2-second sample of current 96.36MB 1080p file; older 174MiB offscreen sample retained separately, not an all-device or slow-network guarantee",
+  "complete_animation": {
+    "duration": 50,
+    "time": 40.0314,
+    "width": 160,
+    "height": 160,
+    "error": null
+  },
+  "main_offscreen_sample": {
+    "width": 1920,
+    "height": 1080,
+    "playedSeconds": 2.000183,
+    "totalFrames": 49,
+    "droppedFrames": 24,
+    "error": null
+  }
+}

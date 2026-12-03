@@ -1,0 +1,77 @@
+{
+  "python_blocks": 64,
+  "api_calls_bound": 66,
+  "script_parsers": [
+    {
+      "path": "example/multi_agent/HeterogeneousCooperation/Aerial-Ground-Cooperative.py",
+      "env_flags": [
+        "-e",
+        "--env_id"
+      ],
+      "help_lines": 16
+    },
+    {
+      "path": "example/multi_agent/baseline/multi_keyboard_plus_random.py",
+      "env_flags": [
+        "-e",
+        "--env_id"
+      ],
+      "help_lines": 14
+    },
+    {
+      "path": "example/multi_agent/baseline/multi_random_baseline.py",
+      "env_flags": [
+        "-e",
+        "--env_id"
+      ],
+      "help_lines": 35
+    },
+    {
+      "path": "example/navigation/keyboard/navigation_keyboard_drone.py",
+      "env_flags": [
+        "-e",
+        "--env_id"
+      ],
+      "help_lines": 14
+    },
+    {
+      "path": "example/navigation/keyboard/navigation_keyboard_human.py",
+      "env_flags": [
+        "-e",
+        "--env_id"
+      ],
+      "help_lines": 14
+    },
+    {
+      "path": "example/tracking/basic/tracking_auto_basic.py",
+      "env_flags": [
+        "-e",
+        "--env_id"
+      ],
+      "help_lines": 14
+    },
+    {
+      "path": "example/tracking/basic/tracking_keyboard_animal.py",
+      "env_flags": [
+        "-e",
+        "--env_id"
+      ],
+      "help_lines": 14
+    },
+    {
+      "path": "example/tracking/navmesh/tracking_auto_navmesh.py",
+      "env_flags": [
+        "-e",
+        "--env_id"
+      ],
+      "help_lines": 14
+    }
+  ],
+  "errors": [],
+  "command_builders": [
+    "vset /pak/mount Extra.pak 0",
+    "vget /camera/0/panoramic pano.png 4096 2048",
+    "vset /captureactor/0/record clip 30 5.0 lit,mask",
+    "vset /annotation/world"
+  ]
+}

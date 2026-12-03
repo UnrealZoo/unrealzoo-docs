@@ -1,0 +1,1947 @@
+[
+  {
+    "path": "docs/en/assets/85ea109a40109f68a5b11bab3ec51734.mp4",
+    "bytes": 1311770,
+    "sha256": "6cf1c818dd7deb551c2dfb7dfa66a7ad0698c85771b6135962e03423cbcd891a",
+    "duration": 14.722,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 768,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "bit_rate": "778890",
+      "nb_frames": "399"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bit_rate": "2094"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/Car_humanDemonstration.mp4",
+    "bytes": 5921580,
+    "sha256": "4d2dcb9869745650b397b2f05568446f24e2240383a9012ca8e4bf940b2d051d",
+    "duration": 32.554,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "1353441",
+      "nb_frames": "780"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "96756"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_10-29-14_set_move_2.mp4",
+    "bytes": 553112,
+    "sha256": "e4fb82ff2ae8d9f1922d0443bae3df44bc6c644f46911c3418edc3105bc42dc9",
+    "duration": 11.645,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 704,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "30000/1001",
+      "bit_rate": "275485",
+      "nb_frames": "348"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "96204"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_10-35-27_liedown.mp4",
+    "bytes": 627821,
+    "sha256": "cbe19e6372c85a22fb632065e8d2b97d206826c833f28393f7b21a4db86df11a",
+    "duration": 13.047,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 704,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "30000/1001",
+      "bit_rate": "279271",
+      "nb_frames": "390"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "97348"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_11-12-05_set_crouch.mp4",
+    "bytes": 442856,
+    "sha256": "2701b7a99cfc47070856661fa78f6c91b00fd3489d8619a4311148f1546b0837",
+    "duration": 14.648,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 704,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "30000/1001",
+      "bit_rate": "137279",
+      "nb_frames": "438"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "95810"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_11-25-50_jump.mp4",
+    "bytes": 563896,
+    "sha256": "d50737d0d6c05521ba9e0b7cd65bf16e335298e6568ef1d5d4781133ebb7adef",
+    "duration": 15.916,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 704,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "30000/1001",
+      "bit_rate": "178599",
+      "nb_frames": "476"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "95935"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-23_15-29-46_nav_to_object_natrue.mp4",
+    "bytes": 1552560,
+    "sha256": "6022c4440adb6697355e2e4f7eb1bbd5a0592fea3cbaf7a31ce8bb32b26303dd",
+    "duration": 10.644,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 706,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "30000/1001",
+      "bit_rate": "1066415",
+      "nb_frames": "318"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "96125"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-23_18-13-10_motorbike_nav_to_goal.mp4",
+    "bytes": 5155993,
+    "sha256": "487ff72fe344e1cea0e496ea04991fb8ce58a84071ca932e2fb945bb509b36e7",
+    "duration": 31.365,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 706,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "30000/1001",
+      "bit_rate": "1210720",
+      "nb_frames": "939"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "97439"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/Drone_humanDemonstration.mp4",
+    "bytes": 7964668,
+    "sha256": "edff0ece9e57528c9e2f838fd6c3dfd03238873a4f284728419bbde1babc9abe",
+    "duration": 33.343,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "1809427",
+      "nb_frames": "799"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "97077"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/GPT_tracking_5.mp4",
+    "bytes": 909528,
+    "sha256": "c3932cb61601282c5ae4429003b74310bbfe71f636a248b11b39d2a00da6eb53",
+    "duration": 8.843,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "819799",
+      "nb_frames": "212"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/GPT_tracking_stepwise.mp4",
+    "bytes": 7404874,
+    "sha256": "09e49ac62db11e716e7f7593186f22c9852283666a670aacd1015b554e385ad1",
+    "duration": 191.442,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "307118",
+      "nb_frames": "4590"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/MotorBike_humanDemonstration.mp4",
+    "bytes": 5336287,
+    "sha256": "6ad616db22246ce0312d92de321002c1f9a47e924d2188b2481978e32d863eb4",
+    "duration": 25.791,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "1553313",
+      "nb_frames": "618"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "97134"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/Offline_Suburb.mp4",
+    "bytes": 110439,
+    "sha256": "fa08153ac1ec42dcdcd1a3af7c3596a1eb7b4a0c5a124a6cbdbd197af203c1a8",
+    "duration": 0.75,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "1167434",
+      "nb_frames": "15"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/Open_Door.mp4",
+    "bytes": 4359477,
+    "sha256": "4b99c6fce361df005a94ed6db8b878c48050a505d09deadf08665a2a66039649",
+    "duration": 27.583,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "1222292",
+      "nb_frames": "661"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "36973"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/Robot_humanDemonstration.mp4",
+    "bytes": 6116343,
+    "sha256": "8b7b00612b2f6aa3efae01508496f294865bf080a1e73f3f552fbab921f1e7d7",
+    "duration": 30.207,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "1588221",
+      "nb_frames": "724"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "26500"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/avt_interior_1.mp4",
+    "bytes": 248501,
+    "sha256": "4e0faeb5e9db647814e374b9f7d970af693d3b00bedd10f32c6c7390ed5677d6",
+    "duration": 4.75,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "415619",
+      "nb_frames": "95"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_interior_2.mp4",
+    "bytes": 220117,
+    "sha256": "c315c449aedf07396e4c6a16d7c0a7a756c5941785fa10bef6024336919287a6",
+    "duration": 3.95,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "442503",
+      "nb_frames": "79"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_interior_3.mp4",
+    "bytes": 291025,
+    "sha256": "18f667e7ef56afa3f65d4caddf731d14db44da6299a427c484c4678612925216",
+    "duration": 5.75,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "402167",
+      "nb_frames": "115"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_interior_4.mp4",
+    "bytes": 314478,
+    "sha256": "6d6a4b8c78d6d049b48f8bdf71ee79f70180e6af6d983638cdba8d10ee222903",
+    "duration": 6.45,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "387501",
+      "nb_frames": "129"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_modern_1.mp4",
+    "bytes": 1183225,
+    "sha256": "c687f05e6b331cc8f60554ddaa914f3529293485b7d49b639e09be01faec090c",
+    "duration": 23.6,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "399260",
+      "nb_frames": "472"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_modern_2.mp4",
+    "bytes": 732080,
+    "sha256": "6e71502a826dcff83b7fa4ea97cb3150b311c9464a8d681fd13548d39ec6b1da",
+    "duration": 14.75,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "395080",
+      "nb_frames": "295"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_modern_3.mp4",
+    "bytes": 151277,
+    "sha256": "abeba71cb17fce93aabfcaf02ee205b4e97f06c6515e4ee5cb8c5c5558483751",
+    "duration": 50.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "22559",
+      "nb_frames": "1000"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_modern_4.mp4",
+    "bytes": 193429,
+    "sha256": "033fb329e26d6af5ebfbe7227131e36e0283ebc451b4c7dab7f85843a1dfe3ed",
+    "duration": 5.65,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "271243",
+      "nb_frames": "113"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_palaces_1.mp4",
+    "bytes": 174431,
+    "sha256": "c0ecf4844c71c82b787bb6e12e2acaff4618262cf5f397bbb2f2c7a112af4df6",
+    "duration": 44.35,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "29716",
+      "nb_frames": "887"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_palaces_2.mp4",
+    "bytes": 134548,
+    "sha256": "f94a087abdc67c48a0c54e12e7f7ff7464df1154329b5ef114ee858ca0932bc7",
+    "duration": 47.75,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "20840",
+      "nb_frames": "955"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_palaces_3.mp4",
+    "bytes": 723504,
+    "sha256": "596d609c60c69ae8ef91e4b0b3d77a521708b32b50b1ab5e387c810f0fb605cd",
+    "duration": 10.6,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "543726",
+      "nb_frames": "212"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_palaces_4.mp4",
+    "bytes": 1347341,
+    "sha256": "d8639c3cc808127d1ae68d701d11aea6f21ecab40ed73bafa19ae63d989ee1ca",
+    "duration": 25.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "429238",
+      "nb_frames": "500"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_wilds_1.mp4",
+    "bytes": 94688,
+    "sha256": "6800a8deba2c5e0c84bfe53e6ce964b10c632ad798a889227a06677dacab48a4",
+    "duration": 50.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "13379",
+      "nb_frames": "1000"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_wilds_2.mp4",
+    "bytes": 1275501,
+    "sha256": "3558bd68bf7cec5a247aa6f31833525ce5a5672a312b00fd352feabbfd0cb51e",
+    "duration": 25.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "406307",
+      "nb_frames": "500"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_wilds_3.mp4",
+    "bytes": 188291,
+    "sha256": "5463fec58fe217c316495ac3f08e0b16b8cbe5a87e72a8316349bb5bcd7ab7c6",
+    "duration": 50.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "28350",
+      "nb_frames": "1000"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/avt_wilds_4.mp4",
+    "bytes": 691339,
+    "sha256": "9a8a95d7a04430612e603ca24bef0a9c12b77e5568f7291e6f67871bb5621fc5",
+    "duration": 14.7,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "374206",
+      "nb_frames": "294"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/flexibleroom-demo.mp4",
+    "bytes": 1539432,
+    "sha256": "6a1efc90d4b2d9fa008e7a809c6612a490f05237d68bf80838de0aa7554db83b",
+    "duration": 23.29,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "25/1",
+      "avg_frame_rate": "25/1",
+      "bit_rate": "520705",
+      "nb_frames": "581"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bit_rate": "2090"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/gpt_nav_failure_2.mp4",
+    "bytes": 1511598,
+    "sha256": "8bfaa7a6ca9d38e080b8b76cbf537e303ba59b6b270a82b3292643e0c36b8b7f",
+    "duration": 31.282,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "384056",
+      "nb_frames": "750"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/gpt_navigation_2.mp4",
+    "bytes": 2554268,
+    "sha256": "138743c6e5fc06ee83dfd4426fe89bbad3711d387a51c66e2f411aef8fbe9c57",
+    "duration": 92.176,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "219307",
+      "nb_frames": "2210"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/human_humanDemonstration.mp4",
+    "bytes": 8088620,
+    "sha256": "e0f55fb6aba054dd34b0e606c1fb0a443eece02e7fcee655d26fa6daf0600a59",
+    "duration": 56.106,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "6259200/269269",
+      "bit_rate": "1053469",
+      "nb_frames": "1304"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "94721"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/assets/output.mp4",
+    "bytes": 94688,
+    "sha256": "6800a8deba2c5e0c84bfe53e6ce964b10c632ad798a889227a06677dacab48a4",
+    "duration": 50.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "13379",
+      "nb_frames": "1000"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/output_1.mp4",
+    "bytes": 164661,
+    "sha256": "026c333b33c1ca071785041ec5f8ca0d60894d5e17311e5fd7a9f4e2b335956d",
+    "duration": 27.05,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "46813",
+      "nb_frames": "541"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/ucvplus_color_new.mp4",
+    "bytes": 420016,
+    "sha256": "a4f6cb287954e6c2eeab374e5c85c0943f5883f0d61c056908762fc129f0a6f8",
+    "duration": 6.3,
+    "video": {
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "100/3",
+      "avg_frame_rate": "100/3",
+      "bit_rate": "529560",
+      "nb_frames": "210"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/ucvplus_color_new_labeled.mp4",
+    "bytes": 398920,
+    "sha256": "6179e3d23d8b743effc9e327ed4e6c71a51786635b8924f487abcfcd7f498b05",
+    "duration": 7.62,
+    "video": {
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "100/3",
+      "avg_frame_rate": "100/3",
+      "bit_rate": "415278",
+      "nb_frames": "254"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/ucvplus_color_old.mp4",
+    "bytes": 302287,
+    "sha256": "5dbdadb0cdc9373bef68de3d7c26cc8e689fd6022b062645b3e28ec95d9e0a76",
+    "duration": 6.06,
+    "video": {
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "50/3",
+      "avg_frame_rate": "50/3",
+      "bit_rate": "396578",
+      "nb_frames": "101"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/ucvplus_color_old_labeled.mp4",
+    "bytes": 199242,
+    "sha256": "d3ad845801efb9b67bc0bd2f6c7d1a5db6308f01954fb9bbcfdadf48baea2be4",
+    "duration": 3.78,
+    "video": {
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "50/3",
+      "avg_frame_rate": "50/3",
+      "bit_rate": "418425",
+      "nb_frames": "63"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/ucvplus_multi_mask_new.mp4",
+    "bytes": 253858,
+    "sha256": "1c70b25c79ccc14b348274ea9adb432f717552156d0287c46560350b75017504",
+    "duration": 15.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 320,
+      "height": 240,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "100/3",
+      "avg_frame_rate": "100/3",
+      "bit_rate": "132635",
+      "nb_frames": "500"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/ucvplus_multi_mask_old.mp4",
+    "bytes": 36782,
+    "sha256": "dc8cf8f449d2b2c592b2000371e45d7119554f718eff817b9df80db11a6c640d",
+    "duration": 6.66,
+    "video": {
+      "codec_name": "h264",
+      "width": 320,
+      "height": 240,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "50/3",
+      "avg_frame_rate": "50/3",
+      "bit_rate": "41840",
+      "nb_frames": "111"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/ucvplus_multi_new.mp4",
+    "bytes": 149190,
+    "sha256": "fad0659b166a6c9ac973f2c7386bfbc2d741e1f2a417f8d907eff2f15fbe2b4b",
+    "duration": 10.5,
+    "video": {
+      "codec_name": "h264",
+      "width": 320,
+      "height": 240,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "100/3",
+      "avg_frame_rate": "100/3",
+      "bit_rate": "110531",
+      "nb_frames": "350"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/assets/ucvplus_multi_old.mp4",
+    "bytes": 64269,
+    "sha256": "9cec1ad9f37308b9aa29197280c55cce3661716e00f70b1db3f3df0713697d49",
+    "duration": 7.92,
+    "video": {
+      "codec_name": "h264",
+      "width": 320,
+      "height": 240,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "50/3",
+      "avg_frame_rate": "50/3",
+      "bit_rate": "62572",
+      "nb_frames": "132"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/notion/assets/1552621c-4d8a-802e-8629-c62b142784d0.mp4",
+    "bytes": 16181689,
+    "sha256": "914b52982fad25fc57825b863324da5ff3dd27f46f6c7cb574e858bc509f0a9e",
+    "duration": 23.292,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "25/1",
+      "avg_frame_rate": "25/1",
+      "bit_rate": "5562599",
+      "nb_frames": "581"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bit_rate": "2092"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/notion/assets/1b12621c-4d8a-80be-8af0-e71582701756.mp4",
+    "bytes": 322045229,
+    "sha256": "07fdc789968723d0636eda0554b5b1654f6cdcdbcf8744896ae12c6e67cf0e13",
+    "duration": 173.347,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "25/1",
+      "avg_frame_rate": "25/1",
+      "bit_rate": "14546231",
+      "nb_frames": "4331"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bit_rate": "320025"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/notion/assets/1d24ef94-3dd6-4fd0-a8ce-a781452cb896.mp4",
+    "bytes": 25462203,
+    "sha256": "dc1becbdef3db5390ae33b3855c4159419efb3d6576946662b621bbda741a37f",
+    "duration": 15.850646,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1056,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "2875000/79131",
+      "bit_rate": "12212005",
+      "nb_frames": "575"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "121854"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/notion/assets/82093475-2953-4070-8acc-2b930bd63cfd.mp4",
+    "bytes": 17721528,
+    "sha256": "0d2fbc9f451411b258749a0079c25be52b04b64525dc006cffabb349c915cc66",
+    "duration": 10.559979,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1060,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "206250/5651",
+      "bit_rate": "12515180",
+      "nb_frames": "385"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "123354"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/notion/assets/8cb71647-44b5-476f-9f83-3a2e99a74b71.mp4",
+    "bytes": 9418145,
+    "sha256": "b5f7314897f120f108c0e035f6086f72c2d2f7a6f0d9fbac832b48fff08bca72",
+    "duration": 14.5525,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1056,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "1058000/29097",
+      "bit_rate": "4480043",
+      "nb_frames": "529"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "116480"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/notion/assets/9a79df9e-5f5d-42bc-a058-38d25a209d60.mp4",
+    "bytes": 13203194,
+    "sha256": "4925edc4b0482035b8cc577c1dd1708848061f17fa68bbadf6ed3ad8e60e5043",
+    "duration": 11.556667,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1056,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "12630000/346663",
+      "bit_rate": "8276153",
+      "nb_frames": "421"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "132344"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/notion/assets/ab99f33e-0d34-49ca-a04e-5a1884b73b2e.mp4",
+    "bytes": 12297349,
+    "sha256": "06ceb580f0c97d6547d48811d4f759080eec44bda26effa74956a2f4ebe0b11d",
+    "duration": 8.842167,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "10985141",
+      "nb_frames": "212"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/notion/assets/b120f7db-d2f1-4de9-8542-2ffe234686f4.mp4",
+    "bytes": 23551441,
+    "sha256": "9aae75ca162fb0d08e2baba9bba86d09f0e05e4fe5efb81adb569dbe1d9fe4fe",
+    "duration": 92.175417,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "2035168",
+      "nb_frames": "2210"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/en/notion/assets/bff6005d-1d1d-45b2-ba40-4d07d0c2881a.mp4",
+    "bytes": 14415562,
+    "sha256": "7b27daad292d6313ff8cc59f1bae6e805674a4532e032ab02a18ff9aff76bbaf",
+    "duration": 12.949313,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1056,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "14130000/388121",
+      "bit_rate": "8127840",
+      "nb_frames": "471"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "132307"
+      }
+    ]
+  },
+  {
+    "path": "docs/en/notion/assets/fce7cedc-0abb-4e21-bcd6-6973c1ff0184.mp4",
+    "bytes": 10383183,
+    "sha256": "cce2b09a0780cf4d3bd659a1a260d73647129373bd27916d577d059ceaebe6b4",
+    "duration": 31.28125,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "2623945",
+      "nb_frames": "750"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/85ea109a40109f68a5b11bab3ec51734.mp4",
+    "bytes": 1311770,
+    "sha256": "6cf1c818dd7deb551c2dfb7dfa66a7ad0698c85771b6135962e03423cbcd891a",
+    "duration": 14.722,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 768,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "bit_rate": "778890",
+      "nb_frames": "399"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bit_rate": "2094"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/Car_humanDemonstration.mp4",
+    "bytes": 5921580,
+    "sha256": "4d2dcb9869745650b397b2f05568446f24e2240383a9012ca8e4bf940b2d051d",
+    "duration": 32.554,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "1353441",
+      "nb_frames": "780"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "96756"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_10-29-14_set_move_2.mp4",
+    "bytes": 553112,
+    "sha256": "e4fb82ff2ae8d9f1922d0443bae3df44bc6c644f46911c3418edc3105bc42dc9",
+    "duration": 11.645,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 704,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "30000/1001",
+      "bit_rate": "275485",
+      "nb_frames": "348"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "96204"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_10-35-27_liedown.mp4",
+    "bytes": 627821,
+    "sha256": "cbe19e6372c85a22fb632065e8d2b97d206826c833f28393f7b21a4db86df11a",
+    "duration": 13.047,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 704,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "30000/1001",
+      "bit_rate": "279271",
+      "nb_frames": "390"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "97348"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_11-12-05_set_crouch.mp4",
+    "bytes": 442856,
+    "sha256": "2701b7a99cfc47070856661fa78f6c91b00fd3489d8619a4311148f1546b0837",
+    "duration": 14.648,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 704,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "30000/1001",
+      "bit_rate": "137279",
+      "nb_frames": "438"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "95810"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-22_11-25-50_jump.mp4",
+    "bytes": 563896,
+    "sha256": "d50737d0d6c05521ba9e0b7cd65bf16e335298e6568ef1d5d4781133ebb7adef",
+    "duration": 15.916,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 704,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "30000/1001",
+      "bit_rate": "178599",
+      "nb_frames": "476"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "95935"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-23_15-29-46_nav_to_object_natrue.mp4",
+    "bytes": 1552560,
+    "sha256": "6022c4440adb6697355e2e4f7eb1bbd5a0592fea3cbaf7a31ce8bb32b26303dd",
+    "duration": 10.644,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 706,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "30000/1001",
+      "bit_rate": "1066415",
+      "nb_frames": "318"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "96125"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/Collection_-_\u865a\u5e7b\u7f16\u8f91\u5668_2024-04-23_18-13-10_motorbike_nav_to_goal.mp4",
+    "bytes": 5155993,
+    "sha256": "487ff72fe344e1cea0e496ea04991fb8ce58a84071ca932e2fb945bb509b36e7",
+    "duration": 31.365,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 706,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30000/1001",
+      "avg_frame_rate": "30000/1001",
+      "bit_rate": "1210720",
+      "nb_frames": "939"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "97439"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/Drone_humanDemonstration.mp4",
+    "bytes": 7964668,
+    "sha256": "edff0ece9e57528c9e2f838fd6c3dfd03238873a4f284728419bbde1babc9abe",
+    "duration": 33.343,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "1809427",
+      "nb_frames": "799"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "97077"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/GPT_tracking_5.mp4",
+    "bytes": 909528,
+    "sha256": "c3932cb61601282c5ae4429003b74310bbfe71f636a248b11b39d2a00da6eb53",
+    "duration": 8.843,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "819799",
+      "nb_frames": "212"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/GPT_tracking_stepwise.mp4",
+    "bytes": 7404874,
+    "sha256": "09e49ac62db11e716e7f7593186f22c9852283666a670aacd1015b554e385ad1",
+    "duration": 191.442,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "307118",
+      "nb_frames": "4590"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/MotorBike_humanDemonstration.mp4",
+    "bytes": 5336287,
+    "sha256": "6ad616db22246ce0312d92de321002c1f9a47e924d2188b2481978e32d863eb4",
+    "duration": 25.791,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "1553313",
+      "nb_frames": "618"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "97134"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/Offline_Suburb.mp4",
+    "bytes": 110439,
+    "sha256": "fa08153ac1ec42dcdcd1a3af7c3596a1eb7b4a0c5a124a6cbdbd197af203c1a8",
+    "duration": 0.75,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "1167434",
+      "nb_frames": "15"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/Open_Door.mp4",
+    "bytes": 4359477,
+    "sha256": "4b99c6fce361df005a94ed6db8b878c48050a505d09deadf08665a2a66039649",
+    "duration": 27.583,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "1222292",
+      "nb_frames": "661"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "36973"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/Robot_humanDemonstration.mp4",
+    "bytes": 6116343,
+    "sha256": "8b7b00612b2f6aa3efae01508496f294865bf080a1e73f3f552fbab921f1e7d7",
+    "duration": 30.207,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "1588221",
+      "nb_frames": "724"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "26500"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/avt_interior_1.mp4",
+    "bytes": 248501,
+    "sha256": "4e0faeb5e9db647814e374b9f7d970af693d3b00bedd10f32c6c7390ed5677d6",
+    "duration": 4.75,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "415619",
+      "nb_frames": "95"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_interior_2.mp4",
+    "bytes": 220117,
+    "sha256": "c315c449aedf07396e4c6a16d7c0a7a756c5941785fa10bef6024336919287a6",
+    "duration": 3.95,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "442503",
+      "nb_frames": "79"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_interior_3.mp4",
+    "bytes": 291025,
+    "sha256": "18f667e7ef56afa3f65d4caddf731d14db44da6299a427c484c4678612925216",
+    "duration": 5.75,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "402167",
+      "nb_frames": "115"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_interior_4.mp4",
+    "bytes": 314478,
+    "sha256": "6d6a4b8c78d6d049b48f8bdf71ee79f70180e6af6d983638cdba8d10ee222903",
+    "duration": 6.45,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "387501",
+      "nb_frames": "129"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_modern_1.mp4",
+    "bytes": 1183225,
+    "sha256": "c687f05e6b331cc8f60554ddaa914f3529293485b7d49b639e09be01faec090c",
+    "duration": 23.6,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "399260",
+      "nb_frames": "472"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_modern_2.mp4",
+    "bytes": 732080,
+    "sha256": "6e71502a826dcff83b7fa4ea97cb3150b311c9464a8d681fd13548d39ec6b1da",
+    "duration": 14.75,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "395080",
+      "nb_frames": "295"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_modern_3.mp4",
+    "bytes": 151277,
+    "sha256": "abeba71cb17fce93aabfcaf02ee205b4e97f06c6515e4ee5cb8c5c5558483751",
+    "duration": 50.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "22559",
+      "nb_frames": "1000"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_modern_4.mp4",
+    "bytes": 193429,
+    "sha256": "033fb329e26d6af5ebfbe7227131e36e0283ebc451b4c7dab7f85843a1dfe3ed",
+    "duration": 5.65,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "271243",
+      "nb_frames": "113"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_palaces_1.mp4",
+    "bytes": 174431,
+    "sha256": "c0ecf4844c71c82b787bb6e12e2acaff4618262cf5f397bbb2f2c7a112af4df6",
+    "duration": 44.35,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "29716",
+      "nb_frames": "887"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_palaces_2.mp4",
+    "bytes": 134548,
+    "sha256": "f94a087abdc67c48a0c54e12e7f7ff7464df1154329b5ef114ee858ca0932bc7",
+    "duration": 47.75,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "20840",
+      "nb_frames": "955"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_palaces_3.mp4",
+    "bytes": 723504,
+    "sha256": "596d609c60c69ae8ef91e4b0b3d77a521708b32b50b1ab5e387c810f0fb605cd",
+    "duration": 10.6,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "543726",
+      "nb_frames": "212"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_palaces_4.mp4",
+    "bytes": 1347341,
+    "sha256": "d8639c3cc808127d1ae68d701d11aea6f21ecab40ed73bafa19ae63d989ee1ca",
+    "duration": 25.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "429238",
+      "nb_frames": "500"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_wilds_1.mp4",
+    "bytes": 94688,
+    "sha256": "6800a8deba2c5e0c84bfe53e6ce964b10c632ad798a889227a06677dacab48a4",
+    "duration": 50.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "13379",
+      "nb_frames": "1000"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_wilds_2.mp4",
+    "bytes": 1275501,
+    "sha256": "3558bd68bf7cec5a247aa6f31833525ce5a5672a312b00fd352feabbfd0cb51e",
+    "duration": 25.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "406307",
+      "nb_frames": "500"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_wilds_3.mp4",
+    "bytes": 188291,
+    "sha256": "5463fec58fe217c316495ac3f08e0b16b8cbe5a87e72a8316349bb5bcd7ab7c6",
+    "duration": 50.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "28350",
+      "nb_frames": "1000"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/avt_wilds_4.mp4",
+    "bytes": 691339,
+    "sha256": "9a8a95d7a04430612e603ca24bef0a9c12b77e5568f7291e6f67871bb5621fc5",
+    "duration": 14.7,
+    "video": {
+      "codec_name": "h264",
+      "width": 480,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "374206",
+      "nb_frames": "294"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/flexibleroom-demo.mp4",
+    "bytes": 1539432,
+    "sha256": "6a1efc90d4b2d9fa008e7a809c6612a490f05237d68bf80838de0aa7554db83b",
+    "duration": 23.29,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "25/1",
+      "avg_frame_rate": "25/1",
+      "bit_rate": "520705",
+      "nb_frames": "581"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "44100",
+        "channels": 2,
+        "bit_rate": "2090"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/gpt_nav_failure_2.mp4",
+    "bytes": 1511598,
+    "sha256": "8bfaa7a6ca9d38e080b8b76cbf537e303ba59b6b270a82b3292643e0c36b8b7f",
+    "duration": 31.282,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "384056",
+      "nb_frames": "750"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/gpt_navigation_2.mp4",
+    "bytes": 2554268,
+    "sha256": "138743c6e5fc06ee83dfd4426fe89bbad3711d387a51c66e2f411aef8fbe9c57",
+    "duration": 92.176,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "24000/1001",
+      "bit_rate": "219307",
+      "nb_frames": "2210"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/human_humanDemonstration.mp4",
+    "bytes": 8088620,
+    "sha256": "e0f55fb6aba054dd34b0e606c1fb0a443eece02e7fcee655d26fa6daf0600a59",
+    "duration": 56.106,
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24000/1001",
+      "avg_frame_rate": "6259200/269269",
+      "bit_rate": "1053469",
+      "nb_frames": "1304"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "bit_rate": "94721"
+      }
+    ]
+  },
+  {
+    "path": "docs/zh/assets/output.mp4",
+    "bytes": 94688,
+    "sha256": "6800a8deba2c5e0c84bfe53e6ce964b10c632ad798a889227a06677dacab48a4",
+    "duration": 50.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "13379",
+      "nb_frames": "1000"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/output_1.mp4",
+    "bytes": 164661,
+    "sha256": "026c333b33c1ca071785041ec5f8ca0d60894d5e17311e5fd7a9f4e2b335956d",
+    "duration": 27.05,
+    "video": {
+      "codec_name": "h264",
+      "width": 160,
+      "height": 160,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "20/1",
+      "avg_frame_rate": "20/1",
+      "bit_rate": "46813",
+      "nb_frames": "541"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/ucvplus_color_new.mp4",
+    "bytes": 420016,
+    "sha256": "a4f6cb287954e6c2eeab374e5c85c0943f5883f0d61c056908762fc129f0a6f8",
+    "duration": 6.3,
+    "video": {
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "100/3",
+      "avg_frame_rate": "100/3",
+      "bit_rate": "529560",
+      "nb_frames": "210"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/ucvplus_color_new_labeled.mp4",
+    "bytes": 398920,
+    "sha256": "6179e3d23d8b743effc9e327ed4e6c71a51786635b8924f487abcfcd7f498b05",
+    "duration": 7.62,
+    "video": {
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "100/3",
+      "avg_frame_rate": "100/3",
+      "bit_rate": "415278",
+      "nb_frames": "254"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/ucvplus_color_old.mp4",
+    "bytes": 302287,
+    "sha256": "5dbdadb0cdc9373bef68de3d7c26cc8e689fd6022b062645b3e28ec95d9e0a76",
+    "duration": 6.06,
+    "video": {
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "50/3",
+      "avg_frame_rate": "50/3",
+      "bit_rate": "396578",
+      "nb_frames": "101"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/ucvplus_color_old_labeled.mp4",
+    "bytes": 199242,
+    "sha256": "d3ad845801efb9b67bc0bd2f6c7d1a5db6308f01954fb9bbcfdadf48baea2be4",
+    "duration": 3.78,
+    "video": {
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "50/3",
+      "avg_frame_rate": "50/3",
+      "bit_rate": "418425",
+      "nb_frames": "63"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/ucvplus_multi_mask_new.mp4",
+    "bytes": 253858,
+    "sha256": "1c70b25c79ccc14b348274ea9adb432f717552156d0287c46560350b75017504",
+    "duration": 15.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 320,
+      "height": 240,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "100/3",
+      "avg_frame_rate": "100/3",
+      "bit_rate": "132635",
+      "nb_frames": "500"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/ucvplus_multi_mask_old.mp4",
+    "bytes": 36782,
+    "sha256": "dc8cf8f449d2b2c592b2000371e45d7119554f718eff817b9df80db11a6c640d",
+    "duration": 6.66,
+    "video": {
+      "codec_name": "h264",
+      "width": 320,
+      "height": 240,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "50/3",
+      "avg_frame_rate": "50/3",
+      "bit_rate": "41840",
+      "nb_frames": "111"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/ucvplus_multi_new.mp4",
+    "bytes": 149190,
+    "sha256": "fad0659b166a6c9ac973f2c7386bfbc2d741e1f2a417f8d907eff2f15fbe2b4b",
+    "duration": 10.5,
+    "video": {
+      "codec_name": "h264",
+      "width": 320,
+      "height": 240,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "100/3",
+      "avg_frame_rate": "100/3",
+      "bit_rate": "110531",
+      "nb_frames": "350"
+    },
+    "audio": []
+  },
+  {
+    "path": "docs/zh/assets/ucvplus_multi_old.mp4",
+    "bytes": 64269,
+    "sha256": "9cec1ad9f37308b9aa29197280c55cce3661716e00f70b1db3f3df0713697d49",
+    "duration": 7.92,
+    "video": {
+      "codec_name": "h264",
+      "width": 320,
+      "height": 240,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "50/3",
+      "avg_frame_rate": "50/3",
+      "bit_rate": "62572",
+      "nb_frames": "132"
+    },
+    "audio": []
+  }
+]

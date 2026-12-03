@@ -1,5 +1,7 @@
 # 环境命名规范
 
+> **v3.1 源码契约：** Python >=3.9，项目固定 **Gym 0.10.9** 和 **unrealcv 1.3.2**。采用旧版四返回值 Gym API，并非 Gymnasium：`reset()` 返回观测，`step()` 返回 `(obs, reward, done, info)`。任务环境提供**按智能体排列的动作空间列表**，每个受控智能体应传入一个动作。环境名不会自动选择动物；须在首次 reset 前设置 `env.unwrapped.agents_category`。已注册不代表所有地图/模态组合均能运行。参阅[注册源码](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/gym_unrealcv/__init__.py)、[智能体观测实现](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/gym_unrealcv/envs/agent/character.py)和[安装指南](getting-started.md)。初次运行优先用 Color/Mask/Depth；其他模态需按任务和构建验证。
+
 本页介绍 UnrealZoo-Gym 中环境实例的命名规范。理解该格式对于正确初始化训练环境至关重要。
 
 ## 📝 命名格式
@@ -67,17 +69,16 @@ env = gym.make('UnrealNavigation-Old_Town-MixedRgbd-v0')
 ```python
 # 使用位姿观测而非图像来跟踪动物
 env = gym.make('UnrealTrack-Greek_Island-ContinuousPose-v0')
+env.unwrapped.agents_category = ['animal']
+# Registered Pose example only; verify observation support for this task/build.
 ```
 
 ## 🗺️ 可用地图名称
 
-请参阅 Scene Gallery 获取可用地图及其支持任务的完整列表。
+请参阅[场景画廊](scene-gallery.md) 获取可用地图及其支持任务的完整列表。
 
 > 📌 提示：如需拾取物体、攀爬或进入载具等交互动作，请使用 Mixed 动作空间。只有 Mixed 支持这些高级交互。
 
 ## 🔄 版本号
 
-版本号（v0-v5）控制 track_train 地图的环境增强：
-
-- v0 - 默认，无增强
-- v1-v5 - 各种增强因素（光照、障碍物、布局、纹理）
+v3.1 为任务地图注册 `v0`–`v6`，初次运行使用 `v0`。`RandomPopulationWrapper` 为 `track_train` **和** `FlexibleRoom` 配置增强所需的 Actor、光源及纹理列表；其他地图的高 reset 变体可能缺少所需资源。已注册 ID 不代表实际增强功能可用。

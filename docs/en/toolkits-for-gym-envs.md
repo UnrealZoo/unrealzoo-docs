@@ -1,6 +1,8 @@
 # Toolkits for Gym Envs
 
-# Wrappers: 
+Apply launch/population wrappers before the first `reset()`, and keep the returned wrapper (`env = ...`). `num_max` is exclusive when it differs from `num_min`: 5/10 samples 5–9. `EarlyDoneWrapper` expects tracking metrics (`info["metrics"]["target_viewed"]`), so it is not a generic episode-length limit for all tasks. `nullrhi=True` disables image rendering. See [wrapper source](https://github.com/UnrealZoo/unrealzoo-gym/tree/v3.1/gym_unrealcv/envs/wrappers) for the build-matched contract.
+
+## Wrappers:
 
 We also provide several wrappers that you can use to modify the environment in various ways. 
 
@@ -9,7 +11,7 @@ We also provide several wrappers that you can use to modify the environment in v
 - The ConfigUEWrapper is used to configure the launching settings of Unreal Engine Binaries. It can be used to set various parameters of the Unreal Engine environment such as offscreen rendering, observation resolution, communication protocol, docker, etc. 
 ```python
 from gym_unrealcv.envs.wrappers import configUE 
-configUE.ConfigUEWrapper(env, docker=False, resolution=(160, 160), display=None,
+env = configUE.ConfigUEWrapper(env, docker=False, resolution=(160, 160), display=None,
                          offscreen=False, use_opengl=False, nullrhi=False, 
                          gpu_id=None, sleep_time=5, comm_mode='tcp')
 ```
@@ -34,6 +36,8 @@ env = early_done.EarlyDoneWrapper(env, max_lost_steps=100)
 
 - The RandomPopulationWrapper randomly populates the environment with a specified number of agents:
 ```python
+from gym_unrealcv.envs.wrappers import augmentation
+
 env = augmentation.RandomPopulationWrapper(env, num_min=5, num_max=10, random_target=False)
 ```
 
