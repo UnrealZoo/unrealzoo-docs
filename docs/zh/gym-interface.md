@@ -17,7 +17,7 @@ python -m pip install -e .
 使用 `gym.make()` 函数并传入目标环境的 ID 即可创建环境。例如：
 
 ```python
-import gym 
+import gym
 import gym_unrealcv
 env = gym.make('UnrealTrack-SuburbNeighborhood_Day-ContinuousMask-v0') # 创建环境
 from gym_unrealcv.envs.wrappers import configUE, augmentation
@@ -157,9 +157,9 @@ env.close()
 - ConfigUEWrapper 用于配置 Unreal Engine 二进制文件的启动设置，可设置 Unreal Engine 环境的各种参数，如离屏渲染、观测分辨率、通信协议、docker 等。
 
 ```python
-from gym_unrealcv.envs.wrappers import configUE 
+from gym_unrealcv.envs.wrappers import configUE
 env = configUE.ConfigUEWrapper(env, docker=False, resolution=(160, 160), display=None,
-                         offscreen=False, use_opengl=False, nullrhi=False, 
+                         offscreen=False, use_opengl=False, nullrhi=False,
                          gpu_id=None, sleep_time=5, comm_mode='tcp')
 ```
 
@@ -169,7 +169,7 @@ env = configUE.ConfigUEWrapper(env, docker=False, resolution=(160, 160), display
 
 ```python
 from gym_unrealcv.envs.wrappers import time_dilation
-env = time_dilation.TimeDilationWrapper(env, reference_fps=30, update_steps=60) 
+env = time_dilation.TimeDilationWrapper(env, reference_fps=30, update_steps=60)
 ```
 
 #### EarlyDone

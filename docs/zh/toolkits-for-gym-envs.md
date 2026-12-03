@@ -10,9 +10,9 @@
 
 - ConfigUEWrapper 用于配置 Unreal Engine 二进制的启动设置，可设置 Unreal Engine 环境的各类参数，例如离屏渲染、观测分辨率、通信协议、docker 等。
 ```python
-from gym_unrealcv.envs.wrappers import configUE 
+from gym_unrealcv.envs.wrappers import configUE
 env = configUE.ConfigUEWrapper(env, docker=False, resolution=(160, 160), display=None,
-                         offscreen=False, use_opengl=False, nullrhi=False, 
+                         offscreen=False, use_opengl=False, nullrhi=False,
                          gpu_id=None, sleep_time=5, comm_mode='tcp')
 ```
 
@@ -21,7 +21,7 @@ env = configUE.ConfigUEWrapper(env, docker=False, resolution=(160, 160), display
 - TimeDilationWrapper 用于控制 Unreal Engine 环境中仿真的速度，适用于为不同任务模拟各种 FPS 情况。
 ```python
 from gym_unrealcv.envs.wrappers import time_dilation
-env = time_dilation.TimeDilationWrapper(env, reference_fps=30, update_steps=60) 
+env = time_dilation.TimeDilationWrapper(env, reference_fps=30, update_steps=60)
 ```
 
 ### EarlyDone

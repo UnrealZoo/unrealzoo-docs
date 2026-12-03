@@ -10,7 +10,7 @@ To ensure a smoother and more intuitive user experience, we have deve
 1. Once you launch the environment, you'll start in spectator mode, free to explore with the virtual camera.
 1. Ready to switch it up? Press "1" to "4" on your keyboard to hop between controlling a human, car, motorbike, and drone.
 1. Use “W, A, S, D” to navigate in any direction.
-1. Use “E” to pick up a item from the floor or table.
+1. Use “E” to pick up an item from the floor or table.
 1. Flying a drone? Press “E” to soar higher, “C” to dip lower, and use your mouse to swivel the view.
 Game on!
 

@@ -88,7 +88,7 @@ vbp {instance_name} {bp_function} {args 1} {args2}…
 | BP_function | input  | output  | help |
 | --- | --- | --- | --- |
 | set_move | {angular} {velocity} |  | 通过角度和线速度控制物体单步移动： |
-| nav_to_goal | {x} {y} {z} |  | 为智能体指定导航目标，利用 Navmesh 和 AI-controller 内置插件自动控制其沿最短路径到达目标。（目标在环境中必须可达。） |
+| nav_to_goal | {x} {y} {z} |  | 为智能体指定导航目标，利用 NavMesh 和 AI-controller 内置插件自动控制其沿最短路径到达目标。（目标在环境中必须可达。） |
 | nav_random |  |  | 控制智能体随机游走 |
 | set_speed | {speed} |  | 设置智能体物体的最大速度 |
 | set_interval | {value} |  | 设置模拟动画的时间间隔。value：1 ~ 1000 |
@@ -101,8 +101,8 @@ vbp {instance_name} {bp_function} {args 1} {args2}…
 | BP_function | input  | output  | help |
 | --- | --- | --- | --- |
 | set_move | {angular} {velocity} |  | 通过角度和线速度控制物体单步移动： |
-| nav_to_goal | {x} {y} {z} |  | 为智能体指定导航目标，利用 Navmesh 和 AI-controller 内置插件自动控制其沿最短路径到达目标。（目标在环境中必须可达。） |
-| nav_to_target | {target_object} {distance} |  | 将当前智能体指定到 target_object，利用 Navmesh 和 AI controller 动态跟随 target_object，并在距其指定距离处停止 |
+| nav_to_goal | {x} {y} {z} |  | 为智能体指定导航目标，利用 NavMesh 和 AI-controller 内置插件自动控制其沿最短路径到达目标。（目标在环境中必须可达。） |
+| nav_to_target | {target_object} {distance} |  | 将当前智能体指定到 target_object，利用 NavMesh 和 AI controller 动态跟随 target_object，并在距其指定距离处停止 |
 | nav_random |  |  | 控制智能体随机游走 |
 | set_speed | {speed} |  | 设置智能体物体的最大速度 |
 | set_interval | {value} |  | 设置模拟动画的时间间隔。value：1 ~ 1000 |
@@ -154,8 +154,6 @@ self.unrealcv.set_obj_location(obj, loc)
 self.unrealcv.set_new_obj('BP_GrabMoveDrop_C', 'pickable_object_1')
 
 self.unrealcv.set_obj_location('pickable_object_1', [0, 0, 100])
-
-
 
 ## 示例
 

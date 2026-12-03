@@ -17,7 +17,7 @@ python -m pip install -e .
 To create an environment, you can use the gym.make() function with the ID of the environment you want to create. For example:
 
 ```python
-import gym 
+import gym
 import gym_unrealcv
 env = gym.make('UnrealTrack-SuburbNeighborhood_Day-ContinuousMask-v0') # build an environment
 from gym_unrealcv.envs.wrappers import configUE, augmentation
@@ -148,15 +148,15 @@ We also provide several wrappers that you can use to modify the environment in v
 
 ### Wrappers:
 
-We also provide several wrappers that you can use to modify the environment in various ways. 
+We also provide several wrappers that you can use to modify the environment in various ways.
 
 #### ConfigUE
 
-  - The ConfigUEWrapper is used to configure the launching settings of Unreal Engine Binaries. It can be used to set various parameters of the Unreal Engine environment such as offscreen rendering, observation resolution, communication protocol, docker, etc. 
+  - The ConfigUEWrapper is used to configure the launching settings of Unreal Engine Binaries. It can be used to set various parameters of the Unreal Engine environment such as offscreen rendering, observation resolution, communication protocol, docker, etc.
 ```python
-from gym_unrealcv.envs.wrappers import configUE 
+from gym_unrealcv.envs.wrappers import configUE
 env = configUE.ConfigUEWrapper(env, docker=False, resolution=(160, 160), display=None,
-                         offscreen=False, use_opengl=False, nullrhi=False, 
+                         offscreen=False, use_opengl=False, nullrhi=False,
                          gpu_id=None, sleep_time=5, comm_mode='tcp')
 ```
 
@@ -165,7 +165,7 @@ env = configUE.ConfigUEWrapper(env, docker=False, resolution=(160, 160), display
   - The TimeDilationWrapper is used to control the speed of the simulation in the Unreal Engine environment. This can be useful for simulating various FPS situations for different tasks.
 ```python
 from gym_unrealcv.envs.wrappers import time_dilation
-env = time_dilation.TimeDilationWrapper(env, reference_fps=30, update_steps=60) 
+env = time_dilation.TimeDilationWrapper(env, reference_fps=30, update_steps=60)
 ```
 
 #### EarlyDone
@@ -174,5 +174,3 @@ env = time_dilation.TimeDilationWrapper(env, reference_fps=30, update_steps=60)
 #### RandomPopulation
 
   - The RandomPopulationWrapper randomly populates the environment with a specified number of agents:
-
-

@@ -8,8 +8,8 @@
 
 | BP_function | input | output | help |
 | --- | --- | --- | --- |
-| nav_to_goal | {x} {y} {z} |  | 为智能体分配导航目标，利用 Navmesh 和 AI-controller 内置插件自动控制其移动，通过最短路径到达目标。（目标在环境中必须可达。） |
-| nav_to_target | {target_object} {distance} |  | 将当前智能体分配到 target_object，利用 Navmesh 和 AI controller 动态跟随 target_object，并在距其指定距离处停下 |
+| nav_to_goal | {x} {y} {z} |  | 为智能体分配导航目标，利用 NavMesh 和 AI-controller 内置插件自动控制其移动，通过最短路径到达目标。（目标在环境中必须可达。） |
+| nav_to_target | {target_object} {distance} |  | 将当前智能体分配到 target_object，利用 NavMesh 和 AI controller 动态跟随 target_object，并在距其指定距离处停下 |
 | nav_random |  |  | 控制智能体随机游走 |
 | generate_nav_goal |  | { "nav_goal": "X=0.00 Y=0.00 Z=0.00" } | 在智能体周围生成可达的目标位置，并返回该位置。 |
 

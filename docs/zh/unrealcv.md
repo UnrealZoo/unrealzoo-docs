@@ -4,8 +4,6 @@
 
 本页对照 UnrealZoo-Gym `v3.1` 与 UnrealCV 客户端 `1.3.2` / 默认源码分支 `5.2`。[最新开源指令参考](https://docs.unrealcv.org/en/latest/reference/commands.html)与 [UnrealCV Dev for UnrealZoo](https://docs.unrealcv.org/en/latest/unrealcv_plus/overview.html) 是不同契约；后者是开发特性，除非同一指令也出现在前者。安装客户端或存在新 Python 方法，不会升级已打包的服务端。在线 latest 文档也可能与默认 Git 分支不同。
 
-
-
 > 📌 UnrealCV+ 使用指南。
 
 UnrealCV+ 基于 UnrealCV 构建，旨在帮助研究人员基于 Unreal Engine（UE4/UE5）构建和使用虚拟世界。它通过插件扩展 Unreal Engine 项目，提供：
@@ -94,8 +92,6 @@ unrealcv.client.disconnect()
 ## 🆕 UnrealCV+ 的功能特性
 
 以下可选示例使用基础 `UnrealCv_API` 的子类 `UnrealCvPlusAPI`。客户端 1.3.2 的 PAK、全景、录制与标注方法位于 `UnrealCvPlusAPI`，不在基础 API 或 socket `Client` 上。`spawn_object_from_path()` 仍在基础 API 上，但也依赖扩展服务端指令。**存在 Python 方法不代表服务端支持**；执行各流程前先检查下文的准确指令模板。
-
-
 
 权威特性参考：[指令清单](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/commands.html)、[PAK](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/pak-commands.html)、[全景](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/panoramic-camera.html)、[录制](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/video-recording-pipeline.html)、[生成对象](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/object-spawning-from-path.html)、[标注](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/annotation-system.html)。保留的性能视频是历史演示，不保证所有构建均有同样表现。
 

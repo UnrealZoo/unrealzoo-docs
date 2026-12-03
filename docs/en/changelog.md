@@ -149,13 +149,11 @@ Summary of notable UnrealCV+ changes in v3.0 stage.
 
 ---
 
-
-
 ---
 
 ## UnrealZoo v3.1 Changelog
 
-Status: **Development snapshot**  
+Status: **Development snapshot**<br>
 Version: **v3.1**
 Scope baseline: changes after [`v3.0-stage`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/CHANGELOG_v4.md)
 

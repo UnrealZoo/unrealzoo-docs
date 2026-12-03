@@ -11,7 +11,7 @@ vbp {instance_name} {bp_function} {args 1} {args2}…
 | BP_function | 输入 | 输出 | 说明 |
 | --- | --- | --- | --- |
 | set_move | {angular} {velocity} |  | 通过角度和线速度控制对象进行单步移动。 |
-| nav_to_goal | {x} {y} {z} |  | 为智能体分配导航目标，利用 Navmesh 和 AI-controller 内置插件自动控制其沿最短路径到达目标。（目标必须在环境中可达。） |
+| nav_to_goal | {x} {y} {z} |  | 为智能体分配导航目标，利用 NavMesh 和 AI-controller 内置插件自动控制其沿最短路径到达目标。（目标必须在环境中可达。） |
 | nav_random | {radius} {loop} | { "random_location": "X=0.00 Y=0.00 Z=0.00" } | 控制智能体随机游走。智能体在自身半径范围内随机选择一点进行导航。loop 参数控制是否连续导航（True 表示连续导航）。返回随机采样的位置。 |
 | set_speed | {speed} |  | 设置智能体对象的最大速度。 |
 | set_interval | {value} |  | 设置模拟动画的时间间隔。value：1 ~ 1000 |

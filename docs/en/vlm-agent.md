@@ -1,6 +1,6 @@
 # VLM Agent
 
-Here we show the examplar sequneces of GPT-4o agent on real time, comparing with RL agent, to demonstrate the limitations of the current agents.
+Here we show the exemplar sequences of GPT-4o agent on real time, comparing with RL agent, to demonstrate the limitations of the current agents.
 
 ## Embodied Visual Tracking
 
@@ -38,7 +38,7 @@ We have trained an end-to-end visual navigation model, enabling the agent to ada
 
 ### GPT-4o Agent
 
-The GPT-4o receives the first-person observation and the target’s relative coordinates as observation. The agent can perform turn, jump, and moving actions to navigate to the destination over obstacles. 
+The GPT-4o receives the first-person observation and the target’s relative coordinates as observation. The agent can perform turn, jump, and moving actions to navigate to the destination over obstacles.
 
 <video controls playsinline preload="metadata" width="640" src="../assets/gpt_navigation_2.mp4" style="max-width:100%"></video>
 
@@ -50,5 +50,3 @@ The GPT-4o receives the first-person observation and the target’s relative coo
 <video controls loop muted playsinline preload="none" title="The key frame sequence led to failure. When the target is positioned to the front of the agent, the agent  predicts two continuous "Turn right" rather than "Turn left" to bypass the front wire fence, causing it to miss the entrance. This misstep ultimately results in the agent being blocked by the wire fence later in the sequence" poster="../assets/gpt_nav_failure_2.png" src="../assets/gpt_nav_failure_2.mp4" style="max-width:100%;border-radius:6px"></video>
 
 When we provide the relative direction to the target, GPT struggles with analyzing the environment effectively and, at critical moments, provides inappropriate suggestions. This can lead to suboptimal decision-making, especially in dynamic and complex scenarios. Accumulated errors will eventually lead to task failure. For example, in the video, the agent moved correctly at the beginning, but it predicted the wrong direction for bypassing the front obstacles(wire fence), missing the entrance to the target area. Later, when it encountered a wire fence, the accumulated error ultimately led to failure.
-
-

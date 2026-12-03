@@ -6,7 +6,7 @@ We apply the Infinity Weather in Blueprint to generate diverse weather, such as 
 
 <iframe width="640" height="360" src="https://www.youtube.com/embed/xsdCfxEKGM8" loading="lazy" referrerpolicy="no-referrer" allowfullscreen style="max-width:100%;border-radius:8px"></iframe>
 
-- 🌧️Rain 
+- 🌧️Rain
 <iframe width="640" height="360" src="https://www.youtube.com/embed/WkitBqCTF_o" loading="lazy" referrerpolicy="no-referrer" allowfullscreen style="max-width:100%;border-radius:8px"></iframe>
 
 - ❄️Snow
@@ -14,6 +14,3 @@ We apply the Infinity Weather in Blueprint to generate diverse weather, such as 
 
 - 🍃Wind
 <iframe width="640" height="360" src="https://www.youtube.com/embed/DtPCLzkUO-o" loading="lazy" referrerpolicy="no-referrer" allowfullscreen style="max-width:100%;border-radius:8px"></iframe>
-
-
-
