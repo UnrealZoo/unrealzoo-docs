@@ -4,8 +4,6 @@
 
 Checked against UnrealZoo-Gym `v3.1` and UnrealCV client `1.3.2` / default source branch `5.2`. The served [latest open-source command reference](https://docs.unrealcv.org/en/latest/reference/commands.html) and [UnrealCV Dev for UnrealZoo](https://docs.unrealcv.org/en/latest/unrealcv_plus/overview.html) are separate contracts; the latter is development-only unless a command is also in the former. Neither installing a client nor using a newer Python method upgrades a packaged server. Latest served docs can differ from the default Git branch.
 
-
-
 > 📌 Usage guidance of UnrealCV+.
 
 UnrealCV+ is built upon UnrealCV and aims to help researchers build and use virtual worlds based on Unreal Engine (UE4/UE5). It extends the Unreal Engine project with a plugin by providing:
@@ -21,7 +19,7 @@ Choose the integration route by the capabilities you need:
 
 We recommend you use Anaconda to install and manage your Python environment. CV2 is used for image processing, like extracting object masks and bounding boxes. Matplotlib is used for visualization.
 
-Run the command in terminal to install UnrealCV+ client: 
+Run the command in terminal to install UnrealCV+ client:
 
 ```bash
 python -m pip install 'unrealcv==1.3.2'
@@ -74,7 +72,7 @@ unrealcv.client.disconnect()
 
 ### Image Rendering Speed (UnrealCV vs. UnrealCV+)
 
-We enhanced the overall image rendering speed by up to 120%. 
+We enhanced the overall image rendering speed by up to 120%.
 
 | UnrealCV | UnrealCV+ |
 |---|---|
@@ -95,8 +93,6 @@ Improving FPS in multi-agent settings can effectively enhance the training and i
 ## 🆕 Features in UnrealCV+
 
 These optional examples use `UnrealCvPlusAPI`, a subclass of the base `UnrealCv_API`. In client 1.3.2, PAK, panoramic, recording and annotation methods live on `UnrealCvPlusAPI`, not on the base API or socket `Client`. `spawn_object_from_path()` remains on the base API but still needs an extended server command. A Python method does **not** prove runtime support. Run the capability check below before each workflow.
-
-
 
 Authoritative feature references: [command inventory](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/commands.html), [PAK](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/pak-commands.html), [panoramic](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/panoramic-camera.html), [recording](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/video-recording-pipeline.html), [spawning](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/object-spawning-from-path.html), [annotation](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/annotation-system.html). Retained performance videos are historical demonstrations, not a guarantee for every build.
 

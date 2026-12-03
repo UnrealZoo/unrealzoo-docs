@@ -22,7 +22,3 @@ Class Name: BP_Drone01_C
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-
-
-
-

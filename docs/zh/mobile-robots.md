@@ -7,8 +7,8 @@
 | BP_function | input | output | help |
 | --- | --- | --- | --- |
 | set_move | {angular} {velocity} |  | 通过角度和线速度控制对象执行单步移动 |
-| nav_to_goal | {x} {y} {z} |  | 为智能体分配导航目标，使用 Navmesh 和内置 AI-controller 插件自动控制其移动，通过最短路径到达目标（目标必须在环境中可达） |
-| nav_to_target | {target_object} {distance} |  | 将当前智能体分配至 target_object，利用 Navmesh 和 AI controller 动态跟随 target_object，并在距离其指定距离处停止 |
+| nav_to_goal | {x} {y} {z} |  | 为智能体分配导航目标，使用 NavMesh 和内置 AI-controller 插件自动控制其移动，通过最短路径到达目标（目标必须在环境中可达） |
+| nav_to_target | {target_object} {distance} |  | 将当前智能体分配至 target_object，利用 NavMesh 和 AI controller 动态跟随 target_object，并在距离其指定距离处停止 |
 | nav_random |  |  | 控制智能体随机游走 |
 | set_speed | {speed} |  | 设置智能体对象的最大速度 |
 | set_interval | {value} |  | 设置模拟动画的时间间隔。value: 1 ~ 1000 |

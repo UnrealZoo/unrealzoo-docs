@@ -51,13 +51,13 @@ The drone can be controlled like vehicles through our APIs. It can be used for m
 
 ### Pickable Object 🧸
 
-human character could use set_pickup to pick/drop the item, researchers could use api to set them anywhere in the map and use set_app to change its appearance. 
+human character could use set_pickup to pick/drop the item, researchers could use api to set them anywhere in the map and use set_app to change its appearance.
 
 ![](assets/image.png)
 
 ## APIs:
 
-We utilize the BluePrint Function in Unreal Engine to construct these APIs for controlling the agent. Developers could directly call them via UnrealCV in the built-in console or Python code, following the UnrealCV command system:
+We utilize the Blueprint Function in Unreal Engine to construct these APIs for controlling the agent. Developers could directly call them via UnrealCV in the built-in console or Python code, following the UnrealCV command system:
 
 ```text
 vbp [obj_name] [func_name] [arg1] [arg2] …
@@ -67,7 +67,7 @@ obj_name is the name of the instance of the entity, such as bp_character_2
 
 func_name is the name of the blueprint function, such as nav_to_object
 
-arg  is the input parameter for the blueprint function, such as the goal location coordinates. 
+arg  is the input parameter for the blueprint function, such as the goal location coordinates.
 
 
 > 💡The following linked pages detail the Blueprint APIs for each type of playable entity
@@ -75,7 +75,7 @@ arg  is the input parameter for the blueprint function, such as the goal locatio
 [Human](human.md) · [Animal](animal.md) · [Drivable Vehicles](drivable-vehicles.md) · [Drone](drone.md) · [Mobile Robots](mobile-robots.md) · [Pickable Object](pickable-object.md)
 
 
-Class Name：BP_Character_C 
+Class Name：BP_Character_C
 
 New added animation (lie down, climb, crouch, slide, etc)
 
@@ -88,7 +88,7 @@ Class Name: BP_animal_C
 | BP_function | input  | output  | help |
 | --- | --- | --- | --- |
 | set_move | {angular} {velocity} |  | control the object for a single step with angle and linear velocity: |
-| nav_to_goal | {x} {y} {z} |  | Assign the agent a navigation goal, and use Navmesh and AI-controller built-in plugin to automatically control its movement to reach the goal via the shortest path. (The goal has to be reachable in the environment.) |
+| nav_to_goal | {x} {y} {z} |  | Assign the agent a navigation goal, and use NavMesh and AI-controller built-in plugin to automatically control its movement to reach the goal via the shortest path. (The goal has to be reachable in the environment.) |
 | nav_random |  |  | control agent randomly wandering around |
 | set_speed | {speed} |  | set the max velocity of the agent object |
 | set_interval | {value} |  | set the interval of the time to simulate animation. value: 1 ~ 1000 |
@@ -101,8 +101,8 @@ Mobile Rbots share the same class with human characters (BP_character_C), develo
 | BP_function | input  | output  | help |
 | --- | --- | --- | --- |
 | set_move | {angular} {velocity} |  | control the object for a single step with angle and linear velocity: |
-| nav_to_goal | {x} {y} {z} |  | Assign the agent a navigation goal, and use Navmesh and AI-controller built-in plugin to automatically control its movement to reach the goal via the shortest path. (The goal has to be reachable in the environment.) |
-| nav_to_target | {target_object} {distance} |  | Assign the current agent to a target_object, utilize Navmesh and AI controller to dynamically follow the target_object, stopping at a specified distance from it |
+| nav_to_goal | {x} {y} {z} |  | Assign the agent a navigation goal, and use NavMesh and AI-controller built-in plugin to automatically control its movement to reach the goal via the shortest path. (The goal has to be reachable in the environment.) |
+| nav_to_target | {target_object} {distance} |  | Assign the current agent to a target_object, utilize NavMesh and AI controller to dynamically follow the target_object, stopping at a specified distance from it |
 | nav_random |  |  | control agent randomly wandering around |
 | set_speed | {speed} |  | set the max velocity of the agent object |
 | set_interval | {value} |  | set the interval of the time to simulate animation. value: 1 ~ 1000 |
@@ -129,12 +129,12 @@ Class Name: BP_Drone01_C
 | set_viewport |  |  | After executing this command, the Game window will display the agent's first-person perspective. Enter the command again to switch the window to display the free-roaming perspective. |
 This interactive must be incorporated with a human character
 
-vbp {character name} set_pickup 
+vbp {character name} set_pickup
 
 
-Class Name： BP_GrabMoveDrop_C 
+Class Name： BP_GrabMoveDrop_C
 
-vbp {instance_name} {bp_function} {args1} {args2} ... 
+vbp {instance_name} {bp_function} {args1} {args2} ...
 
 | BP_function | input  | output  | help |
 | --- | --- | --- | --- |
@@ -155,8 +155,6 @@ self.unrealcv.set_new_obj('BP_GrabMoveDrop_C', 'pickable_object_1')
 
 self.unrealcv.set_obj_location('pickable_object_1', [0, 0, 100])
 
-
-
 ## Examples
 
 ### 1. Basic movement control
@@ -164,9 +162,9 @@ self.unrealcv.set_obj_location('pickable_object_1', [0, 0, 100])
 ```text
 vbp bp_character_2 set_move 0 100
 vbp bp_character_2 set_move 20 100
-# Control the movement of the agent step by step, 
-# specifying the movement speed and direction through given angle and speed parameters. 
-# The interval time for single-step execution can be customized and adjusted using "set_interval" 
+# Control the movement of the agent step by step,
+# specifying the movement speed and direction through given angle and speed parameters.
+# The interval time for single-step execution can be customized and adjusted using "set_interval"
 ```
 
 <video controls playsinline preload="metadata" width="640" src="../assets/Collection_-_虚幻编辑器_2024-04-22_10-29-14_set_move_2.mp4" style="max-width:100%"></video>
@@ -175,9 +173,9 @@ vbp bp_character_2 set_move 20 100
 ### 2. Advanced movement control
 
 ```text
-# For further complex environment exploration task 
+# For further complex environment exploration task
 
-vbp bp_character_2 set_crouch 
+vbp bp_character_2 set_crouch
 vbp bp_character_2 set_move 0 100
 # Set crouch and walk across some narrow obstacles
 ```
@@ -186,7 +184,7 @@ vbp bp_character_2 set_move 0 100
 
 ```text
 vbp bp_character_2 set_move 45 100
-vbp bp_character_2 set_jump 
+vbp bp_character_2 set_jump
 # while agent faces some low obstacles, the agent could jump and climb over the obstacles
 ```
 
@@ -194,8 +192,8 @@ vbp bp_character_2 set_jump
 
 ```text
 vbp bp_character_2 set_liedown 100 0
-vbp bp_character_2 set_standup 
-# Simulate the actions of falling down， given the direction of falling, 
+vbp bp_character_2 set_standup
+# Simulate the actions of falling down， given the direction of falling,
 # as well as the recovery animation.
 ```
 
@@ -206,7 +204,7 @@ vbp bp_character_2 set_standup
 ```text
 vbp bp_character_2 nav_to_target bp_animal_2 200
 # using navigation system control the bp_character move to a specific object (bp_animal_2),
-# and stop when reaching a radius range of 200 
+# and stop when reaching a radius range of 200
 ```
 
 <video controls playsinline preload="metadata" width="640" src="../assets/Collection_-_虚幻编辑器_2024-04-23_15-29-46_nav_to_object_natrue.mp4" style="max-width:100%"></video>
@@ -217,7 +215,7 @@ vbp bp_basecar_2 nav_to_goal -1620 -3071 487
 vbp Sport_2 set_viewport
 # Display the first-person view of motorbike agent.
 # Using navigation system control the motorbike agent navigates to a given location in the environment, following the shortest path
-# Display the free-roaming perspective 
+# Display the free-roaming perspective
 ```
 
 <video controls playsinline preload="metadata" width="640" src="../assets/Collection_-_虚幻编辑器_2024-04-23_18-13-10_motorbike_nav_to_goal.mp4" style="max-width:100%"></video>
@@ -228,9 +226,9 @@ vbp Sport_2 set_viewport
 ```text
 vbp bp_character_2 set_pickup
 # Display the Third-person view of human agent.
-# When the human agent reached in the range of interactive object, 
-#'set_pickup' command or press keyboard 'E' will trigger the object interaction animation. 
-# call set_pickup again, the agent will drop the object. 
+# When the human agent reached in the range of interactive object,
+#'set_pickup' command or press keyboard 'E' will trigger the object interaction animation.
+# call set_pickup again, the agent will drop the object.
 
 ```
 
@@ -246,10 +244,8 @@ vbp bp_character_2 set_open_door 1
 vbp bp_character_2 set_open_door 0
 
 # Display the First-person view of human agent.
-# When the human agent reached in the range of interactive door, 
+# When the human agent reached in the range of interactive door,
 #'set_open_door' command or press keyboard 'E' will trigger the door interaction animation.
 ```
 
 <video controls playsinline preload="metadata" width="640" src="../assets/Open_Door.mp4" style="max-width:100%"></video>
-
-
