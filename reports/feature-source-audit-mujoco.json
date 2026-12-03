@@ -1,0 +1,205 @@
+{
+  "sources": {
+    "unrealzoo-gym": {
+      "ref": "v3.1",
+      "sha": "01f56d4180c8dba2f5ca65430a61cb59e76b2ba0"
+    },
+    "UnrealCV": {
+      "sha": "67d466a246c7bacffab5392312b0746191fa5c10",
+      "note": "checkout recorded; MuJoCo ownership evidence is the gym architecture and UE PPO guides, not this checkout"
+    }
+  },
+  "source_files_read": [
+    "example/mujoco/README.md",
+    "example/mujoco/docs/ARCHITECTURE.md",
+    "example/mujoco/docs/PHYSICS.md",
+    "example/mujoco/docs/PARKOUR.md",
+    "example/mujoco/docs/SCENARIOS.md",
+    "example/mujoco/policies/g1/velocity/README.md",
+    "example/mujoco/policies/parkour/go1/README.md",
+    "example/mujoco/policies/microduck/README.md",
+    "example/mujoco/common/pretrained_policy.py",
+    "example/rl/locomotion/README.md",
+    "pyproject.toml",
+    "gym_unrealcv/envs/base_env_mujoco.py",
+    "gym_unrealcv/envs/mujoco.py",
+    "gym_unrealcv/envs/setting/Mujoco/SuburbNeighborhood_Day.json"
+  ],
+  "command_checks": [
+    {
+      "script": "example/mujoco/tools/download_go1_policy.py",
+      "args": [
+        "--name",
+        "go1_velocity"
+      ],
+      "result": "isolated argparse passed"
+    },
+    {
+      "script": "example/mujoco/tools/download_go1_policy.py",
+      "args": [
+        "--name",
+        "go1_rough_velocity"
+      ],
+      "result": "isolated argparse passed"
+    },
+    {
+      "script": "example/mujoco/mujoco_robot_demo.py",
+      "args": [
+        "go1",
+        "checkpoint",
+        "--policy",
+        "example/mujoco/policies/go1/rough_velocity/policy.onnx",
+        "--command-vx",
+        "0.5",
+        "--duration",
+        "20"
+      ],
+      "result": "isolated argparse passed"
+    },
+    {
+      "script": "example/mujoco/mujoco_robot_demo.py",
+      "args": [
+        "go1",
+        "keyboard",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "9000"
+      ],
+      "result": "isolated argparse passed"
+    },
+    {
+      "script": "example/mujoco/mujoco_robot_demo.py",
+      "args": [
+        "g1",
+        "keyboard",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "9000"
+      ],
+      "result": "isolated argparse passed"
+    },
+    {
+      "script": "example/mujoco/mujoco_robot_demo.py",
+      "args": [
+        "microduck",
+        "keyboard",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "9000"
+      ],
+      "result": "isolated argparse passed"
+    },
+    {
+      "script": "example/mujoco/mujoco_robot_demo.py",
+      "args": [
+        "go1",
+        "checkpoint",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "9000",
+        "--command-vx",
+        "0.5",
+        "--command-vy",
+        "0.0",
+        "--command-yaw",
+        "0.0",
+        "--duration",
+        "20"
+      ],
+      "result": "isolated argparse passed"
+    },
+    {
+      "script": "example/mujoco/parkour/demo.py",
+      "args": [
+        "--self-test",
+        "--device",
+        "cpu"
+      ],
+      "result": "isolated argparse passed"
+    },
+    {
+      "script": "example/mujoco/parkour/demo.py",
+      "args": [
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "9000",
+        "--camera-id",
+        "auto",
+        "--vx",
+        "1.0",
+        "--command-ramp",
+        "0",
+        "--device",
+        "cpu"
+      ],
+      "result": "isolated argparse passed"
+    },
+    {
+      "script": "example/mujoco/scenarios/schoolgym.py",
+      "args": [
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "9000",
+        "--ducks",
+        "7",
+        "--vx",
+        "0.36",
+        "--duration",
+        "0"
+      ],
+      "result": "isolated argparse passed"
+    },
+    {
+      "script": "example/mujoco/scenarios/downtown_showcase.py",
+      "args": [
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "9000",
+        "--duration",
+        "0"
+      ],
+      "result": "isolated argparse passed"
+    },
+    {
+      "script": "example/mujoco/scenarios/downtown_follow.py",
+      "args": [
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "9000",
+        "--duration",
+        "0"
+      ],
+      "result": "isolated argparse passed"
+    }
+  ],
+  "method": "AST-extracted upstream parse_args executed with stdlib globals, actual shared spawn helpers, and source constants; downloader main truncated immediately after parse_args to prevent network writes. No demo imports or simulation.",
+  "verification": {
+    "command_count": 12,
+    "bilingual_fenced_code_identical": true,
+    "bilingual_url_sequences_identical": true,
+    "heading_counts": [
+      13,
+      13
+    ],
+    "local_document_links_exist": true,
+    "linked_upstream_files_exist_at_checkout": true,
+    "python_fences_ast_parse": true,
+    "api_constructor_keywords_match_source": true
+  },
+  "caveats": [
+    "Not run: UE, checkpoint inference/self-test, GPU, rendering, keyboard, downloads, runtime performance or robot behavior.",
+    "Bundled auto-launch setting: Windows v3.1.1; Linux v3.0.0; macOS placeholder. No cross-platform build availability claim.",
+    "Go1 downloader uses Hugging Face main without integrity check or explicit license grant.",
+    "ONNX helper uses CPUExecutionProvider; Parkour needs PyTorch and rendered depth.",
+    "Scenario worlds are synchronized approximations, not one monolithic model; Gym batch migration remains upstream future work.",
+    "PPO lightweight runtime and native MJLab/Warp baseline are separate installs/contracts."
+  ]
+}

@@ -6,7 +6,7 @@ This page describes the naming convention for creating environment instances in 
 
 ## 📝 Naming Format
 
-```plain text
+```text
 Unreal{task}-{MapName}-{ActionSpace}{ObservationType}-v{version}
 ```
 

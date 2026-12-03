@@ -53,7 +53,7 @@ UnrealZoo 集成 [UnrealCV](https://unrealcv.org/)，提供 Python API 和工具
 ### RGB-D、LiDAR 与占用感知
 连接环境，选择实验需要的观测模态。
 
-[UnrealCV+ API](unrealcv.md) · [感知能力更新](whats-new.md)
+[UnrealCV+ API](unrealcv.md) · [感知与运行时定制指南](perception-and-customization.md)
 
 **运行方式：** 先确认环境包兼容性；启动方式取决于所选示例。
 </section>
@@ -62,7 +62,7 @@ UnrealZoo 集成 [UnrealCV](https://unrealcv.org/)，提供 Python API 和工具
 ### MuJoCo 机器人物理
 探索 Go1 与 Micro Duck 在 Unreal 渲染世界中的集成。
 
-[机器人能力与更新](whats-new.md) · [环境包兼容性](version-compatibility.md)
+[MuJoCo 机器人指南](mujoco.md) · [环境包兼容性](version-compatibility.md)
 
 **运行方式：** 此类示例需要手动启动环境二进制或 Unreal Editor。
 </section>
@@ -77,10 +77,10 @@ UnrealZoo 集成 [UnrealCV](https://unrealcv.org/)，提供 Python API 和工具
 </section>
 
 <section class="uz-workflow" markdown>
-### Runtime MCP 智能体
+### 运行时 MCP 智能体
 连接兼容 MCP 的智能体，进行场景检查与任务控制。
 
-[Runtime MCP 概览](whats-new.md) · [支持的环境包](version-compatibility.md)
+[运行时 MCP 指南](runtime-mcp.md) · [支持的环境包](version-compatibility.md)
 
 **运行方式：** 连接到已经运行的环境。
 </section>

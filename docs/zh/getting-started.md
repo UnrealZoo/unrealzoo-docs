@@ -94,6 +94,12 @@ python example/navigation/keyboard/navigation_keyboard_human.py -e UnrealNavigat
 - **控制实体与环境：**[可操控对象](playable-entities.md)、[导航系统](navigation-system.md)、[天气系统](weather-system.md)。
 - **搭建实验：**[主动视觉追踪](active-visual-tracking.md)、[VLM 智能体](vlm-agent.md)、[人类演示](human-demonstration.md)。
 
+## 新功能工作流
+
+- [MuJoCo 机器人](mujoco.md)：物理职责划分、机器人策略、运动控制与视觉跑酷。
+- [运行时 MCP](runtime-mcp.md)：连接打包运行时、发现工具并安全控制场景。
+- [感知与运行时定制](perception-and-customization.md)：LiDAR、占据观测、相机传输、无人机与外部 3DGS/PAK 资产。
+
 ## 首次运行排错
 
 | 现象 | 优先检查 |

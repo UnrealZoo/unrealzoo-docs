@@ -6,7 +6,7 @@
 
 ## 📝 命名格式
 
-```plain text
+```text
 Unreal{task}-{MapName}-{ActionSpace}{ObservationType}-v{version}
 ```
 
@@ -70,7 +70,7 @@ env = gym.make('UnrealNavigation-Old_Town-MixedRgbd-v0')
 # 使用位姿观测而非图像来跟踪动物
 env = gym.make('UnrealTrack-Greek_Island-ContinuousPose-v0')
 env.unwrapped.agents_category = ['animal']
-# Registered Pose example only; verify observation support for this task/build.
+# 此处仅示范已注册的 Pose 环境；须按实际任务和构建核实观测支持。
 ```
 
 ## 🗺️ 可用地图名称

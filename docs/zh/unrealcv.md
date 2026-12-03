@@ -37,9 +37,9 @@ python -m pip install 'unrealcv==1.3.2'
 ```python
 from unrealcv.launcher import RunUnreal
 
-# Replace with the executable path relative to $UnrealEnv and a packaged map.
+# 替换为相对 $UnrealEnv 的可执行文件路径及已打包的地图。
 env_bin = 'YOUR_PACKAGE/PROJECT/Binaries/Linux/PROJECT'
-env_map = None  # None uses the packaged default map
+env_map = None  # None 表示使用包内默认地图
 ue_binary = RunUnreal(ENV_BIN=env_bin, ENV_MAP=env_map)
 
 env_ip, env_port = ue_binary.start(
@@ -52,18 +52,18 @@ env_ip, env_port = ue_binary.start(
 ```python
 from unrealcv.api import UnrealCv_API
 
-# connect to the launched UE environment
-# mode: 'tcp' or 'unix', 'unix' is only for local machine in Linux
+# 连接到已启动的 UE 环境
+# 通信模式为 'tcp' 或 'unix'；'unix' 仅适用于 Linux 本机连接
 unrealcv = UnrealCv_API(port=9000, ip='127.0.0.1', resolution=(640, 480), mode='tcp')
 
-# examples of calling functions by Python APIs
-# get the number of cameras
+# 通过 Python API 调用功能的示例
+# 获取相机数量
 print(unrealcv.get_camera_num())
 
-# get a color image
+# 获取彩色图像
 img = unrealcv.get_image(cam_id=0, viewmode='lit', mode='bmp', show=True)
 
-# disconnect to UE environment
+# 断开与 UE 环境的连接
 unrealcv.client.disconnect()
 ```
 
@@ -150,37 +150,37 @@ require_commands(api, ['vset /pak/mount [str] [uint]', 'vget /pak/ismounted [str
 
 pak_path = 'C:/Content/ExtraAssets.pak'
 
-# Mount a PAK file
+# 挂载 PAK 文件
 api.mount_pak(pak_path, pak_order=0)
 
-# Check if a PAK is mounted
+# 检查 PAK 是否已挂载
 if api.is_pak_mounted(pak_path):
     print('PAK is mounted successfully')
 
-# List all mounted PAKs
+# 列出所有已挂载的 PAK
 mounted_paks = api.get_mounted_paks()
 for pak in mounted_paks:
     print(f'Mounted: {pak}')
 
-# List files inside the PAK
+# 列出 PAK 内的文件
 files = api.get_pak_files(pak_path)
 print(f'Files in PAK: {len(files)}')
 
-# Get Unreal asset package paths discovered inside the PAK
+# 获取 PAK 内发现的 Unreal 资源包路径
 assets = api.get_pak_assets_in_pak(pak_path)
 print(f'Assets in PAK: {len(assets)}')
 
-# Scan assets from a mounted PAK mount point
+# 扫描已挂载 PAK 的挂载点中的资源
 api.scan_pak_assets('/Game/ExtraAssets', force_rescan=True)
 
-# Load an asset from the PAK
+# 从 PAK 加载资源
 asset_data = api.load_pak_asset('/Game/ExtraAssets/MyActor.MyActor')
 print(asset_data)
 
-# Register assets into the UnrealCV asset pool for spawning
+# 将资源注册到 UnrealCV 资源池，以便后续生成
 api.register_pak_assets('/Game/ExtraAssets', 'Props')
 
-# Unmount when done
+# 使用完毕后卸载
 api.unmount_pak(pak_path)
 ```
 
@@ -207,8 +207,8 @@ from unrealcv import UnrealCvPlusAPI
 
 api = UnrealCvPlusAPI(port=9000, ip='127.0.0.1', resolution=(640, 480))
 
-# Use a valid camera identifier.
-# Legacy numeric camera ids like 0 also work in many cases.
+# 使用有效的相机标识符。
+# 许多构建也支持旧式数字相机标识符，例如 0。
 require_commands(api, [
     'vset /camera/[camera_id]/panoramic/resolution [uint]',
     'vget /camera/[camera_id]/panoramic [str]',
@@ -217,19 +217,19 @@ require_commands(api, [
 
 cam_id = 0
 
-# Set panoramic camera resolution (cube map face resolution)
-# Higher values mean better quality but slower capture.
+# 设置全景相机分辨率，即立方体贴图每面的分辨率
+# 数值越高，画质越好，但采集速度越慢。
 api.set_camera_panoramic_resolution(cam_id, 1024)
 
-# Capture a panoramic image to file.
-# The output is an equirectangular projection, typically with 2:1 aspect ratio.
+# 将全景图像保存到文件。
+# 输出采用等距柱状投影，通常宽高比为 2:1。
 output_path = 'C:/captures/panoramic_01.jpg'
 api.capture_panoramic(cam_id, output_path)
 
-# Capture with custom output dimensions
+# 指定输出图像尺寸进行采集
 api.capture_panoramic(cam_id, 'C:/captures/pano_360.png', width=4096, height=2048)
 
-# You can also capture to other formats such as EXR if your runtime supports them
+# 若当前运行时支持，也可以采集为 EXR 等其他格式
 api.capture_panoramic(cam_id, 'C:/captures/panoramic.exr')
 ```
 
@@ -254,21 +254,21 @@ C++ 视频录制流水线提供高性能捕获，并具有可配置的设置，�
 import time
 from unrealcv import UnrealCvPlusAPI
 
-# Use your port num (9000 in default), check with 'vget /unrealcv/status' in the console
+# 使用实际端口号（默认为9000），在控制台用 'vget /unrealcv/status' 核对
 api = UnrealCvPlusAPI(port=9000, ip='127.0.0.1', resolution=(640, 480))
 
 
 require_commands(api, ['vset /captureactor/[camera_id]/record [str] [uint] [float] [str]', 'vget /captureactor/[camera_id]/is_recording'])
 
-cam_id = 0  # id 0 is your main viewport
+cam_id = 0  # 相机标识符 0 对应主视口
 
-# Configure global recording settings
-# api.set_use_movie_quality_rendering(False)  # not funcional in v3.0
-# api.set_record_via_viewport(False)          # not funcional in v3.0
-# Warmup controls vary by build; consult the linked recording reference.
+# 配置全局录制设置
+# api.set_use_movie_quality_rendering(False)  # v3.0 中不可用
+# api.set_record_via_viewport(False)          # v3.0 中不可用
+# 预热控制因构建而异，详见所链接的录制参考。
 
-# Start recording a 5-second clip at 30 FPS
-# Record options can be: 'lit', 'mask', 'depth', 'normal', 'flow', etc.
+# 以30 FPS录制5秒视频
+# 录制模态可为 'lit'、'mask'、'depth'、'normal'、'flow' 等
 output_folder = 'C:/recordings/scene01'
 fps = 30
 duration = 5.0
@@ -276,15 +276,15 @@ record_options = ['lit', 'mask']
 
 api.start_simple_recording(cam_id, output_folder, fps, duration, record_options)
 
-# api.set_recording_paused(cam_id, paused=True)  # not funcional in v3.0
-# api.set_recording_paused(cam_id, paused=False) # not funcional in v3.0
-# is_paused = api.get_recording_paused(cam_id)   # not funcional in v3.0
+# api.set_recording_paused(cam_id, paused=True)  # v3.0 中不可用
+# api.set_recording_paused(cam_id, paused=False) # v3.0 中不可用
+# is_paused = api.get_recording_paused(cam_id)   # v3.0 中不可用
 # print(f'Paused: {is_paused}')
 
-# Force stop if needed
+# 如有需要，强制停止
 # api.stop_recording(cam_id)
 
-# Wait for recording to complete
+# 等待录制完成
 while api.is_recording(cam_id):
     print('Recording in progress...')
     time.sleep(0.5)
@@ -313,20 +313,20 @@ api = UnrealCvPlusAPI(port=9000, ip='127.0.0.1', resolution=(640, 480))
 require_commands(api, ['vset /objects/spawn_from_path [str] [str]',
                        'vset /objects/spawn_from_path_wo_annotation [str] [str]'])
 
-# Spawn an object from its full asset path
-# Format: /Game/Path/To/Asset.AssetName
+# 通过资源完整路径生成物体
+# 格式：/Game/Path/To/Asset.AssetName
 asset_path = '/Game/Props/Chair_Mesh.Chair_Mesh'
 obj_name = 'MySpawnedChair'
 
-# With auto-annotation enabled
+# 启用自动标注
 spawned_name = api.spawn_object_from_path(asset_path, obj_name)
 print(f'Spawned: {spawned_name}')
 
-# Without auto-annotation
+# 不启用自动标注
 stable_name = api.spawn_object_from_path(asset_path, 'MySpawnedChairNoAnno', annotate=False)
 print(f'Spawned without annotation: {stable_name}')
 
-# set_new_obj() can also auto-detect path-like input and retry with spawn_object_from_path()
+# set_new_obj() 也可自动识别路径形式的输入，并尝试调用 spawn_object_from_path()
 api.set_new_obj('/Game/Props/Table.Table', 'MyTable')
 ```
 
@@ -352,18 +352,18 @@ api = UnrealCvPlusAPI(port=9000, ip='127.0.0.1', resolution=(640, 480))
 
 require_commands(api, ['vset /annotation/object/[str]', 'vset /annotation/world', 'vset /annotation/world/clear', 'vset /annotation/cache/enable [uint]', 'vset /annotation/cache/clear'])
 
-# Annotate a specific actor by name
+# 按名称标注指定 Actor
 api.annotate_object('Chair_01')
 
-# Annotate all actors in the current world
+# 标注当前世界中的所有 Actor
 api.annotate_world()
 
-# Clear all annotations
+# 清除所有标注
 api.clear_world_annotation()
 
-# Enable annotation cache for better performance
+# 启用标注缓存以改善性能
 api.set_annotation_cache_enabled(True)
 
-# Clear the annotation cache when done
+# 使用完毕后清除标注缓存
 api.clear_annotation_cache()
 ```

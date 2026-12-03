@@ -80,6 +80,9 @@ plugins:
             UnrealCV+: UnrealCV+
             Gym Interface: Gym 接口
             Toolkits for Gym Envs: Gym 环境工具包
+            Perception & Customization: 感知与运行时定制
+            Runtime MCP: 运行时 MCP
+            MuJoCo Robots: MuJoCo 机器人
             Playable Entities: 可操控对象
             Human: 人类
             Animal: 动物
@@ -118,6 +121,8 @@ nav:
       - UnrealCV+: unrealcv.md
       - Gym Interface: gym-interface.md
       - Toolkits for Gym Envs: toolkits-for-gym-envs.md
+      - Perception & Customization: perception-and-customization.md
+      - Runtime MCP: runtime-mcp.md
   - Worlds & Entities:
       - Scene Gallery: scene-gallery.md
       - Environment List: environment-list.md
@@ -133,6 +138,7 @@ nav:
       - Weather System: weather-system.md
       - Import Custom Assets: import-custom-assets.md
   - Tasks & Examples:
+      - MuJoCo Robots: mujoco.md
       - Active Visual Tracking: active-visual-tracking.md
       - VLM Agent: vlm-agent.md
       - Human Demonstration: human-demonstration.md

@@ -202,8 +202,8 @@ python example/multi_agent/HeterogeneousCooperation/Aerial-Ground-Cooperative.py
 |-----|----------|-------------|
 | `I` | 前进 | 朝面向方向移动 |
 | `K` | 后退 | 朝后方移动 |
-| `J` | 左移 | 左转 |
-| `L` | 右移 | 右转 |
+| `J` | 左转 | 左转 |
+| `L` | 右转 | 右转 |
 | `↑`（上箭头） | 抬头 | 增大俯仰角 |
 | `↓`（下箭头） | 低头 | 减小俯仰角 |
 
@@ -224,10 +224,10 @@ python example/multi_agent/HeterogeneousCooperation/Aerial-Ground-Cooperative.py
 交互动作通过 `animation_dict` 映射到 API。可在代码中自定义按键：
 
 ```python
-# navigation_keyboard_human.py uses pynput + key_state, not pygame.
-# Add 'x': False to key_state, then replace its F branch in get_key_action():
+# navigation_keyboard_human.py 使用 pynput 和 key_state，而非 pygame。
+# 在 key_state 中加入 'x': False，再替换 get_key_action() 内的 F 键分支：
 if key_state['x']:
-    action[2] = 3  # index of open_door in the configured animation_action list
+    action[2] = 3  # 已配置 animation_action 列表中 open_door 的索引
 ```
 
 可用的 `animation` 动作名称：
@@ -467,7 +467,7 @@ obs = env.reset()
 
 ## 附录 A：`move_action` 字段详解
 
-### Player / Animal / Car / Motorbike
+### 人类 / 动物 / 汽车 / 摩托车
 
 2 元素数组：`[angular, velocity]`
 - `angular`：角速度（度/秒）

@@ -2,7 +2,9 @@
 
 > **UnrealZoo v3.1 expands the v3.0 foundation** with faster visual observation, 3-D perception, physics-driven robots, runtime agent customization, and externally packaged environments.
 
-> **Now, all three platform binaries (Win/Linux/MacOs) are released!**
+> **Windows, Linux, and macOS binaries are available.** Platform builds and mirror patch versions can differ; select an actual package in [Getting Started](getting-started.md).
+
+For practical workflows, read [Perception & Customization](perception-and-customization.md), [MuJoCo Robots](mujoco.md), and [Runtime MCP](runtime-mcp.md).
 
 ## v3.1 Feature Updates
 
@@ -25,7 +27,7 @@
 
  [v3.1 Changelog](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/CHANGELOG_v3.1.md) ·  [v3.1 Feature Guide](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/new_features/README.md) ·  [UnrealCV+ Documentation](https://docs.unrealcv.org/en/latest/unrealcv_plus/index.html)
 
->  **Command reference:** The complete UnrealCV+ command list is available in the [Commands Reference](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/commands.html).
+>  **Command reference:** The complete UnrealCV+ command list is available in the [Commands Reference](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/commands.html). A Python method being available does not prove the connected binary supports it.
 
 ## v3.0 Core Updates
 
