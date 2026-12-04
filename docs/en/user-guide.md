@@ -1,6 +1,6 @@
 # UnrealZoo User Guide
 
-> Execution examples were statically checked against the `v3.1` gym source. Use Python >=3.9 and install from that branch; it pins `gym==0.10.9` and `unrealcv==1.3.2`. Match your map JSON to the downloaded binary package. Platform fields in source are not proof that a binary is distributed for every platform. The v3.0 configuration examples below are historical migration illustrations, not a current package manifest. Simulator execution has not been verified here. See [Getting Started](getting-started.md), [version compatibility](version-compatibility.md), [current example index](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/README.md), and [UnrealCV runtime capability checks](unrealcv.md).
+> For the `v3.1` gym branch, use Python >=3.9 and install from that branch; it pins `gym==0.10.9` and `unrealcv==1.3.2`. Match your map JSON to the downloaded binary package. Platform fields in source are not proof that a binary is distributed for every platform. The v3.0 configuration examples below are historical migration illustrations, not a current package manifest. See [Getting Started](getting-started.md), [version compatibility](version-compatibility.md), [current example index](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/README.md), and [UnrealCV runtime capability checks](unrealcv.md).
 
 **Historical version**: v3.0-stage
 **Last Updated**: 2026-04-15<br>

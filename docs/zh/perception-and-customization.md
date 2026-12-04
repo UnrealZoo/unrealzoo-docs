@@ -119,8 +119,10 @@ CPU 查看器使用 NumPy/OpenCV 投影，而非 ModernGL。`--no-display` 仅�
 ## 3. 相机采集、传输与录制
 
 <!-- feature-media:camera -->
-<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif" alt="电影相机手动对焦演示" width="512" height="288" loading="lazy" decoding="async"></a><figcaption>电影相机手动对焦演示</figcaption></figure>
-<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif" alt="电影相机 MQRC 对焦演示" width="512" height="288" loading="lazy" decoding="async"></a><figcaption>电影相机 MQRC 对焦演示</figcaption></figure>
+<div class="uz-media-grid" data-columns="2">
+<figure class="uz-demo uz-media-card"><a class="uz-media-frame" href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif" alt="电影相机手动对焦演示" width="512" height="288" loading="lazy" decoding="async"></a><figcaption>电影相机手动对焦演示</figcaption></figure>
+<figure class="uz-demo uz-media-card"><a class="uz-media-frame" href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif" alt="电影相机 MQRC 对焦演示" width="512" height="288" loading="lazy" decoding="async"></a><figcaption>电影相机 MQRC 对焦演示</figcaption></figure>
+</div>
 <!-- /feature-media:camera -->
 
 完整契约见[采集传输参考](https://docs.unrealcv.org/en/latest/reference/unrealzoo_capture_transport.html)和 [Python 传输对照表](https://docs.unrealcv.org/en/latest/reference/python_client_shared_transport.html)。自动选择传输方式由高级 API/版本管理器负责，而非任意原始 `Client.request` 字符串。[4]
@@ -177,8 +179,10 @@ python example/new_features/record_feature_gif.py --source window --window-title
 ## 4. 无人机外观与三维导航
 
 <!-- feature-media:drone -->
-<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif" alt="运行时无人机模型切换" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>运行时无人机模型切换</figcaption></figure>
-<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif" alt="无人机三维飞行：避障、爬升、转向与下降" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>无人机三维飞行：避障、爬升、转向与下降</figcaption></figure>
+<div class="uz-media-grid" data-columns="2">
+<figure class="uz-demo uz-media-card"><a class="uz-media-frame" href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif" alt="运行时无人机模型切换" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>运行时无人机模型切换</figcaption></figure>
+<figure class="uz-demo uz-media-card"><a class="uz-media-frame" href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif" alt="无人机三维飞行：避障、爬升、转向与下降" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>无人机三维飞行：避障、爬升、转向与下降</figcaption></figure>
+</div>
 <!-- /feature-media:drone -->
 
 ### 不重新生成 Pawn，直接修改外观
@@ -271,9 +275,9 @@ vset /action/game/level /Game/3dgs/custom_3dgs
 
 加载后的场景可以复用受支持的 UnrealZoo Actor、相机、观测及任务 API，但不会凭空补齐缺失 Actor、碰撞几何、导航准备条件或任务注册。实验前应在新关卡中验证这些条件。普通资产导入另见[导入自定义资产](import-custom-assets.md)。[1][2]
 
-## 验证边界
+## 运行验证
 
-本文命令及参数已通过脚本 AST/隔离参数解析器检查；录制示例已根据实际源码方法签名及命令构造器核对。这**不是**模拟器、GPU、环境包内容、传感器标定或录制输出测试。若缺少接口，请选择兼容运行环境或有文档依据的回退方式，不要假设更新 Python 就能补齐功能。
+请在目标运行环境中验证环境包内容、传感器标定与录制输出。若缺少接口，请使用兼容的运行环境或有文档依据的回退方式；更新 Python 不会增加服务端能力。
 
 ## 来源
 

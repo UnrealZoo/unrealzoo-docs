@@ -3,15 +3,15 @@
 Runtime MCP connects an agent to a **running UnrealZoo world** for structured scene inspection and task control: discover actors, inspect native scene state, capture views, move cameras and characters, invoke reflected Blueprint functions, and place supported assets. It is a runtime service in **UnrealCV Dev For UnrealZoo**, not an Unreal Editor automation server and not a replacement for Gym's observation/action loop.
 
 <!-- feature-media:mcp -->
-## Original visual demonstrations
+## Demonstrations
 
-Original GIFs are embedded without frame truncation. Expand each screenshot gallery for the source views. These examples illustrate upstream demonstrations, not guaranteed capabilities of every runtime build.
+These examples illustrate upstream demonstrations, not guaranteed capabilities of every runtime build.
 
 ### Complex-scene navigation
 
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/MCP_Scene_Nav_1080x576.gif"><img src="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/MCP_Scene_Nav_1080x576.gif" alt="Complex-scene navigation" width="1024" height="576" loading="lazy" decoding="async"></a><figcaption>Complex-scene navigation</figcaption></figure>
 
-<details><summary>Original screenshots (7)</summary>
+<details><summary>Screenshots (7)</summary>
 <div class="uz-demo-grid">
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png"><img src="../assets/feature-demos/mcp/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png" alt="First-person view: finding the sakura tree" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>First-person view: finding the sakura tree</figcaption></figure>
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/02_first_sakura_reached.png"><img src="../assets/feature-demos/mcp/examples/complex_scene_navigation/02_first_sakura_reached.png" alt="Reaching the first sakura tree" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Reaching the first sakura tree</figcaption></figure>
@@ -27,7 +27,7 @@ Original GIFs are embedded without frame truncation. Expand each screenshot gall
 
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/MCP_Scene_Caption_1080x576.gif"><img src="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/MCP_Scene_Caption_1080x576.gif" alt="Multi-direction scene captioning" width="1080" height="576" loading="lazy" decoding="async"></a><figcaption>Multi-direction scene captioning</figcaption></figure>
 
-<details><summary>Original screenshots (6)</summary>
+<details><summary>Screenshots (6)</summary>
 <div class="uz-demo-grid">
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/north.png"><img src="../assets/feature-demos/mcp/examples/scene_caption/north.png" alt="View: north" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>View: north</figcaption></figure>
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/east.png"><img src="../assets/feature-demos/mcp/examples/scene_caption/east.png" alt="View: east" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>View: east</figcaption></figure>
@@ -42,7 +42,7 @@ Original GIFs are embedded without frame truncation. Expand each screenshot gall
 
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/MCP_set_app_1080x576.gif"><img src="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/MCP_set_app_1080x576.gif" alt="Character appearance control" width="1080" height="576" loading="lazy" decoding="async"></a><figcaption>Character appearance control</figcaption></figure>
 
-<details><summary>Original screenshots (10)</summary>
+<details><summary>Screenshots (10)</summary>
 <div class="uz-demo-grid">
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_02361BD7497A7A2B.png"><img src="../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_02361BD7497A7A2B.png" alt="Character appearance 1" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Character appearance 1</figcaption></figure>
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_0AFAD5F74A646BBB.png"><img src="../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_0AFAD5F74A646BBB.png" alt="Character appearance 2" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Character appearance 2</figcaption></figure>
@@ -61,7 +61,7 @@ Original GIFs are embedded without frame truncation. Expand each screenshot gall
 
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif"><img src="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif" alt="Scene generation and inspection" width="960" height="540" loading="lazy" decoding="async"></a><figcaption>Scene generation and inspection</figcaption></figure>
 
-<details><summary>Original screenshots (7)</summary>
+<details><summary>Screenshots (7)</summary>
 <div class="uz-demo-grid">
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/00_pre_generation_top_down.png"><img src="../assets/feature-demos/mcp/examples/scene_generation_demo/images/00_pre_generation_top_down.png" alt="Before generation: top-down view" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Before generation: top-down view</figcaption></figure>
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/01_top_down.png"><img src="../assets/feature-demos/mcp/examples/scene_generation_demo/images/01_top_down.png" alt="After generation: top-down view" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>After generation: top-down view</figcaption></figure>
@@ -235,6 +235,6 @@ Treat the endpoint as a control interface to the simulator, not a read-only know
 
 An HTTP success status is not proof that a tool succeeded: inspect the JSON-RPC error or tool result (including `isError` where supplied), then verify the relevant runtime state. Exact error strings and supported tools cannot be guaranteed from the closed server implementation.
 
-## Sources and validation scope
+## References
 
-This guide reconciles the current [Runtime MCP repository](https://github.com/unrealcv/unrealcv-runtime-mcp/tree/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3), its [tool reference](https://github.com/unrealcv/unrealcv-runtime-mcp/blob/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/reference.md), the [gym feature announcement](https://github.com/UnrealZoo/unrealzoo-gym/blob/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/README.md), and the older [hosted UnrealCV guide](https://docs.unrealcv.org/en/latest/unrealcv_plus/runtime-mcp.html). Source/configuration/schema checks are not a simulator smoke test: no Unreal Engine session, tool execution, navigation or capture was exercised for this documentation audit.
+References: [Runtime MCP repository](https://github.com/unrealcv/unrealcv-runtime-mcp/tree/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3), its [tool reference](https://github.com/unrealcv/unrealcv-runtime-mcp/blob/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/reference.md), the [gym feature announcement](https://github.com/UnrealZoo/unrealzoo-gym/blob/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/README.md), and the older [hosted UnrealCV guide](https://docs.unrealcv.org/en/latest/unrealcv_plus/runtime-mcp.html). Verify tool execution, navigation, and capture capabilities in the target runtime.

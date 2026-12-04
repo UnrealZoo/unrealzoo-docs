@@ -50,13 +50,13 @@ Right Click
            └── PrimaryAssetLabel
 ```
 
-![历史编辑器示例：创建 Data Asset](assets/a36e2fa8b41d.jpg)
+<figure class="uz-doc-figure"><img src="../assets/a36e2fa8b41d.jpg" alt="历史编辑器示例：创建 Data Asset" width="1400" height="1020" loading="lazy" decoding="async"></figure>
 
-![历史编辑器示例：选择 PrimaryAssetLabel](assets/64a3c160678c.jpg)
+<figure class="uz-doc-figure"><img src="../assets/64a3c160678c.jpg" alt="历史编辑器示例：选择 PrimaryAssetLabel" width="622" height="470" loading="lazy" decoding="async"></figure>
 
 创建新的标签资产：
 
-![历史编辑器示例：新建标签](assets/e30d0e562dda.jpg)
+<figure class="uz-doc-figure"><img src="../assets/e30d0e562dda.jpg" alt="历史编辑器示例：新建标签" width="1600" height="460" loading="lazy" decoding="async"></figure>
 
 配置如下：
 
@@ -68,11 +68,11 @@ Right Click
 
 为每个自定义内容分块分配不同的正整数 Chunk ID，避免与目标包或其他自定义分块已使用的 ID 冲突。本流程将 `0` 留给基础内容；不能保证每个包中的 `111` 均未被占用。
 
-![历史编辑器示例：标签设置](assets/ab157c882257.jpg)
+<figure class="uz-doc-figure"><img src="../assets/ab157c882257.jpg" alt="历史编辑器示例：标签设置" width="1400" height="848" loading="lazy" decoding="async"></figure>
 
 将资产添加到标签的 `Explicit Assets` / `Explicit Blueprints` 字段（不同编辑器版本的名称可能略有差异）。网格体、关卡等普通资产放入资产列表，角色/Actor 蓝图放入蓝图列表。同时确保所需依赖也经过 Cook。
 
-![历史编辑器示例：显式资产列表](assets/1c7408e0e42c.jpg)
+<figure class="uz-doc-figure"><img src="../assets/1c7408e0e42c.jpg" alt="历史编辑器示例：显式资产列表" width="1018" height="432" loading="lazy" decoding="async"></figure>
 
 ### 3. 配置打包
 
@@ -84,7 +84,7 @@ Edit
       └── Packaging
 ```
 
-![历史编辑器示例：Packaging 设置](assets/0a95409e7073.jpg)
+<figure class="uz-doc-figure"><img src="../assets/0a95409e7073.jpg" alt="历史编辑器示例：Packaging 设置" width="1400" height="502" loading="lazy" decoding="async"></figure>
 
 针对本文的独立 PAK 流程：
 
@@ -106,7 +106,7 @@ Edit
 
 按历史流程，为 `PrimaryAssetLabel` 条目禁用 **Is Editor Only**。确认项目的 Asset Manager 配置覆盖了所用标签和资产目录。
 
-![历史编辑器示例：PrimaryAssetLabel 的 Asset Manager 设置](assets/c9faf7802f3c.jpg)
+<figure class="uz-doc-figure"><img src="../assets/c9faf7802f3c.jpg" alt="历史编辑器示例：PrimaryAssetLabel 的 Asset Manager 设置" width="1400" height="1020" loading="lazy" decoding="async"></figure>
 
 ### 5. Cook 并打包项目
 
@@ -269,4 +269,4 @@ Actor 列表检查只能确认存在，不能确认外观、碰撞、动画或�
 - **找到但不可加载/无法生成：** 检查准确对象路径、受支持的资产类型、引擎/插件/原生类兼容性和 Cook 日志。应针对目标重建内容，而非假定跨版本兼容。
 - **已加载但 Gym 中不可用：** 挂载和扫描不会更新所有地图 JSON、资产池或任务配置。只能通过匹配构建支持的接口集成。
 
-参考：[当前 PAK 流程](https://docs.unrealcv.org/en/latest/tutorials/pak-workflow.html)、[当前 PAK 指令语义](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/pak-commands.html)、[审计版本 UnrealCV 的 Python PAK 方法](https://github.com/unrealcv/unrealcv/blob/67d466a246c7bacffab5392312b0746191fa5c10/client/python/unrealcv/plus_api.py)、[路径生成实现](https://github.com/unrealcv/unrealcv/blob/67d466a246c7bacffab5392312b0746191fa5c10/client/python/unrealcv/api.py)，以及 [v3.1 外部内容兼容性说明](https://github.com/UnrealZoo/unrealzoo-gym/blob/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/example/new_features/README.md#6-dynamic-3dgs-environment-load)。最新在线诊断指令可能不同于已审计的 Git/客户端版本，应以连接的服务端指令清单为准。本文示例已核对源码，尚未连接真实 UnrealZoo 运行时执行。
+参考：[当前 PAK 流程](https://docs.unrealcv.org/en/latest/tutorials/pak-workflow.html)、[当前 PAK 指令语义](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/pak-commands.html)、[审计版本 UnrealCV 的 Python PAK 方法](https://github.com/unrealcv/unrealcv/blob/67d466a246c7bacffab5392312b0746191fa5c10/client/python/unrealcv/plus_api.py)、[路径生成实现](https://github.com/unrealcv/unrealcv/blob/67d466a246c7bacffab5392312b0746191fa5c10/client/python/unrealcv/api.py)，以及 [v3.1 外部内容兼容性说明](https://github.com/UnrealZoo/unrealzoo-gym/blob/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/example/new_features/README.md#6-dynamic-3dgs-environment-load)。最新在线诊断指令可能不同于已审计的 Git/客户端版本，应以连接的服务端指令清单为准。请在目标运行环境中验证挂载、加载与生成结果。

@@ -50,13 +50,13 @@ Right Click
            └── PrimaryAssetLabel
 ```
 
-![Historical editor example: create a Data Asset](assets/a07824904c28.jpg)
+<figure class="uz-doc-figure"><img src="../assets/a07824904c28.jpg" alt="Historical editor example: create a Data Asset" width="1400" height="1020" loading="lazy" decoding="async"></figure>
 
-![Historical editor example: select PrimaryAssetLabel](assets/cfb9c323a2fa.jpg)
+<figure class="uz-doc-figure"><img src="../assets/cfb9c323a2fa.jpg" alt="Historical editor example: select PrimaryAssetLabel" width="622" height="470" loading="lazy" decoding="async"></figure>
 
 Create a new label asset:
 
-![Historical editor example: new label](assets/35ead8015161.jpg)
+<figure class="uz-doc-figure"><img src="../assets/35ead8015161.jpg" alt="Historical editor example: new label" width="1600" height="460" loading="lazy" decoding="async"></figure>
 
 Configure it:
 
@@ -68,11 +68,11 @@ Configure it:
 
 Use a distinct positive chunk ID for each custom content chunk, avoiding IDs already used by the target package or other custom chunks. Reserve `0` for the base content in this workflow; `111` is not guaranteed to be free in every package.
 
-![Historical editor example: label settings](assets/49fc7848c6e6.jpg)
+<figure class="uz-doc-figure"><img src="../assets/49fc7848c6e6.jpg" alt="Historical editor example: label settings" width="1400" height="848" loading="lazy" decoding="async"></figure>
 
 Add the assets to the label's `Explicit Assets` / `Explicit Blueprints` fields (wording may vary by editor version). Put ordinary assets such as meshes and levels in the asset list, and character/actor Blueprints in the Blueprint list. Ensure their required dependencies are cooked too.
 
-![Historical editor example: explicit asset lists](assets/b933e803c772.jpg)
+<figure class="uz-doc-figure"><img src="../assets/b933e803c772.jpg" alt="Historical editor example: explicit asset lists" width="1018" height="432" loading="lazy" decoding="async"></figure>
 
 ### 3. Configure Packaging
 
@@ -84,7 +84,7 @@ Edit
       └── Packaging
 ```
 
-![Historical editor example: Packaging settings](assets/2aae2170c060.jpg)
+<figure class="uz-doc-figure"><img src="../assets/2aae2170c060.jpg" alt="Historical editor example: Packaging settings" width="1400" height="502" loading="lazy" decoding="async"></figure>
 
 For this standalone PAK workflow:
 
@@ -106,7 +106,7 @@ Edit
 
 For the `PrimaryAssetLabel` entry, disable **Is Editor Only**, as in the historical workflow. Check that your labels and asset directories are covered by the project's Asset Manager configuration.
 
-![Historical editor example: PrimaryAssetLabel Asset Manager setting](assets/dfef10e57443.jpg)
+<figure class="uz-doc-figure"><img src="../assets/dfef10e57443.jpg" alt="Historical editor example: PrimaryAssetLabel Asset Manager setting" width="1400" height="1470" loading="lazy" decoding="async"></figure>
 
 ### 5. Cook and Package the Project
 
@@ -118,19 +118,19 @@ Platforms
       └── Package Project
 ```
 
-![Historical editor example: package for Windows](assets/154619852d6b.jpg)
+<figure class="uz-doc-figure"><img src="../assets/154619852d6b.jpg" alt="Historical editor example: package for Windows" width="1600" height="882" loading="lazy" decoding="async"></figure>
 
 Choose an output directory:
 
-![Historical editor example: select output directory](assets/c92006ce3433.jpg)
+<figure class="uz-doc-figure"><img src="../assets/c92006ce3433.jpg" alt="Historical editor example: select output directory" width="1399" height="832" loading="lazy" decoding="async"></figure>
 
 Wait for cooking and packaging to finish:
 
-![Historical editor example: packaging progress](assets/2eb2729a3658.jpg)
+<figure class="uz-doc-figure"><img src="../assets/2eb2729a3658.jpg" alt="Historical editor example: packaging progress" width="344" height="88" loading="lazy" decoding="async"></figure>
 
 Confirm success in the editor notification and packaging log. Resolve missing assets, unsupported classes and cook errors before proceeding.
 
-![Historical editor example: packaging complete](assets/fe3b3c781674.jpg)
+<figure class="uz-doc-figure"><img src="../assets/fe3b3c781674.jpg" alt="Historical editor example: packaging complete" width="338" height="70" loading="lazy" decoding="async"></figure>
 
 For Linux or macOS, use that platform's packaging workflow and required toolchain instead. Re-cook/re-package for each target engine/platform combination; do not just rename a Windows PAK.
 
@@ -149,7 +149,7 @@ OutputPath/
 
 Actual project, platform, chunk and filename suffixes depend on the build. Select the custom chunk corresponding to your label, not the base `pakchunk0` or the whole packaged application. Check that any dependencies assigned to other chunks are available in the target too.
 
-![Historical Windows example: generated PAK files](assets/8418fdd89d5e.jpg)
+<figure class="uz-doc-figure"><img src="../assets/8418fdd89d5e.jpg" alt="Historical Windows example: generated PAK files" width="626" height="138" loading="lazy" decoding="async"></figure>
 
 ## Step 2. Import into UnrealZoo
 
@@ -269,4 +269,4 @@ Actor-list verification confirms existence, not correct appearance, collision, a
 - **Found but not loadable / cannot spawn:** check exact object paths, supported asset type, engine/plugin/native-class compatibility and cook logs. Rebuild the content for the target rather than assuming cross-version compatibility.
 - **Loaded but absent from Gym:** mounting and scanning do not update every map JSON, asset pool or task configuration. Integrate only through interfaces supported by the matching build.
 
-References: [current PAK workflow](https://docs.unrealcv.org/en/latest/tutorials/pak-workflow.html), [current PAK command semantics](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/pak-commands.html), [Python PAK methods at audited UnrealCV source](https://github.com/unrealcv/unrealcv/blob/67d466a246c7bacffab5392312b0746191fa5c10/client/python/unrealcv/plus_api.py), [path-spawning implementation](https://github.com/unrealcv/unrealcv/blob/67d466a246c7bacffab5392312b0746191fa5c10/client/python/unrealcv/api.py), and [v3.1 external-content compatibility notes](https://github.com/UnrealZoo/unrealzoo-gym/blob/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/example/new_features/README.md#6-dynamic-3dgs-environment-load). Latest served diagnostics can differ from the audited Git/client version; the connected server inventory is decisive. These examples were source-checked, not exercised against a live UnrealZoo runtime.
+References: [current PAK workflow](https://docs.unrealcv.org/en/latest/tutorials/pak-workflow.html), [current PAK command semantics](https://docs.unrealcv.org/en/latest/unrealcv_plus/reference/pak-commands.html), [Python PAK methods at audited UnrealCV source](https://github.com/unrealcv/unrealcv/blob/67d466a246c7bacffab5392312b0746191fa5c10/client/python/unrealcv/plus_api.py), [path-spawning implementation](https://github.com/unrealcv/unrealcv/blob/67d466a246c7bacffab5392312b0746191fa5c10/client/python/unrealcv/api.py), and [v3.1 external-content compatibility notes](https://github.com/UnrealZoo/unrealzoo-gym/blob/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/example/new_features/README.md#6-dynamic-3dgs-environment-load). Latest served diagnostics can differ from the audited Git/client version; the connected server inventory is decisive. Verify mounting, loading, and spawning results in the target runtime.

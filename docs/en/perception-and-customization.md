@@ -119,8 +119,10 @@ Both viewers follow camera location/yaw every frame unless `--origin-cm X Y Z` a
 ## 3. Camera capture, transport, and recording
 
 <!-- feature-media:camera -->
-<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif" alt="Cine Camera manual focus demonstration" width="512" height="288" loading="lazy" decoding="async"></a><figcaption>Cine Camera manual focus demonstration</figcaption></figure>
-<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif" alt="Cine Camera MQRC focus demonstration" width="512" height="288" loading="lazy" decoding="async"></a><figcaption>Cine Camera MQRC focus demonstration</figcaption></figure>
+<div class="uz-media-grid" data-columns="2">
+<figure class="uz-demo uz-media-card"><a class="uz-media-frame" href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif" alt="Cine Camera manual focus demonstration" width="512" height="288" loading="lazy" decoding="async"></a><figcaption>Cine Camera manual focus demonstration</figcaption></figure>
+<figure class="uz-demo uz-media-card"><a class="uz-media-frame" href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo.gif" alt="Cine Camera MQRC focus demonstration" width="512" height="288" loading="lazy" decoding="async"></a><figcaption>Cine Camera MQRC focus demonstration</figcaption></figure>
+</div>
 <!-- /feature-media:camera -->
 
 Use the [capture transport reference](https://docs.unrealcv.org/en/latest/reference/unrealzoo_capture_transport.html) and [Python transport table](https://docs.unrealcv.org/en/latest/reference/python_client_shared_transport.html) for the full contract. Automatic transport selection belongs to the high-level API/version manager, not arbitrary raw `Client.request` strings.[4]
@@ -177,8 +179,10 @@ python example/new_features/record_feature_gif.py --source window --window-title
 ## 4. Drone appearance and 3D navigation
 
 <!-- feature-media:drone -->
-<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif" alt="Runtime drone mesh switching" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Runtime drone mesh switching</figcaption></figure>
-<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif" alt="Drone flight: avoidance, climbing, turning and descending" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Drone flight: avoidance, climbing, turning and descending</figcaption></figure>
+<div class="uz-media-grid" data-columns="2">
+<figure class="uz-demo uz-media-card"><a class="uz-media-frame" href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_mesh_switch.gif" alt="Runtime drone mesh switching" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Runtime drone mesh switching</figcaption></figure>
+<figure class="uz-demo uz-media-card"><a class="uz-media-frame" href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/drone_3d_navigation_v3.1.4.gif" alt="Drone flight: avoidance, climbing, turning and descending" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Drone flight: avoidance, climbing, turning and descending</figcaption></figure>
+</div>
 <!-- /feature-media:drone -->
 
 ### Change visuals without respawning the pawn
@@ -271,9 +275,9 @@ The `/pak/*` endpoints are optional UnrealZoo extensions, not guaranteed in open
 
 The loaded scene can reuse supported UnrealZoo actors, cameras, observations, and task APIs; it does not manufacture missing actors, collision geometry, navigation readiness, or task registrations. Verify those in the new level before an experiment. For ordinary asset import also see [Import custom assets](import-custom-assets.md).[1][2]
 
-## Verification boundary
+## Runtime checks
 
-Commands and flags here were checked against script AST/isolated argument parsers; the recording example was checked against real source method signatures and command builders. This is **not** a simulator, GPU, package-content, sensor-calibration, or recording-output test. If an endpoint is missing, select a compatible runtime or a documented fallback rather than assuming a Python update supplies the capability.
+Verify package contents, sensor calibration, and recording outputs in the target runtime. If an endpoint is missing, use a compatible runtime or a documented fallback; updating Python does not add server capabilities.
 
 ## Sources
 

@@ -14,13 +14,13 @@
 
 虚拟角色使用多样化的网格体来构建丰富且高度逼真的环境。这些虚拟角色可用于创建密集人群和模拟真实城市场景，每个角色均可通过我们的 API 接口进行控制并随机更换外观。
 
-![](assets/8053ac76164eb85556855d05dacea84.png)
+<figure class="uz-doc-figure"><img src="../assets/8053ac76164eb85556855d05dacea84.png" alt="" width="1400" height="498" loading="lazy" decoding="async"></figure>
 
 
 ### 动物 🐘 🐕 🐎 🐧 🐢 🐖 🐏 🐂
 
 
-![](assets/bbf0fa8c2237b1140eb85a8bcd25fcb.png)
+<figure class="uz-doc-figure"><img src="../assets/bbf0fa8c2237b1140eb85a8bcd25fcb.png" alt="" width="1400" height="546" loading="lazy" decoding="async"></figure>
 
 ### 车辆 🏍️ 🚗
 
@@ -28,32 +28,32 @@
 
 #### UE4
 
-![](assets/e2b28bdef79dd1988b8a29621e91b8c.png)
+<figure class="uz-doc-figure"><img src="../assets/e2b28bdef79dd1988b8a29621e91b8c.png" alt="" width="1400" height="500" loading="lazy" decoding="async"></figure>
 
 #### UE5
 
 💡请注意，在最新的 UE5 版本中，为支持更逼真的混沌系统，每辆车都有各自的类名，set_app 不再能更改外观。如需使用其他车辆，请生成新的车辆实例。
 
-![](assets/image.png)
+<figure class="uz-doc-figure"><img src="../assets/image.png" alt="" width="424" height="366" loading="lazy" decoding="async"></figure>
 
 ### 无人机 🛩️
 
 无人机可通过我们的 API 像车辆一样进行控制。它可用于多智能体协作或异常检测等任务。
 
-![](assets/6bb42da16d76f3d2235b7176c6acb4a.png)
+<figure class="uz-doc-figure"><img src="../assets/6bb42da16d76f3d2235b7176c6acb4a.png" alt="" width="1400" height="730" loading="lazy" decoding="async"></figure>
 
 
 ### 移动机器人 🤖
 
 
-![](assets/Untitled.png)
+<figure class="uz-doc-figure"><img src="../assets/Untitled.png" alt="" width="1400" height="750" loading="lazy" decoding="async"></figure>
 
 
 ### 可拾取物体 🧸
 
 人类角色可使用 set_pickup 来拾取/放下物品，研究人员可通过 API 将其设置在地图上的任意位置，并使用 set_app 更改其外观。
 
-![](assets/image.png)
+<figure class="uz-doc-figure"><img src="../assets/image.png" alt="" width="424" height="366" loading="lazy" decoding="async"></figure>
 
 ## API：
 
@@ -167,7 +167,9 @@ vbp bp_character_2 set_move 20 100
 # 单步执行的间隔时间可通过 "set_interval" 自定义调整
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../../assets/Collection_-_虚幻编辑器_2024-04-22_10-29-14_set_move_2.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 704">
+  <div class="uz-media-frame"><video width="1280" height="704" controls playsinline preload="metadata" src="../../assets/Collection_-_虚幻编辑器_2024-04-22_10-29-14_set_move_2.mp4" style="max-width:100%"></video></div>
+</figure>
 
 
 ### 2. 高级运动控制
@@ -180,7 +182,9 @@ vbp bp_character_2 set_move 0 100
 # 设置蹲伏并穿过一些狭窄障碍物
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../../assets/Collection_-_虚幻编辑器_2024-04-22_11-12-05_set_crouch.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 704">
+  <div class="uz-media-frame"><video width="1280" height="704" controls playsinline preload="metadata" src="../../assets/Collection_-_虚幻编辑器_2024-04-22_11-12-05_set_crouch.mp4" style="max-width:100%"></video></div>
+</figure>
 
 ```text
 vbp bp_character_2 set_move 45 100
@@ -188,7 +192,9 @@ vbp bp_character_2 set_jump
 # 当智能体面对低矮障碍物时，可以跳跃并翻越障碍物
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../../assets/Collection_-_虚幻编辑器_2024-04-22_11-25-50_jump.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 704">
+  <div class="uz-media-frame"><video width="1280" height="704" controls playsinline preload="metadata" src="../../assets/Collection_-_虚幻编辑器_2024-04-22_11-25-50_jump.mp4" style="max-width:100%"></video></div>
+</figure>
 
 ```text
 vbp bp_character_2 set_liedown 100 0
@@ -197,7 +203,9 @@ vbp bp_character_2 set_standup
 # 以及恢复动画。
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../../assets/Collection_-_虚幻编辑器_2024-04-22_10-35-27_liedown.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 704">
+  <div class="uz-media-frame"><video width="1280" height="704" controls playsinline preload="metadata" src="../../assets/Collection_-_虚幻编辑器_2024-04-22_10-35-27_liedown.mp4" style="max-width:100%"></video></div>
+</figure>
 
 ### 3. 通过导航系统控制运动
 
@@ -207,7 +215,9 @@ vbp bp_character_2 nav_to_target bp_animal_2 200
 # 并在到达 200 的半径范围时停止
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../../assets/Collection_-_虚幻编辑器_2024-04-23_15-29-46_nav_to_object_natrue.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 706">
+  <div class="uz-media-frame"><video width="1280" height="706" controls playsinline preload="metadata" src="../../assets/Collection_-_虚幻编辑器_2024-04-23_15-29-46_nav_to_object_natrue.mp4" style="max-width:100%"></video></div>
+</figure>
 
 ```text
 vbp Sport_2 set_viewport
@@ -218,7 +228,9 @@ vbp Sport_2 set_viewport
 # 显示自由漫游视角
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../../assets/Collection_-_虚幻编辑器_2024-04-23_18-13-10_motorbike_nav_to_goal.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 706">
+  <div class="uz-media-frame"><video width="1280" height="706" controls playsinline preload="metadata" src="../../assets/Collection_-_虚幻编辑器_2024-04-23_18-13-10_motorbike_nav_to_goal.mp4" style="max-width:100%"></video></div>
+</figure>
 
 
 ### 4. 拾取/放下物体
@@ -232,7 +244,9 @@ vbp bp_character_2 set_pickup
 
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../../assets/85ea109a40109f68a5b11bab3ec51734.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 768">
+  <div class="uz-media-frame"><video width="1280" height="768" controls playsinline preload="metadata" src="../../assets/85ea109a40109f68a5b11bab3ec51734.mp4" style="max-width:100%"></video></div>
+</figure>
 
 
 ### 5. 开门
@@ -248,4 +262,6 @@ vbp bp_character_2 set_open_door 0
 # 'set_open_door' 命令或按键盘 'E' 将触发门交互动画。
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../../assets/Open_Door.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 720">
+  <div class="uz-media-frame"><video width="1280" height="720" controls playsinline preload="metadata" src="../../assets/Open_Door.mp4" style="max-width:100%"></video></div>
+</figure>

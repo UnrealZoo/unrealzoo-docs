@@ -157,8 +157,6 @@ Status: **Development snapshot**<br>
 Version: **v3.1**
 Scope baseline: changes after [`v3.0-stage`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/CHANGELOG_v4.md)
 
-This document fixes the feature boundary for the next major UnrealZoo update
-before the root README, tutorials, GIFs, and example index are reorganized.
 It separates end-user UnrealZoo features from the broader UnrealCV+ platform
 improvements included in the release.
 
@@ -368,7 +366,7 @@ cycle.
   external 3DGS level while retaining the UnrealZoo interfaces.
 
 - [`lidar_street_slam.gif`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/figs/new_features/lidar_street_slam.gif): full
-  LiDAR street-mapping capture converted from MP4 for README use.
+  LiDAR street-mapping capture.
 - [`mujoco_go1_keyboard.gif`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/figs/new_features/mujoco_go1_keyboard.gif): basic
   MuJoCo Go1 keyboard-control demonstration.
 - [`mujoco_go1_parkour_third_person.gif`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/figs/new_features/mujoco_go1_parkour_third_person.gif):

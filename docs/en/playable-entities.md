@@ -14,13 +14,13 @@ Each agent type shares most API interfaces, including control of movement, navig
 
  A diverse range of mesh bodies for virtual characters are used to construct rich and highly realistic environments. These virtual characters can be employed to create dense crowds and simulate real urban scenes, and each character can be controlled and randomly change appearance through our API interfaces.
 
-![](assets/8053ac76164eb85556855d05dacea84.png)
+<figure class="uz-doc-figure"><img src="../assets/8053ac76164eb85556855d05dacea84.png" alt="" width="1400" height="498" loading="lazy" decoding="async"></figure>
 
 
 ### Animals 🐘 🐕 🐎 🐧 🐢 🐖 🐏 🐂
 
 
-![](assets/bbf0fa8c2237b1140eb85a8bcd25fcb.png)
+<figure class="uz-doc-figure"><img src="../assets/bbf0fa8c2237b1140eb85a8bcd25fcb.png" alt="" width="1400" height="546" loading="lazy" decoding="async"></figure>
 
 ### Vehicle 🏍️ 🚗
 
@@ -28,32 +28,32 @@ We also have developed various types of vehicles including cars and motorcycles.
 
 #### UE4
 
-![](assets/e2b28bdef79dd1988b8a29621e91b8c.png)
+<figure class="uz-doc-figure"><img src="../assets/e2b28bdef79dd1988b8a29621e91b8c.png" alt="" width="1400" height="500" loading="lazy" decoding="async"></figure>
 
 #### UE5
 
 💡Please note that, in the latest UE5 version, to support more realistic chaos system, each vehicle has its own class name, set_app cannot change the appearance anymore. If you want to use another vehicle, please spawn a new instance vehicle.
 
-![](assets/image.png)
+<figure class="uz-doc-figure"><img src="../assets/image.png" alt="" width="424" height="366" loading="lazy" decoding="async"></figure>
 
 ### Drone 🛩️
 
 The drone can be controlled like vehicles through our APIs. It can be used for multi-agent collaboration or anomaly detection tasks, etc.
 
-![](assets/6bb42da16d76f3d2235b7176c6acb4a.png)
+<figure class="uz-doc-figure"><img src="../assets/6bb42da16d76f3d2235b7176c6acb4a.png" alt="" width="1400" height="730" loading="lazy" decoding="async"></figure>
 
 
 ### Mobile Robot 🤖
 
 
-![](assets/Untitled.png)
+<figure class="uz-doc-figure"><img src="../assets/Untitled.png" alt="" width="1400" height="750" loading="lazy" decoding="async"></figure>
 
 
 ### Pickable Object 🧸
 
 human character could use set_pickup to pick/drop the item, researchers could use api to set them anywhere in the map and use set_app to change its appearance.
 
-![](assets/image.png)
+<figure class="uz-doc-figure"><img src="../assets/image.png" alt="" width="424" height="366" loading="lazy" decoding="async"></figure>
 
 ## APIs:
 
@@ -167,7 +167,9 @@ vbp bp_character_2 set_move 20 100
 # The interval time for single-step execution can be customized and adjusted using "set_interval"
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../assets/Collection_-_虚幻编辑器_2024-04-22_10-29-14_set_move_2.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 704">
+  <div class="uz-media-frame"><video width="1280" height="704" controls playsinline preload="metadata" src="../assets/Collection_-_虚幻编辑器_2024-04-22_10-29-14_set_move_2.mp4" style="max-width:100%"></video></div>
+</figure>
 
 
 ### 2. Advanced movement control
@@ -180,7 +182,9 @@ vbp bp_character_2 set_move 0 100
 # Set crouch and walk across some narrow obstacles
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../assets/Collection_-_虚幻编辑器_2024-04-22_11-12-05_set_crouch.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 704">
+  <div class="uz-media-frame"><video width="1280" height="704" controls playsinline preload="metadata" src="../assets/Collection_-_虚幻编辑器_2024-04-22_11-12-05_set_crouch.mp4" style="max-width:100%"></video></div>
+</figure>
 
 ```text
 vbp bp_character_2 set_move 45 100
@@ -188,7 +192,9 @@ vbp bp_character_2 set_jump
 # while agent faces some low obstacles, the agent could jump and climb over the obstacles
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../assets/Collection_-_虚幻编辑器_2024-04-22_11-25-50_jump.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 704">
+  <div class="uz-media-frame"><video width="1280" height="704" controls playsinline preload="metadata" src="../assets/Collection_-_虚幻编辑器_2024-04-22_11-25-50_jump.mp4" style="max-width:100%"></video></div>
+</figure>
 
 ```text
 vbp bp_character_2 set_liedown 100 0
@@ -197,7 +203,9 @@ vbp bp_character_2 set_standup
 # as well as the recovery animation.
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../assets/Collection_-_虚幻编辑器_2024-04-22_10-35-27_liedown.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 704">
+  <div class="uz-media-frame"><video width="1280" height="704" controls playsinline preload="metadata" src="../assets/Collection_-_虚幻编辑器_2024-04-22_10-35-27_liedown.mp4" style="max-width:100%"></video></div>
+</figure>
 
 ### 3. Control movement via navigation system
 
@@ -207,7 +215,9 @@ vbp bp_character_2 nav_to_target bp_animal_2 200
 # and stop when reaching a radius range of 200
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../assets/Collection_-_虚幻编辑器_2024-04-23_15-29-46_nav_to_object_natrue.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 706">
+  <div class="uz-media-frame"><video width="1280" height="706" controls playsinline preload="metadata" src="../assets/Collection_-_虚幻编辑器_2024-04-23_15-29-46_nav_to_object_natrue.mp4" style="max-width:100%"></video></div>
+</figure>
 
 ```text
 vbp Sport_2 set_viewport
@@ -218,7 +228,9 @@ vbp Sport_2 set_viewport
 # Display the free-roaming perspective
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../assets/Collection_-_虚幻编辑器_2024-04-23_18-13-10_motorbike_nav_to_goal.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 706">
+  <div class="uz-media-frame"><video width="1280" height="706" controls playsinline preload="metadata" src="../assets/Collection_-_虚幻编辑器_2024-04-23_18-13-10_motorbike_nav_to_goal.mp4" style="max-width:100%"></video></div>
+</figure>
 
 
 ### 4. Pick/Drop up an object
@@ -232,7 +244,9 @@ vbp bp_character_2 set_pickup
 
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../assets/85ea109a40109f68a5b11bab3ec51734.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 768">
+  <div class="uz-media-frame"><video width="1280" height="768" controls playsinline preload="metadata" src="../assets/85ea109a40109f68a5b11bab3ec51734.mp4" style="max-width:100%"></video></div>
+</figure>
 
 
 ### 5. Open a door
@@ -248,4 +262,6 @@ vbp bp_character_2 set_open_door 0
 #'set_open_door' command or press keyboard 'E' will trigger the door interaction animation.
 ```
 
-<video controls playsinline preload="metadata" width="640" src="../assets/Open_Door.mp4" style="max-width:100%"></video>
+<figure class="uz-media-single" style="--uz-media-ratio: 1280 / 720">
+  <div class="uz-media-frame"><video width="1280" height="720" controls playsinline preload="metadata" src="../assets/Open_Door.mp4" style="max-width:100%"></video></div>
+</figure>

@@ -15,13 +15,10 @@ This setting stresses exactly the factors that are hard to reproduce faithfully 
 - **Distractors:** more than four people moving with different patterns, deliberately crossing the line of sight and occluding the target.
 - **Policy:** the offline-RL tracking agent trained on UnrealZoo data (we compare the 1-Env. and 8-Envs. training settings).
 
-![ThreeDWorld with Magnebot](assets/real_world_threedworld.jpeg)
-
-*Simulated comparison: ThreeDWorld with its built-in agent "Magnebot" acting as the target, used to evaluate active tracking performance.*
-
-![Real-world deployment on a wheel-based robot](assets/real_world_deployment.jpeg)
-
-*Real-world deployment: our trained policy running on a wheel-based robot, tracking a target person among distractors.*
+<div class="uz-media-grid" data-columns="2" style="--uz-media-ratio: 1 / 1">
+<figure class="uz-media-card"><a class="uz-media-frame" href="../assets/real_world_threedworld.jpeg"><img src="../assets/real_world_threedworld.jpeg" alt="ThreeDWorld with Magnebot" width="1328" height="1328" loading="lazy" decoding="async"></a><figcaption>Simulated comparison: ThreeDWorld with its built-in agent &quot;Magnebot&quot; acting as the target, used to evaluate active tracking performance.</figcaption></figure>
+<figure class="uz-media-card"><a class="uz-media-frame" href="../assets/real_world_deployment.jpeg"><img src="../assets/real_world_deployment.jpeg" alt="Real-world deployment on a wheel-based robot" width="1208" height="1228" loading="lazy" decoding="async"></a><figcaption>Real-world deployment: our trained policy running on a wheel-based robot, tracking a target person among distractors.</figcaption></figure>
+</div>
 
 ## Takeaways
 

@@ -1,8 +1,8 @@
 # UnrealCV+
 
-## 已核对的指令契约
+## 客户端与服务端兼容性
 
-本页对照 UnrealZoo-Gym `v3.1` 与 UnrealCV 客户端 `1.3.2` / 默认源码分支 `5.2`。[最新开源指令参考](https://docs.unrealcv.org/en/latest/reference/commands.html)与 [UnrealCV Dev for UnrealZoo](https://docs.unrealcv.org/en/latest/unrealcv_plus/overview.html) 是不同契约；后者是开发特性，除非同一指令也出现在前者。安装客户端或存在新 Python 方法，不会升级已打包的服务端。在线 latest 文档也可能与默认 Git 分支不同。
+本页适用于 UnrealZoo-Gym `v3.1`、UnrealCV 客户端 `1.3.2` 与 UnrealCV 源码分支 `5.2`。[最新开源指令参考](https://docs.unrealcv.org/en/latest/reference/commands.html)与 [UnrealCV Dev for UnrealZoo](https://docs.unrealcv.org/en/latest/unrealcv_plus/overview.html) 是不同契约；后者是开发特性，除非同一指令也出现在前者。安装客户端或存在新 Python 方法，不会升级已打包的服务端。在线 latest 文档也可能与默认 Git 分支不同。
 
 > 📌 UnrealCV+ 使用指南。
 
@@ -73,19 +73,69 @@ unrealcv.client.disconnect()
 
 整体图像渲染速度提升最高达 120%。
 
-| UnrealCV | UnrealCV+ |
-|---|---|
-| <video controls loop muted playsinline preload="none" title="UnrealCV" poster="../../assets/ucvplus_color_old.jpg" src="../../assets/ucvplus_color_old.mp4" style="max-width:100%;border-radius:6px"></video> | <video controls loop muted playsinline preload="none" title="UnrealCV+" poster="../../assets/ucvplus_color_new.jpg" src="../../assets/ucvplus_color_new.mp4" style="max-width:100%;border-radius:6px"></video> |
-| <video controls loop muted playsinline preload="none" title="UnrealCV" poster="../../assets/ucvplus_color_old_labeled.jpg" src="../../assets/ucvplus_color_old_labeled.mp4" style="max-width:100%;border-radius:6px"></video> | <video controls loop muted playsinline preload="none" title="UnrealCV+" poster="../../assets/ucvplus_color_new_labeled.jpg" src="../../assets/ucvplus_color_new_labeled.mp4" style="max-width:100%;border-radius:6px"></video> |
+<div class="uz-media-grid" data-columns="2" style="--uz-media-ratio: 4 / 3">
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="UnrealCV" poster="../../assets/ucvplus_color_old.jpg" src="../../assets/ucvplus_color_old.mp4" width="640" height="480"></video>
+    </div>
+    <figcaption>UnrealCV · RGB</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="UnrealCV+" poster="../../assets/ucvplus_color_new.jpg" src="../../assets/ucvplus_color_new.mp4" width="640" height="480"></video>
+    </div>
+    <figcaption>UnrealCV+ · RGB</figcaption>
+  </figure>
+</div>
+
+<div class="uz-media-grid" data-columns="2" style="--uz-media-ratio: 4 / 3">
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="UnrealCV" poster="../../assets/ucvplus_color_old_labeled.jpg" src="../../assets/ucvplus_color_old_labeled.mp4" width="640" height="480"></video>
+    </div>
+    <figcaption>UnrealCV · 掩码</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="UnrealCV+" poster="../../assets/ucvplus_color_new_labeled.jpg" src="../../assets/ucvplus_color_new_labeled.mp4" width="640" height="480"></video>
+    </div>
+    <figcaption>UnrealCV+ · 掩码</figcaption>
+  </figure>
+</div>
 
 ### 多智能体交互速度（UnrealCV vs. UnrealCV+）
 
 提升多智能体场景下的 FPS 可有效增强基于视觉的多智能体模型的训练和推理。
 
-| 8 players + UnrealCV | 8 players + UnrealCV+ |
-|---|---|
-| <video controls loop muted playsinline preload="none" title="8 players + UnrealCV" poster="../../assets/ucvplus_multi_old.jpg" src="../../assets/ucvplus_multi_old.mp4" style="max-width:100%;border-radius:6px"></video> | <video controls loop muted playsinline preload="none" title="8 players + UnrealCV+" poster="../../assets/ucvplus_multi_new.jpg" src="../../assets/ucvplus_multi_new.mp4" style="max-width:100%;border-radius:6px"></video> |
-| <video controls loop muted playsinline preload="none" title="8 players + UnrealCV" poster="../../assets/ucvplus_multi_mask_old.jpg" src="../../assets/ucvplus_multi_mask_old.mp4" style="max-width:100%;border-radius:6px"></video> | <video controls loop muted playsinline preload="none" title="8 players + UnrealCV+" poster="../../assets/ucvplus_multi_mask_new.jpg" src="../../assets/ucvplus_multi_mask_new.mp4" style="max-width:100%;border-radius:6px"></video> |
+<div class="uz-media-grid" data-columns="2" style="--uz-media-ratio: 4 / 3">
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="8 players + UnrealCV" poster="../../assets/ucvplus_multi_old.jpg" src="../../assets/ucvplus_multi_old.mp4" width="320" height="240"></video>
+    </div>
+    <figcaption>8 名玩家 · UnrealCV · RGB</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="8 players + UnrealCV+" poster="../../assets/ucvplus_multi_new.jpg" src="../../assets/ucvplus_multi_new.mp4" width="320" height="240"></video>
+    </div>
+    <figcaption>8 名玩家 · UnrealCV+ · RGB</figcaption>
+  </figure>
+</div>
+
+<div class="uz-media-grid" data-columns="2" style="--uz-media-ratio: 4 / 3">
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="8 players + UnrealCV" poster="../../assets/ucvplus_multi_mask_old.jpg" src="../../assets/ucvplus_multi_mask_old.mp4" width="320" height="240"></video>
+    </div>
+    <figcaption>8 名玩家 · UnrealCV · 掩码</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="8 players + UnrealCV+" poster="../../assets/ucvplus_multi_mask_new.jpg" src="../../assets/ucvplus_multi_mask_new.mp4" width="320" height="240"></video>
+    </div>
+    <figcaption>8 名玩家 · UnrealCV+ · 掩码</figcaption>
+  </figure>
+</div>
 
 ---
 
@@ -186,7 +236,7 @@ api.unmount_pak(pak_path)
 
 全景相机捕获会从场景中的某一点生成 360 度等距柱状投影图像，适用于 VR 预览和虚拟导览。
 
-![](assets/860f927fc867.png)
+<figure class="uz-doc-figure"><img src="../assets/860f927fc867.png" alt="" width="1400" height="700" loading="lazy" decoding="async"></figure>
 
 #### 用法
 
@@ -235,7 +285,7 @@ api.capture_panoramic(cam_id, 'C:/captures/panoramic.exr')
 
 C++ 视频录制流水线提供高性能捕获，并具有可配置的设置，适用于大规模生成工作流。帧率根据游戏内时间膨胀动态控制。
 
-![](assets/b46a12cf8562.png)
+<figure class="uz-doc-figure"><img src="../assets/b46a12cf8562.png" alt="" width="2016" height="1197" loading="lazy" decoding="async"></figure>
 
 #### 用法
 
