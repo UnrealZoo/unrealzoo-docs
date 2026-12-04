@@ -22,7 +22,7 @@ UnrealZoo provides a wide collection of photorealistic, richly varied environmen
 
 Below are examples of the tracking agents' first-person views in four kinds of scenes:
 
-GIF previews are uniformly resized to 256 × 256 pixels and sampled at 10 fps, without shortening the original recordings. [Full-resolution recordings](notion/7df1c9d9-fc7c-4ea6-8f4b-62720c4f6945.md).
+Each category shows four GIFs per row on desktop, two per row on smaller screens, and one per row on very narrow screens. GIF previews are uniformly resized to 256 × 256 pixels and sampled at 10 fps, without shortening the original recordings. [Full-resolution recordings](notion/7df1c9d9-fc7c-4ea6-8f4b-62720c4f6945.md).
 
 ### Interior scenes
 

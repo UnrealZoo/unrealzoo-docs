@@ -1,1606 +1,207 @@
 {
-  "case_count": 6,
-  "image_measurements": 96,
-  "max_width_height_change_px": 0,
-  "animation_pixels_change_without_play_button": true,
-  "before": [
+  "policy": "Four per row at >=960px; two per row at 360–959px; one per row below 360px. Equal square GIF frames, source bytes unchanged.",
+  "case_count": 20,
+  "image_measurements": 320,
+  "cases": [
     {
-      "lang": "en",
-      "width": 1440,
-      "overflow": false,
-      "groups": [
-        {
-          "category": "interior",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 1250.421875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 1250.421875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 1577.609375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 1577.609375
-            }
-          ]
-        },
-        {
-          "category": "palaces",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 2026.640625
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 2026.640625
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 2353.828125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 2353.828125
-            }
-          ]
-        },
-        {
-          "category": "wilds",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 2802.859375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 2802.859375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 3130.046875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 3130.046875
-            }
-          ]
-        },
-        {
-          "category": "modern",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 3607.78125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 3607.78125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 3934.96875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 3934.96875
-            }
-          ]
-        }
-      ]
+      "language": "en",
+      "viewport_width": 1440,
+      "columns": 4,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 207.75,
+      "max_image_width": 207.75,
+      "overflow": false
     },
     {
-      "lang": "en",
-      "width": 768,
-      "overflow": false,
-      "groups": [
-        {
-          "category": "interior",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 1393.9375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 1393.9375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 1721.125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 1721.125
-            }
-          ]
-        },
-        {
-          "category": "palaces",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 2198.859375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 2198.859375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 2526.046875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 2526.046875
-            }
-          ]
-        },
-        {
-          "category": "wilds",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 3003.78125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 3003.78125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 3330.96875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 3330.96875
-            }
-          ]
-        },
-        {
-          "category": "modern",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 3808.703125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 3808.703125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 4135.890625
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 4135.890625
-            }
-          ]
-        }
-      ]
+      "language": "en",
+      "viewport_width": 1280,
+      "columns": 4,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 167.75,
+      "max_image_width": 167.75,
+      "overflow": false
     },
     {
-      "lang": "en",
-      "width": 390,
-      "overflow": false,
-      "groups": [
-        {
-          "category": "interior",
-          "columns": "170px 170px",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 2113.578125
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 2113.578125
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 2354.765625
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 2354.765625
-            }
-          ]
-        },
-        {
-          "category": "palaces",
-          "columns": "170px 170px",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 2771.953125
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 2771.953125
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 3013.140625
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 3013.140625
-            }
-          ]
-        },
-        {
-          "category": "wilds",
-          "columns": "170px 170px",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 3430.328125
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 3430.328125
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 3671.515625
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 3671.515625
-            }
-          ]
-        },
-        {
-          "category": "modern",
-          "columns": "170px 170px",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 4116.703125
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 4116.703125
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 4357.890625
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 4357.890625
-            }
-          ]
-        }
-      ]
+      "language": "en",
+      "viewport_width": 1024,
+      "columns": 4,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 168.25,
+      "max_image_width": 168.25,
+      "overflow": false
     },
     {
-      "lang": "zh",
-      "width": 1440,
-      "overflow": false,
-      "groups": [
-        {
-          "category": "interior",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 1078.203125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 1078.203125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 1405.390625
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 1405.390625
-            }
-          ]
-        },
-        {
-          "category": "palaces",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 1854.421875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 1854.421875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 2181.609375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 2181.609375
-            }
-          ]
-        },
-        {
-          "category": "wilds",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 2630.640625
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 2630.640625
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 2957.828125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 2957.828125
-            }
-          ]
-        },
-        {
-          "category": "modern",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 3406.859375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 3406.859375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 3734.046875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 3734.046875
-            }
-          ]
-        }
-      ]
+      "language": "en",
+      "viewport_width": 960,
+      "columns": 4,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 152.25,
+      "max_image_width": 152.25,
+      "overflow": false
     },
     {
-      "lang": "zh",
-      "width": 768,
-      "overflow": false,
-      "groups": [
-        {
-          "category": "interior",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 1135.609375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 1135.609375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 1462.796875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 1462.796875
-            }
-          ]
-        },
-        {
-          "category": "palaces",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 1911.828125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 1911.828125
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 2239.015625
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 2239.015625
-            }
-          ]
-        },
-        {
-          "category": "wilds",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 2688.046875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 2688.046875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 3015.234375
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 3015.234375
-            }
-          ]
-        },
-        {
-          "category": "modern",
-          "columns": "256px 256px",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 3492.96875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 3492.96875
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 3820.15625
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 3820.15625
-            }
-          ]
-        }
-      ]
+      "language": "en",
+      "viewport_width": 959,
+      "columns": 2,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 254,
+      "max_image_width": 254,
+      "overflow": false
     },
     {
-      "lang": "zh",
-      "width": 390,
-      "overflow": false,
-      "groups": [
-        {
-          "category": "interior",
-          "columns": "170px 170px",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 1567.984375
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 1567.984375
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 1809.171875
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 1809.171875
-            }
-          ]
-        },
-        {
-          "category": "palaces",
-          "columns": "170px 170px",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 2198.359375
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 2198.359375
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 2439.546875
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 2439.546875
-            }
-          ]
-        },
-        {
-          "category": "wilds",
-          "columns": "170px 170px",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 2828.734375
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 2828.734375
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 3069.921875
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 3069.921875
-            }
-          ]
-        },
-        {
-          "category": "modern",
-          "columns": "170px 170px",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 3459.109375
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 3459.109375
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 3700.296875
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 3700.296875
-            }
-          ]
-        }
-      ]
-    }
-  ],
-  "after": [
-    {
-      "lang": "en",
-      "width": 1440,
-      "overflow": false,
-      "groups": [
-        {
-          "category": "interior",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 1250.421875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 1250.421875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 1577.609375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 1577.609375,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "palaces",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 2026.640625,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 2026.640625,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 2353.828125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 2353.828125,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "wilds",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 2802.859375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 2802.859375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 3130.046875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 3130.046875,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "modern",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 3607.78125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 3607.78125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 3934.96875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 3934.96875,
-              "loaded": true
-            }
-          ]
-        }
-      ]
+      "language": "en",
+      "viewport_width": 768,
+      "columns": 2,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 254,
+      "max_image_width": 254,
+      "overflow": false
     },
     {
-      "lang": "en",
-      "width": 768,
-      "overflow": false,
-      "groups": [
-        {
-          "category": "interior",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 1393.9375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 1393.9375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 1721.125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 1721.125,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "palaces",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 2198.859375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 2198.859375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 2526.046875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 2526.046875,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "wilds",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 3003.78125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 3003.78125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 3330.96875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 3330.96875,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "modern",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 3808.703125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 3808.703125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 4135.890625,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 4135.890625,
-              "loaded": true
-            }
-          ]
-        }
-      ]
+      "language": "en",
+      "viewport_width": 390,
+      "columns": 2,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 168,
+      "max_image_width": 168,
+      "overflow": false
     },
     {
-      "lang": "en",
-      "width": 390,
-      "overflow": false,
-      "groups": [
-        {
-          "category": "interior",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 2113.578125,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 2113.578125,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 2354.765625,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 2354.765625,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "palaces",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 2771.953125,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 2771.953125,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 3013.140625,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 3013.140625,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "wilds",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 3430.328125,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 3430.328125,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 3671.515625,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 3671.515625,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "modern",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 4116.703125,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 4116.703125,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 4357.890625,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 4357.890625,
-              "loaded": true
-            }
-          ]
-        }
-      ]
+      "language": "en",
+      "viewport_width": 360,
+      "columns": 2,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 153,
+      "max_image_width": 153,
+      "overflow": false
     },
     {
-      "lang": "zh",
-      "width": 1440,
-      "overflow": false,
-      "groups": [
-        {
-          "category": "interior",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 1078.203125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 1078.203125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 1405.390625,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 1405.390625,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "palaces",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 1854.421875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 1854.421875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 2181.609375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 2181.609375,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "wilds",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 2630.640625,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 2630.640625,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 2957.828125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 2957.828125,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "modern",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 3406.859375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 3406.859375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 448.5,
-              "y": 3734.046875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 722.5,
-              "y": 3734.046875,
-              "loaded": true
-            }
-          ]
-        }
-      ]
+      "language": "en",
+      "viewport_width": 359,
+      "columns": 1,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 256,
+      "max_image_width": 256,
+      "overflow": false
     },
     {
-      "lang": "zh",
-      "width": 768,
-      "overflow": false,
-      "groups": [
-        {
-          "category": "interior",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 1135.609375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 1135.609375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 1462.796875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 1462.796875,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "palaces",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 1911.828125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 1911.828125,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 2239.015625,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 2239.015625,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "wilds",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 2688.046875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 2688.046875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 3015.234375,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 3015.234375,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "modern",
-          "images": [
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 3492.96875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 3492.96875,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 112.5,
-              "y": 3820.15625,
-              "loaded": true
-            },
-            {
-              "width": 254,
-              "height": 254,
-              "x": 386.5,
-              "y": 3820.15625,
-              "loaded": true
-            }
-          ]
-        }
-      ]
+      "language": "en",
+      "viewport_width": 320,
+      "columns": 1,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 256,
+      "max_image_width": 256,
+      "overflow": false
     },
     {
-      "lang": "zh",
-      "width": 390,
-      "overflow": false,
-      "groups": [
-        {
-          "category": "interior",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 1567.984375,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 1567.984375,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 1809.171875,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 1809.171875,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "palaces",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 2198.359375,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 2198.359375,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 2439.546875,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 2439.546875,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "wilds",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 2828.734375,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 2828.734375,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 3069.921875,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 3069.921875,
-              "loaded": true
-            }
-          ]
-        },
-        {
-          "category": "modern",
-          "images": [
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 3459.109375,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 3459.109375,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 17,
-              "y": 3700.296875,
-              "loaded": true
-            },
-            {
-              "width": 168,
-              "height": 168,
-              "x": 205,
-              "y": 3700.296875,
-              "loaded": true
-            }
-          ]
-        }
-      ]
+      "language": "zh",
+      "viewport_width": 1440,
+      "columns": 4,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 207.75,
+      "max_image_width": 207.75,
+      "overflow": false
+    },
+    {
+      "language": "zh",
+      "viewport_width": 1280,
+      "columns": 4,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 167.75,
+      "max_image_width": 167.75,
+      "overflow": false
+    },
+    {
+      "language": "zh",
+      "viewport_width": 1024,
+      "columns": 4,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 168.25,
+      "max_image_width": 168.25,
+      "overflow": false
+    },
+    {
+      "language": "zh",
+      "viewport_width": 960,
+      "columns": 4,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 152.25,
+      "max_image_width": 152.25,
+      "overflow": false
+    },
+    {
+      "language": "zh",
+      "viewport_width": 959,
+      "columns": 2,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 254,
+      "max_image_width": 254,
+      "overflow": false
+    },
+    {
+      "language": "zh",
+      "viewport_width": 768,
+      "columns": 2,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 254,
+      "max_image_width": 254,
+      "overflow": false
+    },
+    {
+      "language": "zh",
+      "viewport_width": 390,
+      "columns": 2,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 168,
+      "max_image_width": 168,
+      "overflow": false
+    },
+    {
+      "language": "zh",
+      "viewport_width": 360,
+      "columns": 2,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 153,
+      "max_image_width": 153,
+      "overflow": false
+    },
+    {
+      "language": "zh",
+      "viewport_width": 359,
+      "columns": 1,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 256,
+      "max_image_width": 256,
+      "overflow": false
+    },
+    {
+      "language": "zh",
+      "viewport_width": 320,
+      "columns": 1,
+      "group_count": 4,
+      "loaded_image_count": 16,
+      "min_image_width": 256,
+      "max_image_width": 256,
+      "overflow": false
     }
   ]
 }

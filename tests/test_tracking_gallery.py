@@ -34,7 +34,11 @@ class TrackingGalleryTests(unittest.TestCase):
             names.append(urls)
         self.assertEqual(names[0], names[1])
         css = (ROOT / 'docs/assets/docs.css').read_text()
+        self.assertIn('grid-template-columns: repeat(4, minmax(0, 1fr))', css)
         self.assertIn('grid-template-columns: repeat(2, minmax(0, 1fr))', css)
+        self.assertIn('@media (max-width: 959px)', css)
+        self.assertIn('@media (max-width: 359px)', css)
+        self.assertIn('grid-template-columns: minmax(0, 1fr)', css)
         self.assertIn('aspect-ratio: 1 / 1', css)
         self.assertIn('object-fit: contain', css)
 
