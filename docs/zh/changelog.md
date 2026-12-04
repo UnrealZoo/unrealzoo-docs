@@ -153,7 +153,6 @@ v3.0 阶段 UnrealCV+ 重要变更摘要。
 版本：**v3.1**
 范围基线：[`v3.0-stage`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/CHANGELOG_v4.md) 之后的变更
 
-本文档在根 README、教程、GIF 和示例索引重组之前，确定下一次 UnrealZoo 重大更新的功能边界。
 它将终端用户的 UnrealZoo 功能与发布中包含的更广泛的 UnrealCV+ 平台改进区分开来。
 
 UnrealCV+ 标签意味着某项能力首先在 UnrealZoo 构建中开发和验证。它并不意味着单独的 UnrealCV 插件，也不意味着每一项都已属于上游开源 UnrealCV 基线。请参阅官方 [UnrealCV+ 文档](https://docs.unrealcv.org/en/latest/unrealcv_plus/index.html)
@@ -297,7 +296,7 @@ UnrealCV+ 标签意味着某项能力首先在 UnrealZoo 构建中开发和验�
 - 打包二进制命令
   `vset /action/game/level /Game/3dgs/custom_3dgs` 演示在保留 UnrealZoo 接口的同时加载外部 3DGS 关卡。
 
-- [`lidar_street_slam.gif`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/figs/new_features/lidar_street_slam.gif)：完整的 LiDAR 街道建图采集，由 MP4 转换以供 README 使用。
+- [`lidar_street_slam.gif`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/figs/new_features/lidar_street_slam.gif)：完整的 LiDAR 街道建图采集。
 - [`mujoco_go1_keyboard.gif`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/figs/new_features/mujoco_go1_keyboard.gif)：基础 MuJoCo Go1 键盘控制演示。
 - [`mujoco_go1_parkour_third_person.gif`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/figs/new_features/mujoco_go1_parkour_third_person.gif)：从第三人称视角展示的高级跑酷策略。
 - [`mujoco_go1_parkour_depth.gif`](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/figs/new_features/mujoco_go1_parkour_depth.gif)：UnrealCV 深度图及跑酷策略使用的深度输入。

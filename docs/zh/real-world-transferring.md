@@ -15,13 +15,10 @@
 - **干扰者：** 四个以上以不同模式移动的人员，刻意穿越视线并遮挡目标。
 - **策略：** 在 UnrealZoo 数据上训练的离线 RL 跟踪 agent（我们比较了 1-Env. 与 8-Envs. 两种训练设置）。
 
-![ThreeDWorld 中的 Magnebot](assets/real_world_threedworld.jpeg)
-
-*仿真对比：ThreeDWorld 及其内置 agent“Magnebot”充当目标，用于评估主动跟踪性能。*
-
-![轮式机器人的真实世界部署](assets/real_world_deployment.jpeg)
-
-*真实世界部署：我们训练好的策略在轮式机器人上运行，在干扰者中跟踪目标人物。*
+<div class="uz-media-grid" data-columns="2" style="--uz-media-ratio: 1 / 1">
+<figure class="uz-media-card"><a class="uz-media-frame" href="../assets/real_world_threedworld.jpeg"><img src="../assets/real_world_threedworld.jpeg" alt="ThreeDWorld 中的 Magnebot" width="1328" height="1328" loading="lazy" decoding="async"></a><figcaption>仿真对比：ThreeDWorld 及其内置 agent“Magnebot”充当目标，用于评估主动跟踪性能。</figcaption></figure>
+<figure class="uz-media-card"><a class="uz-media-frame" href="../assets/real_world_deployment.jpeg"><img src="../assets/real_world_deployment.jpeg" alt="轮式机器人的真实世界部署" width="1208" height="1228" loading="lazy" decoding="async"></a><figcaption>真实世界部署：我们训练好的策略在轮式机器人上运行，在干扰者中跟踪目标人物。</figcaption></figure>
+</div>
 
 ## 要点
 

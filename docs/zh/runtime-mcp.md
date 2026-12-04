@@ -3,15 +3,15 @@
 Runtime MCP 将智能体连接到**正在运行的 UnrealZoo 世界**，用于结构化场景检查和任务控制：发现 Actor、检查原生场景状态、采集视图、移动相机与角色、调用反射暴露的蓝图函数，以及放置受支持的资源。它属于 **UnrealCV Dev For UnrealZoo** 的运行时服务，不是 Unreal Editor 自动化服务器，也不替代 Gym 的观测／动作循环。
 
 <!-- feature-media:mcp -->
-## 原始图像与动画演示
+## 功能演示
 
-保留原始 GIF，不截断动画帧；展开各组截图可查看原始视角。这些素材展示上游示例，不代表所有运行时构建均具备相同能力。
+这些素材展示上游示例，不代表所有运行时构建均具备相同能力。
 
 ### 复杂场景导航
 
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/MCP_Scene_Nav_1080x576.gif"><img src="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/MCP_Scene_Nav_1080x576.gif" alt="复杂场景导航" width="1024" height="576" loading="lazy" decoding="async"></a><figcaption>复杂场景导航</figcaption></figure>
 
-<details><summary>查看原始截图 (7)</summary>
+<details><summary>截图 (7)</summary>
 <div class="uz-demo-grid">
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png"><img src="../../assets/feature-demos/mcp/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png" alt="第一人称视图：发现樱花树" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>第一人称视图：发现樱花树</figcaption></figure>
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/complex_scene_navigation/02_first_sakura_reached.png"><img src="../../assets/feature-demos/mcp/examples/complex_scene_navigation/02_first_sakura_reached.png" alt="抵达第一棵樱花树" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>抵达第一棵樱花树</figcaption></figure>
@@ -27,7 +27,7 @@ Runtime MCP 将智能体连接到**正在运行的 UnrealZoo 世界**，用于�
 
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/MCP_Scene_Caption_1080x576.gif"><img src="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/MCP_Scene_Caption_1080x576.gif" alt="多方向场景描述" width="1080" height="576" loading="lazy" decoding="async"></a><figcaption>多方向场景描述</figcaption></figure>
 
-<details><summary>查看原始截图 (6)</summary>
+<details><summary>截图 (6)</summary>
 <div class="uz-demo-grid">
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/north.png"><img src="../../assets/feature-demos/mcp/examples/scene_caption/north.png" alt="视角：北" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>视角：北</figcaption></figure>
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_caption/east.png"><img src="../../assets/feature-demos/mcp/examples/scene_caption/east.png" alt="视角：东" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>视角：东</figcaption></figure>
@@ -42,7 +42,7 @@ Runtime MCP 将智能体连接到**正在运行的 UnrealZoo 世界**，用于�
 
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/MCP_set_app_1080x576.gif"><img src="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/MCP_set_app_1080x576.gif" alt="角色外观切换" width="1080" height="576" loading="lazy" decoding="async"></a><figcaption>角色外观切换</figcaption></figure>
 
-<details><summary>查看原始截图 (10)</summary>
+<details><summary>截图 (10)</summary>
 <div class="uz-demo-grid">
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_02361BD7497A7A2B.png"><img src="../../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_02361BD7497A7A2B.png" alt="角色外观 1" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>角色外观 1</figcaption></figure>
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/change_character_appearance/scene_capture_camera0_0AFAD5F74A646BBB.png"><img src="../../assets/feature-demos/mcp/examples/change_character_appearance/scene_capture_camera0_0AFAD5F74A646BBB.png" alt="角色外观 2" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>角色外观 2</figcaption></figure>
@@ -61,7 +61,7 @@ Runtime MCP 将智能体连接到**正在运行的 UnrealZoo 世界**，用于�
 
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif"><img src="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif" alt="场景生成与多视角检查" width="960" height="540" loading="lazy" decoding="async"></a><figcaption>场景生成与多视角检查</figcaption></figure>
 
-<details><summary>查看原始截图 (7)</summary>
+<details><summary>截图 (7)</summary>
 <div class="uz-demo-grid">
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/00_pre_generation_top_down.png"><img src="../../assets/feature-demos/mcp/examples/scene_generation_demo/images/00_pre_generation_top_down.png" alt="生成前：俯视图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>生成前：俯视图</figcaption></figure>
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/examples/scene_generation_demo/images/01_top_down.png"><img src="../../assets/feature-demos/mcp/examples/scene_generation_demo/images/01_top_down.png" alt="生成后：俯视图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>生成后：俯视图</figcaption></figure>
@@ -235,6 +235,6 @@ curl -i -N http://127.0.0.1:29998/mcp \
 
 HTTP 成功状态并不能证明工具执行成功：还需检查 JSON-RPC 错误或工具结果（包括存在时的 `isError`），再验证相关运行时状态。由于服务端实现未公开，无法据此保证具体错误字符串或支持的工具集合。
 
-## 来源与验证范围
+## 参考资料
 
-本指南综合核对了当前 [Runtime MCP 仓库](https://github.com/unrealcv/unrealcv-runtime-mcp/tree/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3)、其[工具参考](https://github.com/unrealcv/unrealcv-runtime-mcp/blob/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/reference.md)、[gym 功能公告](https://github.com/UnrealZoo/unrealzoo-gym/blob/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/README.md)和较旧的 [UnrealCV 在线指南](https://docs.unrealcv.org/en/latest/unrealcv_plus/runtime-mcp.html)。源码、配置和结构定义检查不等于模拟器冒烟测试：此次文档审计没有运行 Unreal Engine 会话、执行工具、测试导航或采集图像。
+参考：[Runtime MCP 仓库](https://github.com/unrealcv/unrealcv-runtime-mcp/tree/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3)、其[工具参考](https://github.com/unrealcv/unrealcv-runtime-mcp/blob/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/reference.md)、[gym 功能公告](https://github.com/UnrealZoo/unrealzoo-gym/blob/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/README.md)和较旧的 [UnrealCV 在线指南](https://docs.unrealcv.org/en/latest/unrealcv_plus/runtime-mcp.html)。具体工具、导航与采集能力应在目标运行环境中验证。

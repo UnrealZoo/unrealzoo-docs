@@ -15,6 +15,6 @@
 
 ## 示例
 
-![](assets/2bc5a3e693fc.png)
+<figure class="uz-doc-figure"><img src="../assets/2bc5a3e693fc.png" alt="导航系统示例" width="1400" height="998" loading="lazy" decoding="async"></figure>
 
-![地面被 Nav mesh 覆盖（绿色区域），进一步利用 navmesh modifier 将该区域分割成不同颜色（仅在道路清晰可见的场景中）：智能体将优先使用粉色区域执行行人导航任务，而蓝色区域将优先用于驾驶导航任务。](assets/578bc19e9113.png)
+<figure class="uz-doc-figure"><img src="../assets/578bc19e9113.png" alt="地面被 Nav mesh 覆盖（绿色区域），进一步利用 navmesh modifier 将该区域分割成不同颜色（仅在道路清晰可见的场景中）：智能体将优先使用粉色区域执行行人导航任务，而蓝色区域将优先用于驾驶导航任务。" width="1400" height="1006" loading="lazy" decoding="async"><figcaption>地面被 Nav mesh 覆盖（绿色区域），进一步利用 navmesh modifier 将该区域分割成不同颜色（仅在道路清晰可见的场景中）：智能体将优先使用粉色区域执行行人导航任务，而蓝色区域将优先用于驾驶导航任务。</figcaption></figure>

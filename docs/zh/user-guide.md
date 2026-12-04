@@ -1,6 +1,6 @@
 # UnrealZoo 用户指南
 
-> 执行示例已按 gym `v3.1` 源码静态核对。使用 Python >=3.9，并从该分支安装；依赖固定为 `gym==0.10.9`、`unrealcv==1.3.2`。地图 JSON 应匹配下载的二进制包；源码存在平台字段不代表每个平台都有已发布的二进制。下方 v3.0 配置示例是历史迁移说明，不是当前包清单。本次未验证实际仿真执行。另见[快速开始](getting-started.md)、[版本兼容](version-compatibility.md)、[当前示例索引](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/README.md)及 [UnrealCV 运行时能力检查](unrealcv.md)。
+> gym `v3.1` 分支使用 Python >=3.9，并从该分支安装；依赖固定为 `gym==0.10.9`、`unrealcv==1.3.2`。地图 JSON 应匹配下载的二进制包；源码存在平台字段不代表每个平台都有已发布的二进制。下方 v3.0 配置示例是历史迁移说明，不是当前包清单。另见[快速开始](getting-started.md)、[版本兼容](version-compatibility.md)、[当前示例索引](https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/example/README.md)及 [UnrealCV 运行时能力检查](unrealcv.md)。
 
 **历史版本**: v3.0-stage
 **最后更新**: 2026-04-15<br>

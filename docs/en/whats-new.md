@@ -58,7 +58,7 @@ The recommended v3.1 UE5.7 package is approximately **70 GB**.
 ### 2024-12: Paper Release
 -  Paper: [UnrealZoo: Enriching Photo-realistic Virtual Worlds for Embodied AI](https://arxiv.org/abs/2412.20977)
 -  Website: [unrealzoo.github.io](https://unrealzoo.github.io/)
--  Scene documentation: [Scene Gallery](scene-gallery.md) (migrated from Notion)
+-  Scene documentation: [Scene Gallery](scene-gallery.md)
 
 ### 2025-01: UE5.6 Full Environment Package
 -  100+ scenes, 67GB full package

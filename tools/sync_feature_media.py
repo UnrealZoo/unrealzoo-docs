@@ -122,10 +122,12 @@ def main():
         mcp_entries.append((group,en,zh,animated,stills))
     video = media('mcp','artifacts/runtime_mcp_scene_generation.mp4','generation','Original scene-generation video','原始场景生成视频')
 
-    def figure(entry,lang):
+    def figure(entry,lang,gallery=False):
         src = ('../' if lang=='en' else '../../')+entry['local'] if 'local' in entry else entry['url']
         caption = html.escape(entry[lang],quote=True)
-        return (f'<figure class="uz-demo"><a href="{entry["url"]}">'
+        classes = 'uz-demo uz-media-card' if gallery else 'uz-demo'
+        frame = ' class="uz-media-frame"' if gallery else ''
+        return (f'<figure class="{classes}"><a{frame} href="{entry["url"]}">'
                 f'<img src="{src}" alt="{caption}" width="{entry["width"]}" height="{entry["height"]}" loading="lazy" decoding="async"></a>'
                 f'<figcaption>{caption}</figcaption></figure>')
 
@@ -133,17 +135,25 @@ def main():
         for group,(page,en_anchor,zh_anchor) in GROUPS.items():
             p = ROOT/f'docs/{lang}/{page}.md'
             entries = [entry for key,entry in gym_entries if key==group]
-            body = '\n'.join(figure(entry,lang) for entry in entries)
+            grouped = len(entries) > 1 and group != 'lidar'
+            if group == 'parkour':
+                overview = figure(entries[0],lang)
+                pair = '\n'.join(figure(entry,lang,gallery=True) for entry in entries[1:])
+                body = overview + '\n<div class="uz-media-grid" data-columns="2">\n' + pair + '\n</div>'
+            else:
+                body = '\n'.join(figure(entry,lang,gallery=grouped) for entry in entries)
+                if grouped:
+                    body = f'<div class="uz-media-grid" data-columns="{len(entries)}">\n{body}\n</div>'
             p.write_text(replace_block(p.read_text(),group,body,en_anchor if lang=='en' else zh_anchor))
         sections = []
         for group,en,zh,animated,stills in mcp_entries:
-            summary = 'Original screenshots' if lang=='en' else '查看原始截图'
+            summary = 'Screenshots' if lang=='en' else '截图'
             sections.append(f'### {en if lang=="en" else zh}\n\n'+figure(animated,lang)+'\n\n'+
                             f'<details><summary>{summary} ({len(stills)})</summary>\n<div class="uz-demo-grid">\n'+
                             '\n'.join(figure(entry,lang) for entry in stills)+'\n</div>\n</details>')
         sections.append(f'[{video[lang]}]({video["url"]})')
-        heading = '## Original visual demonstrations' if lang=='en' else '## 原始图像与动画演示'
-        note = ('Original GIFs are embedded without frame truncation. Expand each screenshot gallery for the source views. These examples illustrate upstream demonstrations, not guaranteed capabilities of every runtime build.' if lang=='en' else '保留原始 GIF，不截断动画帧；展开各组截图可查看原始视角。这些素材展示上游示例，不代表所有运行时构建均具备相同能力。')
+        heading = '## Demonstrations' if lang=='en' else '## 功能演示'
+        note = ('These examples illustrate upstream demonstrations, not guaranteed capabilities of every runtime build.' if lang=='en' else '这些素材展示上游示例，不代表所有运行时构建均具备相同能力。')
         body = heading+'\n\n'+note+'\n\n'+'\n\n'.join(sections)
         p = ROOT/f'docs/{lang}/runtime-mcp.md'
         anchor = '## Availability and prerequisites' if lang=='en' else '## 可用范围与前置条件'

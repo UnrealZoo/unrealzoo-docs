@@ -133,8 +133,10 @@ The control period is `timestep * control_decimation`: Go1 and MicroDuck default
 
 <!-- feature-media:parkour -->
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif" alt="Go1 Parkour: third-person and depth views" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Go1 Parkour: third-person and depth views</figcaption></figure>
-<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif" alt="Go1 Parkour: third-person view" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Go1 Parkour: third-person view</figcaption></figure>
-<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif" alt="Go1 Parkour: depth observation" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Go1 Parkour: depth observation</figcaption></figure>
+<div class="uz-media-grid" data-columns="2">
+<figure class="uz-demo uz-media-card"><a class="uz-media-frame" href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif" alt="Go1 Parkour: third-person view" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Go1 Parkour: third-person view</figcaption></figure>
+<figure class="uz-demo uz-media-card"><a class="uz-media-frame" href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif" alt="Go1 Parkour: depth observation" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Go1 Parkour: depth observation</figcaption></figure>
+</div>
 <!-- /feature-media:parkour -->
 
 Install the PyTorch extra first. This offline checkpoint load/inference check does not need a running UE server:
@@ -185,7 +187,7 @@ For learning rather than playback, follow the separate [Go1 PPO guide](https://g
 
 The UE trainer steps independent MuJoCo models on CPU; the neural policy may use CPU or CUDA. NullRHI removes rendering, not CPU physics. The v2 task requires matching plugin endpoints and is limited to static scenes, excluding shared dynamic props, robot-to-robot collisions, and visual RL. The separate `train_go1.py` native MJLab/MuJoCo Warp baseline is not UE training and does not establish UE throughput or checkpoint compatibility. Measure stepping/reset capacity before scaling; no universal real-time rate or GPU count is promised here.
 
-## Troubleshooting and verification boundary
+## Troubleshooting
 
 | Symptom | Check |
 | --- | --- |
@@ -197,4 +199,4 @@ The UE trainer steps independent MuJoCo models on CPU; the neural policy may use
 | Automatic launch fails | Check `UnrealEnv`, the setting's platform-specific executable, permissions, and the actual binary version. The bundled Linux/macOS paths are not proof of compatible build availability. |
 | Keyboard/dashboard unavailable | Use a session with input/display access; for the unified demo choose fixed-command `checkpoint` mode, or disable the Parkour dashboard with `--no-visualize-observation`. |
 
-The commands and options in this page were checked against source and isolated argument parsers. **No simulator, checkpoint inference, GPU performance, or robot behavior was run or validated as part of this documentation audit.** Consult the linked upstream guides for deeper configuration and diagnostics rather than assuming source compatibility proves runtime success.
+Source compatibility alone does not establish runtime success. Validate checkpoint inference, camera observations, collisions, and hardware performance in the target environment; consult the linked upstream guides for configuration and diagnostics.

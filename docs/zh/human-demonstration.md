@@ -19,12 +19,35 @@
 
 我们展示了一些由人类控制器采集的不同身体形态的示例视频。
 
-<video controls playsinline preload="metadata" width="640" src="../../assets/human_humanDemonstration.mp4" style="max-width:100%"></video>
-
-<video controls playsinline preload="metadata" width="640" src="../../assets/Car_humanDemonstration.mp4" style="max-width:100%"></video>
-
-<video controls playsinline preload="metadata" width="640" src="../../assets/Drone_humanDemonstration.mp4" style="max-width:100%"></video>
-
-<video controls playsinline preload="metadata" width="640" src="../../assets/MotorBike_humanDemonstration.mp4" style="max-width:100%"></video>
-
-<video controls playsinline preload="metadata" width="640" src="../../assets/Robot_humanDemonstration.mp4" style="max-width:100%"></video>
+<div class="uz-media-grid" data-columns="4">
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls playsinline preload="metadata" width="1280" height="720" src="../../assets/human_humanDemonstration.mp4"></video>
+    </div>
+    <figcaption>人类</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls playsinline preload="metadata" width="1280" height="720" src="../../assets/Car_humanDemonstration.mp4"></video>
+    </div>
+    <figcaption>汽车</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls playsinline preload="metadata" width="1280" height="720" src="../../assets/Drone_humanDemonstration.mp4"></video>
+    </div>
+    <figcaption>无人机</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls playsinline preload="metadata" width="1280" height="720" src="../../assets/MotorBike_humanDemonstration.mp4"></video>
+    </div>
+    <figcaption>摩托车</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls playsinline preload="metadata" width="1280" height="720" src="../../assets/Robot_humanDemonstration.mp4"></video>
+    </div>
+    <figcaption>机器人</figcaption>
+  </figure>
+</div>

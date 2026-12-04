@@ -133,8 +133,10 @@ finally:
 
 <!-- feature-media:parkour -->
 <figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif" alt="Go1 跑酷：第三人称与深度视图" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Go1 跑酷：第三人称与深度视图</figcaption></figure>
-<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif" alt="Go1 跑酷：第三人称视图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Go1 跑酷：第三人称视图</figcaption></figure>
-<figure class="uz-demo"><a href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif" alt="Go1 跑酷：深度观测" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Go1 跑酷：深度观测</figcaption></figure>
+<div class="uz-media-grid" data-columns="2">
+<figure class="uz-demo uz-media-card"><a class="uz-media-frame" href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_third_person.gif" alt="Go1 跑酷：第三人称视图" width="640" height="360" loading="lazy" decoding="async"></a><figcaption>Go1 跑酷：第三人称视图</figcaption></figure>
+<figure class="uz-demo uz-media-card"><a class="uz-media-frame" href="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif"><img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour_depth.gif" alt="Go1 跑酷：深度观测" width="480" height="270" loading="lazy" decoding="async"></a><figcaption>Go1 跑酷：深度观测</figcaption></figure>
+</div>
 <!-- /feature-media:parkour -->
 
 先安装 PyTorch 可选依赖。以下离线检查会加载检查点并进行推理，不需要运行 UE 服务：
@@ -185,7 +187,7 @@ X、Esc 或 Ctrl+C 可结束场景并清理生成的机器人。修改地图或�
 
 UE 训练器在 CPU 上步进各自独立的 MuJoCo 模型，神经网络策略可在 CPU 或 CUDA 上运行。NullRHI 只移除渲染，不会将物理计算移出 CPU。第二版任务要求匹配的插件端点，且仅面向静态场景，不包含共享动态道具、机器人之间的碰撞或视觉强化学习。独立的 `train_go1.py` 原生 MJLab/MuJoCo Warp 基线不是 UE 训练，其吞吐量或检查点兼容性不能推及 UE。扩容前请实测步进与重置能力；本指南不承诺通用实时速率或固定 GPU 数量。
 
-## 故障排查与验证边界
+## 故障排查
 
 | 现象 | 检查方法 |
 | --- | --- |
@@ -197,4 +199,4 @@ UE 训练器在 CPU 上步进各自独立的 MuJoCo 模型，神经网络策略�
 | 自动启动失败 | 检查 `UnrealEnv`、配置中的平台专属可执行文件、权限与实际版本。自带 Linux/macOS 路径不代表兼容版本已发布。 |
 | 键盘或面板不可用 | 使用具备输入／显示权限的会话；统一演示可选择固定指令的 `checkpoint` 模式，跑酷可用 `--no-visualize-observation` 关闭面板。 |
 
-本页命令与选项已对照源码并使用隔离的参数解析器核对。**本次文档审查未运行或验证仿真器、检查点推理、GPU 性能或机器人行为。** 更深入的配置与诊断请参考链接中的上游指南，不应将源码兼容性等同于运行成功。
+源码兼容性并不代表运行成功。请在目标环境中验证检查点推理、相机观测、碰撞与硬件性能；具体配置和诊断方法见相应上游指南。

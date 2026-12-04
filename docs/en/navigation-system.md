@@ -16,6 +16,6 @@ BP_functions with Navigation system
 
 Example:
 
-![](assets/b97282fe1bda.png)
+<figure class="uz-doc-figure"><img src="../assets/b97282fe1bda.png" alt="Navigation system example" width="1400" height="998" loading="lazy" decoding="async"></figure>
 
-![The ground is covered by Nav mesh(Green area), we further utilize the navmesh modifier to segment the area into different colors(only in the scene with clear roads): The agents will prioritize using the pink area for pedestrian navigation tasks, while the blue area will be prioritized for driving navigation tasks.](assets/2ba74938f65c.png)
+<figure class="uz-doc-figure"><img src="../assets/2ba74938f65c.png" alt="The ground is covered by Nav mesh(Green area), we further utilize the navmesh modifier to segment the area into different colors(only in the scene with clear roads): The agents will prioritize using the pink area for pedestrian navigation tasks, while the blue area will be prioritized for driving navigation tasks." width="1400" height="1006" loading="lazy" decoding="async"><figcaption>The ground is covered by Nav mesh(Green area), we further utilize the navmesh modifier to segment the area into different colors(only in the scene with clear roads): The agents will prioritize using the pink area for pedestrian navigation tasks, while the blue area will be prioritized for driving navigation tasks.</figcaption></figure>

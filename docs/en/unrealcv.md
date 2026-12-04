@@ -1,8 +1,8 @@
 # UnrealCV+
 
-## Verified command contract
+## Client and server compatibility
 
-Checked against UnrealZoo-Gym `v3.1` and UnrealCV client `1.3.2` / default source branch `5.2`. The served [latest open-source command reference](https://docs.unrealcv.org/en/latest/reference/commands.html) and [UnrealCV Dev for UnrealZoo](https://docs.unrealcv.org/en/latest/unrealcv_plus/overview.html) are separate contracts; the latter is development-only unless a command is also in the former. Neither installing a client nor using a newer Python method upgrades a packaged server. Latest served docs can differ from the default Git branch.
+This guide uses UnrealZoo-Gym `v3.1`, UnrealCV client `1.3.2`, and UnrealCV source branch `5.2`. The served [latest open-source command reference](https://docs.unrealcv.org/en/latest/reference/commands.html) and [UnrealCV Dev for UnrealZoo](https://docs.unrealcv.org/en/latest/unrealcv_plus/overview.html) are separate contracts; the latter is development-only unless a command is also in the former. Neither installing a client nor using a newer Python method upgrades a packaged server. Latest served docs can differ from the default Git branch.
 
 > 📌 Usage guidance of UnrealCV+.
 
@@ -74,19 +74,69 @@ unrealcv.client.disconnect()
 
 We enhanced the overall image rendering speed by up to 120%.
 
-| UnrealCV | UnrealCV+ |
-|---|---|
-| <video controls loop muted playsinline preload="none" title="UnrealCV" poster="../assets/ucvplus_color_old.jpg" src="../assets/ucvplus_color_old.mp4" style="max-width:100%;border-radius:6px"></video> | <video controls loop muted playsinline preload="none" title="UnrealCV+" poster="../assets/ucvplus_color_new.jpg" src="../assets/ucvplus_color_new.mp4" style="max-width:100%;border-radius:6px"></video> |
-| <video controls loop muted playsinline preload="none" title="UnrealCV" poster="../assets/ucvplus_color_old_labeled.jpg" src="../assets/ucvplus_color_old_labeled.mp4" style="max-width:100%;border-radius:6px"></video> | <video controls loop muted playsinline preload="none" title="UnrealCV+" poster="../assets/ucvplus_color_new_labeled.jpg" src="../assets/ucvplus_color_new_labeled.mp4" style="max-width:100%;border-radius:6px"></video> |
+<div class="uz-media-grid" data-columns="2" style="--uz-media-ratio: 4 / 3">
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="UnrealCV" poster="../assets/ucvplus_color_old.jpg" src="../assets/ucvplus_color_old.mp4" width="640" height="480"></video>
+    </div>
+    <figcaption>UnrealCV · RGB</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="UnrealCV+" poster="../assets/ucvplus_color_new.jpg" src="../assets/ucvplus_color_new.mp4" width="640" height="480"></video>
+    </div>
+    <figcaption>UnrealCV+ · RGB</figcaption>
+  </figure>
+</div>
+
+<div class="uz-media-grid" data-columns="2" style="--uz-media-ratio: 4 / 3">
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="UnrealCV" poster="../assets/ucvplus_color_old_labeled.jpg" src="../assets/ucvplus_color_old_labeled.mp4" width="640" height="480"></video>
+    </div>
+    <figcaption>UnrealCV · Mask</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="UnrealCV+" poster="../assets/ucvplus_color_new_labeled.jpg" src="../assets/ucvplus_color_new_labeled.mp4" width="640" height="480"></video>
+    </div>
+    <figcaption>UnrealCV+ · Mask</figcaption>
+  </figure>
+</div>
 
 ### Multi-agent Interaction Speed (UnrealCV vs. UnrealCV+)
 
 Improving FPS in multi-agent settings can effectively enhance the training and inference of vision-based multi-agent models.
 
-| 8 players + UnrealCV | 8 players + UnrealCV+ |
-|---|---|
-| <video controls loop muted playsinline preload="none" title="8 players + UnrealCV" poster="../assets/ucvplus_multi_old.jpg" src="../assets/ucvplus_multi_old.mp4" style="max-width:100%;border-radius:6px"></video> | <video controls loop muted playsinline preload="none" title="8 players + UnrealCV+" poster="../assets/ucvplus_multi_new.jpg" src="../assets/ucvplus_multi_new.mp4" style="max-width:100%;border-radius:6px"></video> |
-| <video controls loop muted playsinline preload="none" title="8 players + UnrealCV" poster="../assets/ucvplus_multi_mask_old.jpg" src="../assets/ucvplus_multi_mask_old.mp4" style="max-width:100%;border-radius:6px"></video> | <video controls loop muted playsinline preload="none" title="8 players + UnrealCV+" poster="../assets/ucvplus_multi_mask_new.jpg" src="../assets/ucvplus_multi_mask_new.mp4" style="max-width:100%;border-radius:6px"></video> |
+<div class="uz-media-grid" data-columns="2" style="--uz-media-ratio: 4 / 3">
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="8 players + UnrealCV" poster="../assets/ucvplus_multi_old.jpg" src="../assets/ucvplus_multi_old.mp4" width="320" height="240"></video>
+    </div>
+    <figcaption>8 players · UnrealCV · RGB</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="8 players + UnrealCV+" poster="../assets/ucvplus_multi_new.jpg" src="../assets/ucvplus_multi_new.mp4" width="320" height="240"></video>
+    </div>
+    <figcaption>8 players · UnrealCV+ · RGB</figcaption>
+  </figure>
+</div>
+
+<div class="uz-media-grid" data-columns="2" style="--uz-media-ratio: 4 / 3">
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="8 players + UnrealCV" poster="../assets/ucvplus_multi_mask_old.jpg" src="../assets/ucvplus_multi_mask_old.mp4" width="320" height="240"></video>
+    </div>
+    <figcaption>8 players · UnrealCV · Mask</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls loop muted playsinline preload="none" title="8 players + UnrealCV+" poster="../assets/ucvplus_multi_mask_new.jpg" src="../assets/ucvplus_multi_mask_new.mp4" width="320" height="240"></video>
+    </div>
+    <figcaption>8 players · UnrealCV+ · Mask</figcaption>
+  </figure>
+</div>
 
 ---
 
@@ -186,7 +236,7 @@ api.unmount_pak(pak_path)
 
 Panoramic camera capture generates 360-degree equirectangular images from a point in your scene, useful for VR previews and virtual tours.
 
-![](assets/b6761932f19a.jpg)
+<figure class="uz-doc-figure"><img src="../assets/b6761932f19a.jpg" alt="" width="640" height="480" loading="lazy" decoding="async"></figure>
 
 #### Usage
 
@@ -234,7 +284,7 @@ api.capture_panoramic(cam_id, 'C:/captures/panoramic.exr')
 
 The C++ video recording pipeline provides high-performance capture with configurable settings for large-scale generation workflows. Frame rate is dynamically controlled based on in-game time dilation.
 
-![](assets/81d43ff3deef.jpg)
+<figure class="uz-doc-figure"><img src="../assets/81d43ff3deef.jpg" alt="" width="640" height="480" loading="lazy" decoding="async"></figure>
 
 #### Usage
 

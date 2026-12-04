@@ -56,7 +56,7 @@
 ### 2024-12：论文发布
 - 论文：[UnrealZoo: Enriching Photo-realistic Virtual Worlds for Embodied AI](https://arxiv.org/abs/2412.20977)
 - 网站：[unrealzoo.github.io](https://unrealzoo.github.io/)
-- 场景文档：[场景画廊](scene-gallery.md)，已从 Notion 迁移。
+- 场景文档：[场景画廊](scene-gallery.md)。
 
 ### 2025-01：UE5.6 完整环境包
 - 100+ 场景、67GB 完整包

@@ -19,12 +19,35 @@ Game on!
 
 We show some exmplar videos with different bodies collected by human controller.
 
-<video controls playsinline preload="metadata" width="640" src="../assets/human_humanDemonstration.mp4" style="max-width:100%"></video>
-
-<video controls playsinline preload="metadata" width="640" src="../assets/Car_humanDemonstration.mp4" style="max-width:100%"></video>
-
-<video controls playsinline preload="metadata" width="640" src="../assets/Drone_humanDemonstration.mp4" style="max-width:100%"></video>
-
-<video controls playsinline preload="metadata" width="640" src="../assets/MotorBike_humanDemonstration.mp4" style="max-width:100%"></video>
-
-<video controls playsinline preload="metadata" width="640" src="../assets/Robot_humanDemonstration.mp4" style="max-width:100%"></video>
+<div class="uz-media-grid" data-columns="4">
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls playsinline preload="metadata" width="1280" height="720" src="../assets/human_humanDemonstration.mp4"></video>
+    </div>
+    <figcaption>Human</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls playsinline preload="metadata" width="1280" height="720" src="../assets/Car_humanDemonstration.mp4"></video>
+    </div>
+    <figcaption>Car</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls playsinline preload="metadata" width="1280" height="720" src="../assets/Drone_humanDemonstration.mp4"></video>
+    </div>
+    <figcaption>Drone</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls playsinline preload="metadata" width="1280" height="720" src="../assets/MotorBike_humanDemonstration.mp4"></video>
+    </div>
+    <figcaption>Motorbike</figcaption>
+  </figure>
+  <figure class="uz-media-card">
+    <div class="uz-media-frame">
+      <video controls playsinline preload="metadata" width="1280" height="720" src="../assets/Robot_humanDemonstration.mp4"></video>
+    </div>
+    <figcaption>Robot</figcaption>
+  </figure>
+</div>
