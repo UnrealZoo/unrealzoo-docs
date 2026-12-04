@@ -22,51 +22,96 @@ UnrealZoo provides a wide collection of photorealistic, richly varied environmen
 
 Below are examples of the tracking agents' first-person views in four kinds of scenes:
 
-📌Interior Scenes:
+GIF previews are uniformly resized to 256 × 256 pixels and sampled at 10 fps, without shortening the original recordings. [Full-resolution recordings](notion/7df1c9d9-fc7c-4ea6-8f4b-62720c4f6945.md).
+
+### Interior scenes
 
 Agents deal with frequent low-level obstacles and narrow pathways, testing their occlusion handling and precise movements.
 
-<video controls loop muted playsinline preload="none" title="Offline UndergroundParking" poster="../assets/avt_interior_1.jpg" src="../assets/avt_interior_1.mp4" style="max-width:100%;border-radius:6px"></video>
+<div class="uz-avt-grid" data-category="interior">
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_interior_1.gif" alt="Underground Parking" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Underground Parking</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_interior_2.gif" alt="Bunker" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Bunker</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_interior_3.gif" alt="LV Soul Cave" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>LV Soul Cave</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_interior_4.gif" alt="Storage House" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Storage House</figcaption>
+  </figure>
+</div>
 
-<video controls loop muted playsinline preload="none" title="Offline Bunker" poster="../assets/avt_interior_2.jpg" src="../assets/avt_interior_2.mp4" style="max-width:100%;border-radius:6px"></video>
-
-<video controls loop muted playsinline preload="none" title="LV Soul Cave" poster="../assets/avt_interior_3.jpg" src="../assets/avt_interior_3.mp4" style="max-width:100%;border-radius:6px"></video>
-
-<video controls loop muted playsinline preload="none" title="Offline Storagehouse" poster="../assets/avt_interior_4.jpg" src="../assets/avt_interior_4.mp4" style="max-width:100%;border-radius:6px"></video>
-
-📌Palaces:
+### Palace scenes
 
 Agents face multi-level structures and intricate designs, where mastering spatial awareness is essential.
 
-<video controls loop muted playsinline preload="none" title="Brass Gardens" poster="../assets/avt_palaces_1.jpg" src="../assets/avt_palaces_1.mp4" style="max-width:100%;border-radius:6px"></video>
+<div class="uz-avt-grid" data-category="palaces">
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_palaces_1.gif" alt="Brass Gardens" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Brass Gardens</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_palaces_2.gif" alt="Eastern Garden" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Eastern Garden</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_palaces_3.gif" alt="Western Garden" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Western Garden</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_palaces_4.gif" alt="Modular Sci-Fi" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Modular Sci-Fi</figcaption>
+  </figure>
+</div>
 
-<video controls loop muted playsinline preload="none" title="Eastern Garden" poster="../assets/avt_palaces_2.jpg" src="../assets/avt_palaces_2.mp4" style="max-width:100%;border-radius:6px"></video>
-
-<video controls loop muted playsinline preload="none" title="Offline Western Garden" poster="../assets/avt_palaces_3.jpg" src="../assets/avt_palaces_3.mp4" style="max-width:100%;border-radius:6px"></video>
-
-<video controls loop muted playsinline preload="none" title="Offline Modular SciFi Season" poster="../assets/avt_palaces_4.jpg" src="../assets/avt_palaces_4.mp4" style="max-width:100%;border-radius:6px"></video>
-
-📌Wilds:
+### Wild environments
 
 Irregular terrains and changing light conditions simulate outdoor tracking under unpredictable conditions.
 
-<video controls loop muted playsinline preload="none" title="Output" poster="../assets/avt_wilds_1.jpg" src="../assets/avt_wilds_1.mp4" style="max-width:100%;border-radius:6px"></video>
+<div class="uz-avt-grid" data-category="wilds">
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_wilds_1.gif" alt="Desert Map" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Desert Map</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_wilds_2.gif" alt="Greek Island" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Greek Island</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_wilds_3.gif" alt="EF Gus" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>EF Gus</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_wilds_4.gif" alt="Snow Map" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Snow Map</figcaption>
+  </figure>
+</div>
 
-<video controls loop muted playsinline preload="none" title="Offline Greek Island" poster="../assets/avt_wilds_2.jpg" src="../assets/avt_wilds_2.mp4" style="max-width:100%;border-radius:6px"></video>
-
-<video controls loop muted playsinline preload="none" title="EF Gus" poster="../assets/avt_wilds_3.jpg" src="../assets/avt_wilds_3.mp4" style="max-width:100%;border-radius:6px"></video>
-
-<video controls loop muted playsinline preload="none" title="Offline SnowMap" poster="../assets/avt_wilds_4.jpg" src="../assets/avt_wilds_4.mp4" style="max-width:100%;border-radius:6px"></video>
-
-📌Modern Scenes:
+### Modern environments
 
 These high-fidelity scenes represent real-world environments, such as Factories and parking lots, requiring agents to adapt to detailed and dense surroundings.
 
-<video controls loop muted playsinline preload="none" title="Offline Industrial Area" poster="../assets/avt_modern_1.jpg" src="../assets/avt_modern_1.mp4" style="max-width:100%;border-radius:6px"></video>
-
-<video controls loop muted playsinline preload="none" title="Offline Downtown West" poster="../assets/avt_modern_2.jpg" src="../assets/avt_modern_2.mp4" style="max-width:100%;border-radius:6px"></video>
-
-<video controls loop muted playsinline preload="none" title="ContainerYard Day" poster="../assets/avt_modern_3.jpg" src="../assets/avt_modern_3.mp4" style="max-width:100%;border-radius:6px"></video>
-
-<video controls loop muted playsinline preload="none" title="Offline Suburb" poster="../assets/avt_modern_4.jpg" src="../assets/avt_modern_4.mp4" style="max-width:100%;border-radius:6px"></video>
-
+<div class="uz-avt-grid" data-category="modern">
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_modern_1.gif" alt="Industrial Area" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Industrial Area</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_modern_2.gif" alt="Downtown West" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Downtown West</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_modern_3.gif" alt="Container Yard" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Container Yard</figcaption>
+  </figure>
+  <figure>
+    <img src="https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/9e23fad024fcebfae8f65a78e024dbcbc390833e/media/active-visual-tracking/avt_modern_4.gif" alt="Suburb" width="256" height="256" loading="lazy" decoding="async">
+    <figcaption>Suburb</figcaption>
+  </figure>
+</div>
