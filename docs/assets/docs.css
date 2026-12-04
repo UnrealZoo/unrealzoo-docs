@@ -59,6 +59,49 @@
   .md-typeset .uz-workflows { grid-template-columns: 1fr; }
   .md-typeset .uz-workflow { padding: .85rem; }
 }
+/* Equal-size, same-category tracking GIF comparisons (always 2 × 2). */
+.md-typeset .uz-avt-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .9rem;
+  width: 100%;
+  max-width: calc(512px + .9rem);
+  margin: 1.2rem auto 2rem;
+}
+.md-typeset .uz-avt-grid figure {
+  display: block;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--uz-border);
+  border-radius: .35rem;
+  overflow: hidden;
+  background: var(--uz-surface);
+  box-sizing: border-box;
+}
+.md-typeset .uz-avt-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  border-radius: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.md-typeset .uz-avt-grid figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.8em;
+  margin: 0;
+  padding: .4em;
+  font-size: .7rem;
+  line-height: 1.45;
+  text-align: center;
+  box-sizing: border-box;
+}
 @media print {
   .md-typeset .uz-workflows { display: block; }
   .md-typeset .uz-workflow { break-inside: avoid; margin-bottom: .7rem; }
