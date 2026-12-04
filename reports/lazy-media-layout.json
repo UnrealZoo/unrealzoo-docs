@@ -1,0 +1,393 @@
+{
+  "method": "Browser image requests blocked, then unblocked and real images reloaded; compare image and figure dimensions.",
+  "cases": [
+    {
+      "viewport": 1440,
+      "lang": "en/",
+      "page": "mujoco",
+      "before": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif",
+          "loaded": false,
+          "w": 720,
+          "h": 405.875,
+          "fw": 720,
+          "fh": 448.875
+        }
+      ],
+      "after": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif",
+          "loaded": true,
+          "w": 720,
+          "h": 405.875,
+          "fw": 720,
+          "fh": 448.875
+        }
+      ],
+      "max_delta_px": 0,
+      "overflow": false
+    },
+    {
+      "viewport": 1440,
+      "lang": "en/",
+      "page": "runtime-mcp",
+      "before": [
+        {
+          "src": "http://127.0.0.1:8000/assets/feature-demos/mcp/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png",
+          "loaded": false,
+          "w": 278.328125,
+          "h": 173.953125,
+          "fw": 278.328125,
+          "fh": 216.953125
+        },
+        {
+          "src": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif",
+          "loaded": false,
+          "w": 720,
+          "h": 405.875,
+          "fw": 720,
+          "fh": 448.875
+        }
+      ],
+      "after": [
+        {
+          "src": "http://127.0.0.1:8000/assets/feature-demos/mcp/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png",
+          "loaded": true,
+          "w": 278.328125,
+          "h": 173.953125,
+          "fw": 278.328125,
+          "fh": 216.953125
+        },
+        {
+          "src": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif",
+          "loaded": true,
+          "w": 720,
+          "h": 405.875,
+          "fw": 720,
+          "fh": 448.875
+        }
+      ],
+      "max_delta_px": 0.0,
+      "overflow": false
+    },
+    {
+      "viewport": 1440,
+      "lang": "en/",
+      "page": "perception-and-customization",
+      "before": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif",
+          "loaded": false,
+          "w": 720,
+          "h": 405.875,
+          "fw": 720,
+          "fh": 448.875
+        }
+      ],
+      "after": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif",
+          "loaded": true,
+          "w": 720,
+          "h": 405.875,
+          "fw": 720,
+          "fh": 448.875
+        }
+      ],
+      "max_delta_px": 0,
+      "overflow": false
+    },
+    {
+      "viewport": 1440,
+      "lang": "zh/",
+      "page": "mujoco",
+      "before": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif",
+          "loaded": false,
+          "w": 720,
+          "h": 405.875,
+          "fw": 720,
+          "fh": 448.875
+        }
+      ],
+      "after": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif",
+          "loaded": true,
+          "w": 720,
+          "h": 405.875,
+          "fw": 720,
+          "fh": 448.875
+        }
+      ],
+      "max_delta_px": 0,
+      "overflow": false
+    },
+    {
+      "viewport": 1440,
+      "lang": "zh/",
+      "page": "runtime-mcp",
+      "before": [
+        {
+          "src": "http://127.0.0.1:8000/assets/feature-demos/mcp/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png",
+          "loaded": false,
+          "w": 278.328125,
+          "h": 173.953125,
+          "fw": 278.328125,
+          "fh": 216.953125
+        },
+        {
+          "src": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif",
+          "loaded": false,
+          "w": 720,
+          "h": 405.875,
+          "fw": 720,
+          "fh": 448.875
+        }
+      ],
+      "after": [
+        {
+          "src": "http://127.0.0.1:8000/assets/feature-demos/mcp/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png",
+          "loaded": true,
+          "w": 278.328125,
+          "h": 173.953125,
+          "fw": 278.328125,
+          "fh": 216.953125
+        },
+        {
+          "src": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif",
+          "loaded": true,
+          "w": 720,
+          "h": 405.875,
+          "fw": 720,
+          "fh": 448.875
+        }
+      ],
+      "max_delta_px": 0.0,
+      "overflow": false
+    },
+    {
+      "viewport": 1440,
+      "lang": "zh/",
+      "page": "perception-and-customization",
+      "before": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif",
+          "loaded": false,
+          "w": 720,
+          "h": 405.875,
+          "fw": 720,
+          "fh": 448.875
+        }
+      ],
+      "after": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif",
+          "loaded": true,
+          "w": 720,
+          "h": 405.875,
+          "fw": 720,
+          "fh": 448.875
+        }
+      ],
+      "max_delta_px": 0,
+      "overflow": false
+    },
+    {
+      "viewport": 390,
+      "lang": "en/",
+      "page": "mujoco",
+      "before": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif",
+          "loaded": false,
+          "w": 358,
+          "h": 202.25,
+          "fw": 358,
+          "fh": 245.25
+        }
+      ],
+      "after": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif",
+          "loaded": true,
+          "w": 358,
+          "h": 202.25,
+          "fw": 358,
+          "fh": 245.25
+        }
+      ],
+      "max_delta_px": 0,
+      "overflow": false
+    },
+    {
+      "viewport": 390,
+      "lang": "en/",
+      "page": "runtime-mcp",
+      "before": [
+        {
+          "src": "http://127.0.0.1:8000/assets/feature-demos/mcp/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png",
+          "loaded": false,
+          "w": 332,
+          "h": 207.5,
+          "fw": 332,
+          "fh": 250.5
+        },
+        {
+          "src": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif",
+          "loaded": false,
+          "w": 358,
+          "h": 202.25,
+          "fw": 358,
+          "fh": 245.25
+        }
+      ],
+      "after": [
+        {
+          "src": "http://127.0.0.1:8000/assets/feature-demos/mcp/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png",
+          "loaded": true,
+          "w": 332,
+          "h": 207.5,
+          "fw": 332,
+          "fh": 250.5
+        },
+        {
+          "src": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif",
+          "loaded": true,
+          "w": 358,
+          "h": 202.25,
+          "fw": 358,
+          "fh": 245.25
+        }
+      ],
+      "max_delta_px": 0,
+      "overflow": false
+    },
+    {
+      "viewport": 390,
+      "lang": "en/",
+      "page": "perception-and-customization",
+      "before": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif",
+          "loaded": false,
+          "w": 358,
+          "h": 202.25,
+          "fw": 358,
+          "fh": 245.25
+        }
+      ],
+      "after": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif",
+          "loaded": true,
+          "w": 358,
+          "h": 202.25,
+          "fw": 358,
+          "fh": 245.25
+        }
+      ],
+      "max_delta_px": 0,
+      "overflow": false
+    },
+    {
+      "viewport": 390,
+      "lang": "zh/",
+      "page": "mujoco",
+      "before": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif",
+          "loaded": false,
+          "w": 358,
+          "h": 202.25,
+          "fw": 358,
+          "fh": 245.25
+        }
+      ],
+      "after": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/mujoco_go1_parkour.gif",
+          "loaded": true,
+          "w": 358,
+          "h": 202.25,
+          "fw": 358,
+          "fh": 245.25
+        }
+      ],
+      "max_delta_px": 0,
+      "overflow": false
+    },
+    {
+      "viewport": 390,
+      "lang": "zh/",
+      "page": "runtime-mcp",
+      "before": [
+        {
+          "src": "http://127.0.0.1:8000/assets/feature-demos/mcp/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png",
+          "loaded": false,
+          "w": 332,
+          "h": 207.5,
+          "fw": 332,
+          "fh": 250.5
+        },
+        {
+          "src": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif",
+          "loaded": false,
+          "w": 358,
+          "h": 202.25,
+          "fw": 358,
+          "fh": 245.25
+        }
+      ],
+      "after": [
+        {
+          "src": "http://127.0.0.1:8000/assets/feature-demos/mcp/examples/complex_scene_navigation/01_initial_first_person_sakura_spotted.png",
+          "loaded": true,
+          "w": 332,
+          "h": 207.5,
+          "fw": 332,
+          "fh": 250.5
+        },
+        {
+          "src": "https://raw.githubusercontent.com/unrealcv/unrealcv-runtime-mcp/02d6e328c46689ef6c5a85e86d5a35fb4a74e9e3/artifacts/runtime_mcp_scene_generation.gif",
+          "loaded": true,
+          "w": 358,
+          "h": 202.25,
+          "fw": 358,
+          "fh": 245.25
+        }
+      ],
+      "max_delta_px": 0,
+      "overflow": false
+    },
+    {
+      "viewport": 390,
+      "lang": "zh/",
+      "page": "perception-and-customization",
+      "before": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif",
+          "loaded": false,
+          "w": 358,
+          "h": 202.25,
+          "fw": 358,
+          "fh": 245.25
+        }
+      ],
+      "after": [
+        {
+          "src": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/01f56d4180c8dba2f5ca65430a61cb59e76b2ba0/doc/figs/new_features/cine-focus-mqrc-demo-v4.gif",
+          "loaded": true,
+          "w": 358,
+          "h": 202.25,
+          "fw": 358,
+          "fh": 245.25
+        }
+      ],
+      "max_delta_px": 0,
+      "overflow": false
+    }
+  ]
+}

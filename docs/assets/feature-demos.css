@@ -1,9 +1,13 @@
 /* Original demo media: preserve aspect ratios and keep galleries readable. */
 .md-typeset .uz-demo {
-  margin: 1.2rem 0;
+  /* Do not inherit the theme's shrink-to-fit width while lazy images load. */
+  width: 100%;
+  max-width: 720px;
+  margin: 1.2rem auto;
 }
 .md-typeset .uz-demo img {
   display: block;
+  box-sizing: border-box;
   width: 100%;
   height: auto;
   border-radius: .35rem;
@@ -23,6 +27,7 @@
   margin-top: .8rem;
 }
 .md-typeset .uz-demo-grid .uz-demo {
+  max-width: none;
   margin: 0;
   min-width: 0;
 }
