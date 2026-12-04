@@ -59,13 +59,13 @@
   .md-typeset .uz-workflows { grid-template-columns: 1fr; }
   .md-typeset .uz-workflow { padding: .85rem; }
 }
-/* Equal-size, same-category tracking GIF comparisons (always 2 × 2). */
+/* Equal-size tracking GIFs: four across on desktop, two on phones, one on very narrow screens. */
 .md-typeset .uz-avt-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: .9rem;
   width: 100%;
-  max-width: calc(512px + .9rem);
+  max-width: calc(1024px + 2.7rem);
   margin: 1.2rem auto 2rem;
 }
 .md-typeset .uz-avt-grid figure {
@@ -101,6 +101,18 @@
   line-height: 1.45;
   text-align: center;
   box-sizing: border-box;
+}
+@media (max-width: 959px) {
+  .md-typeset .uz-avt-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: calc(512px + .9rem);
+  }
+}
+@media (max-width: 359px) {
+  .md-typeset .uz-avt-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 258px;
+  }
 }
 @media print {
   .md-typeset .uz-workflows { display: block; }
