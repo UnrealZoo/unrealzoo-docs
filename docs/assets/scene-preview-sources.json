@@ -12,7 +12,8 @@
       "mediaUid": "474e4a51-8868-4d92-9c3a-6979f913cdfe",
       "position": 0,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": false
+      "candidate": false,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-chinese-landscape.jpg"
     },
     "ContainerYard_Day": {
       "kind": "fab-example",
@@ -24,7 +25,8 @@
       "mediaUid": "d4f02727-8714-4e5e-9ed0-8ed3275f082c",
       "position": 9,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": true
+      "candidate": true,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-container-yard-day.jpg"
     },
     "ContainerYard_Night": {
       "kind": "fab-example",
@@ -36,7 +38,8 @@
       "mediaUid": "48d6d265-938b-4801-891f-beca2e67e42f",
       "position": 0,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": false
+      "candidate": false,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-container-yard-night.jpg"
     },
     "Demo_Roof": {
       "kind": "fab-example",
@@ -48,7 +51,8 @@
       "mediaUid": "1867bfd1-a666-4ed0-acdf-1ea4e2b75b37",
       "position": 0,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": true
+      "candidate": true,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-roof-city.jpg"
     },
     "Greek_Island": {
       "kind": "fab-example",
@@ -60,7 +64,8 @@
       "mediaUid": "755cb5cd-9510-4463-b51c-bc2d76f65165",
       "position": 9,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": true
+      "candidate": true,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-greek-island.jpg"
     },
     "Map_ChemicalPlant_1": {
       "kind": "fab-example",
@@ -72,7 +77,8 @@
       "mediaUid": "a1bf8589-91e4-4047-8959-9b3235c79660",
       "position": 5,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": true
+      "candidate": true,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-chemical-plant.jpg"
     },
     "MiddleEast": {
       "kind": "fab-example",
@@ -84,7 +90,8 @@
       "mediaUid": "839bdee5-c33c-4a3a-8c5f-34007cafe10b",
       "position": 0,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": true
+      "candidate": true,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-middle-east.jpg"
     },
     "Old_Town": {
       "kind": "fab-example",
@@ -96,7 +103,8 @@
       "mediaUid": "d1b4fdb7-78c4-45bd-a36e-d17ebae6473a",
       "position": 0,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": true
+      "candidate": true,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-old-town.jpg"
     },
     "SuburbNeighborhood_Day": {
       "kind": "fab-example",
@@ -108,7 +116,8 @@
       "mediaUid": "1e4c502d-7e63-430e-ae4f-6783d2691aed",
       "position": 7,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": false
+      "candidate": false,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-suburb-day.jpg"
     },
     "SuburbNeighborhood_Night": {
       "kind": "fab-example",
@@ -120,7 +129,8 @@
       "mediaUid": "665c4d01-c514-423a-a0e0-a144a3778929",
       "position": 2,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": false
+      "candidate": false,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-suburb-night.jpg"
     },
     "World Football Stadium": {
       "kind": "fab-example",
@@ -132,7 +142,8 @@
       "mediaUid": "58fc7594-383f-4788-9259-ccc61d1a4753",
       "position": 0,
       "retrievedAt": "2026-12-20T05:50:03.484927+00:00",
-      "candidate": false
+      "candidate": false,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-world-football-stadium.jpg"
     },
     "track_train": {
       "kind": "project-example",
@@ -141,7 +152,8 @@
       "imageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/v3.1/doc/figs/UE4_ExampleScene/track_train.png",
       "seller": "UnrealZoo",
       "retrievedAt": "2026-12-20T05:50:03.484927+00:00",
-      "candidate": false
+      "candidate": false,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/unrealzoo-track-train.png"
     }
   }
 }

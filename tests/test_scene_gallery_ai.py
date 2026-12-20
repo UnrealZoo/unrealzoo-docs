@@ -114,6 +114,17 @@ CHECKS = r"""
     check(cards()[3].querySelector('.sg-preview-source').textContent.includes(fixture.lang === 'zh' ? '官方示例图' : 'Official UnrealZoo'), 'official project example is distinct from Fab product preview');
     cards()[3].querySelector('.sg-name').click();
     check(modal.querySelector('.sg-preview-notice').textContent.includes(fixture.lang === 'zh' ? '官方项目仓库' : 'official UnrealZoo project'), 'project image modal identifies official repository provenance');
+    modal.querySelector('.sg-modal-close').click();
+    var publishedImage = 'https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/1234567890123456789012345678901234567890/docs/en/assets/scenes/fab-example.jpg';
+    payload.scenes[3].preview.publishedImageUrl = publishedImage;
+    root.querySelector('.sg-btn').click();
+    check(cards()[3].querySelector('.sg-thumb').src === publishedImage, 'pinned repository image is used without duplicating Pages assets');
+    cards()[3].querySelector('.sg-name').click();
+    check(modal.querySelector('.sg-modal-img').src === publishedImage, 'detail image uses the same immutable source');
+    modal.querySelector('.sg-modal-close').click();
+    payload.scenes[3].preview.publishedImageUrl = 'https://example.org/untrusted.jpg';
+    root.querySelector('.sg-btn').click();
+    check(cards()[3].querySelector('.sg-thumb').src !== 'https://example.org/untrusted.jpg', 'untrusted image override is ignored');
     document.getElementById('result').textContent = JSON.stringify({passed: passed});
   } catch (e) {
     document.getElementById('result').textContent = JSON.stringify({passed: passed, error: e.message});

@@ -95,6 +95,12 @@
         : (L.marketplace || 'Marketplace');
     }
 
+    function sceneImage(s) {
+      var remote = s.preview && s.preview.publishedImageUrl;
+      if (/^https:\/\/raw\.githubusercontent\.com\/UnrealZoo\/unrealzoo-docs\/[0-9a-f]{40}\/docs\/(?:en|zh)\/assets\/scenes\/[a-z0-9-]+\.(?:jpg|png)$/.test(remote || '')) return remote;
+      return assetBase + 'scenes/' + s.img;
+    }
+
     function previewCaption(s) {
       var info = s.preview || {};
       var project = info.kind === 'project-example';
@@ -286,7 +292,7 @@
 
       if (s.img) {
         var im = el('img', 'sg-modal-img');
-        im.src = assetBase + 'scenes/' + s.img;
+        im.src = sceneImage(s);
         im.alt = s.name;
         box.appendChild(im);
         var attribution = previewCaption(s);
@@ -423,7 +429,7 @@
         var card = el('div', 'sg-card');
         if (s.img) {
           var im = el('img', 'sg-thumb');
-          im.src = assetBase + 'scenes/' + s.img;
+          im.src = sceneImage(s);
           im.loading = 'lazy';
           im.alt = s.name;
           im.onclick = function () { openDetail(s); };

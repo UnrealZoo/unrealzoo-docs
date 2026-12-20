@@ -4,6 +4,12 @@ site_url: https://unrealzoo.site/doc/
 repo_url: https://github.com/UnrealZoo/unrealzoo-docs
 repo_name: UnrealZoo/unrealzoo-docs
 
+# New gallery examples are served from immutable repository URLs, keeping
+# original-quality source files in Git without exceeding the Pages budget.
+exclude_docs: |
+  **/assets/scenes/fab-*.jpg
+  **/assets/scenes/unrealzoo-track-train.png
+
 theme:
   name: material
   language: en
