@@ -70,6 +70,27 @@ class SceneAiSyncTests(unittest.TestCase):
             self.assertNotIn('Agent API', text)
             self.assertNotIn('Exact-name', text)
 
+    def test_confirmed_source_replaces_candidate_link_label(self):
+        text = '    | Map | Category | Scale | Style | Dynamics | Agents | Tasks | UE | Cost | Source | Preview | GenAI |\n    |---|---|---|---|---|---|---|---|---|---|---|---|\n    | `Demo` | Outside | Large | Modern | None | Human | Tracking | UE5 | Free | [Candidate Fab source (map association unverified)](' + self.url + ') | screenshot | ? |\n'
+        updated = self.mod.update_table(text, {'Demo': {'status': 'noai', 'fabUrl': self.url, 'reason': 'official-api'}}, 'en')
+        self.assertNotIn('Candidate', updated)
+        self.assertIn('[Marketplace](' + self.url + ')', updated)
+        self.assertIn('[No](' + self.url + ')', updated)
+
+    def test_maintainer_confirmed_associations_are_not_candidates(self):
+        mappings = json.loads((ROOT / 'tools/scene_fab_sources.json').read_text())['scenes']
+        names = {'ContainerYard_Day', 'Demo_Roof', 'Greek_Island', 'Map_ChemicalPlant_1', 'MiddleEast', 'Old_Town'}
+        for lang in ('en', 'zh'):
+            data = json.loads((ROOT / f'docs/assets/scenes-{lang}.json').read_text())
+            for scene in data['scenes']:
+                if scene['name'] not in names:
+                    continue
+                self.assertEqual(mappings[scene['name']]['mappingStatus'], 'confirmed')
+                self.assertEqual(scene['ai']['reason'], 'official-api')
+                self.assertFalse(scene['preview']['candidate'])
+                self.assertEqual(scene['ai']['status'], 'ai-allowed' if scene['name'] == 'ContainerYard_Day' else 'noai')
+            self.assertNotIn('candidate-source', json.dumps(data['scenes']))
+
     def test_missing_mapping_is_unknown(self):
         self.assertEqual(self.mod.ai_record({}, {})['status'], 'unknown')
 

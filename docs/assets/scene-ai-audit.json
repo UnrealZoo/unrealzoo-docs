@@ -4,14 +4,14 @@
   "catalogueRows": 110,
   "distinctSceneNames": 107,
   "rowCounts": {
-    "noai": 69,
-    "unknown": 16,
-    "ai-allowed": 25
+    "noai": 74,
+    "unknown": 10,
+    "ai-allowed": 26
   },
   "sceneCounts": {
-    "noai": 67,
-    "unknown": 16,
-    "ai-allowed": 24
+    "noai": 72,
+    "unknown": 10,
+    "ai-allowed": 25
   },
   "listings": [
     {

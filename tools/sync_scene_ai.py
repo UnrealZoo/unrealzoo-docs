@@ -93,9 +93,11 @@ def update_table(text, by_name, lang):
                 cells[10] = ' [' + words['aiCandidateSource'] + '](' + ai['fabUrl'] + ') '
             elif original:
                 cells[10] = ' UnrealZoo (self-developed) ' if lang == 'en' else ' UnrealZoo（自研） '
-            elif ai.get('fabUrl') and cells[10].strip() == '—':
+            elif ai.get('fabUrl') and (cells[10].strip() == '—' or words['aiCandidateSource'] in cells[10]):
                 link_label = 'Marketplace' if lang == 'en' else '市场链接'
                 cells[10] = ' [' + link_label + '](' + ai['fabUrl'] + ') '
+            if not candidate:
+                cells[11] = cells[11].replace('Fab product example (candidate source)', 'Fab product example').replace('Fab 商品示例图（候选来源）', 'Fab 商品示例图')
             if len(cells) == 13:
                 line = '|'.join(cells).rstrip() + ' ' + value + ' |'
             elif len(cells) == 14:

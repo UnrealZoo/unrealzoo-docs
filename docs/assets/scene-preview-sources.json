@@ -25,8 +25,10 @@
       "mediaUid": "d4f02727-8714-4e5e-9ed0-8ed3275f082c",
       "position": 9,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": true,
-      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-container-yard-day.jpg"
+      "candidate": false,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-container-yard-day.jpg",
+      "associationConfirmedAt": "2026-12-20",
+      "associationConfirmedBy": "UnrealZoo maintainer"
     },
     "ContainerYard_Night": {
       "kind": "fab-example",
@@ -51,8 +53,10 @@
       "mediaUid": "1867bfd1-a666-4ed0-acdf-1ea4e2b75b37",
       "position": 0,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": true,
-      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-roof-city.jpg"
+      "candidate": false,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-roof-city.jpg",
+      "associationConfirmedAt": "2026-12-20",
+      "associationConfirmedBy": "UnrealZoo maintainer"
     },
     "Greek_Island": {
       "kind": "fab-example",
@@ -64,8 +68,10 @@
       "mediaUid": "755cb5cd-9510-4463-b51c-bc2d76f65165",
       "position": 9,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": true,
-      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-greek-island.jpg"
+      "candidate": false,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-greek-island.jpg",
+      "associationConfirmedAt": "2026-12-20",
+      "associationConfirmedBy": "UnrealZoo maintainer"
     },
     "Map_ChemicalPlant_1": {
       "kind": "fab-example",
@@ -77,8 +83,10 @@
       "mediaUid": "a1bf8589-91e4-4047-8959-9b3235c79660",
       "position": 5,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": true,
-      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-chemical-plant.jpg"
+      "candidate": false,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-chemical-plant.jpg",
+      "associationConfirmedAt": "2026-12-20",
+      "associationConfirmedBy": "UnrealZoo maintainer"
     },
     "MiddleEast": {
       "kind": "fab-example",
@@ -90,8 +98,10 @@
       "mediaUid": "839bdee5-c33c-4a3a-8c5f-34007cafe10b",
       "position": 0,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": true,
-      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-middle-east.jpg"
+      "candidate": false,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-middle-east.jpg",
+      "associationConfirmedAt": "2026-12-20",
+      "associationConfirmedBy": "UnrealZoo maintainer"
     },
     "Old_Town": {
       "kind": "fab-example",
@@ -103,8 +113,10 @@
       "mediaUid": "d1b4fdb7-78c4-45bd-a36e-d17ebae6473a",
       "position": 0,
       "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
-      "candidate": true,
-      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-old-town.jpg"
+      "candidate": false,
+      "publishedImageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-old-town.jpg",
+      "associationConfirmedAt": "2026-12-20",
+      "associationConfirmedBy": "UnrealZoo maintainer"
     },
     "SuburbNeighborhood_Day": {
       "kind": "fab-example",
