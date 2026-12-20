@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 1,
+  "catalogue": "https://unrealzoo.site/doc/scene-gallery/",
+  "scope": "Base asset packages only. Unresolved map aliases do not inherit permission from similar names.",
+  "scenes": {
+    "Abandoned District": {
+      "fabUrl": "https://www.fab.com/listings/4ccbe6b7-241a-4c84-84f4-bd223e86a3a0",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/scans-urban-abandoned-district-day-night-scene",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Ancient Ruins": {
+      "fabUrl": "https://www.fab.com/listings/27ab1216-d3d0-4b1b-b423-b589903ab857",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/ancient-ruins-modular-bonus-sounds",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Arctic": {
+      "fabUrl": "https://www.fab.com/listings/9b40e070-a087-411b-99c2-4a7d290ff338",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/brushify-arctic-pack",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Asian Medieval City": {
+      "fabUrl": "https://www.fab.com/listings/cebef7c2-a093-42e0-a3ce-dcd7c06317da",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/modular-asian-medieval-city",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Asian Temple Pack": {
+      "fabUrl": "https://www.fab.com/listings/db0d10ca-2b9e-4027-bc27-5cd845f12602",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/asian-temple-pack-by-meshingun-studio",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Bazaar": {
+      "fabUrl": "https://www.fab.com/listings/cff79d2c-4b55-45a2-80fc-960193a6dfd4",
+      "sourceUrl": "https://www.fab.com/listings/cff79d2c-4b55-45a2-80fc-960193a6dfd4",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Beach Wedding": {
+      "fabUrl": "https://www.fab.com/listings/d10745e1-1d03-4363-b42c-e7c2aedeb93e",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/ef-beach-wedding",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Bunker": {
+      "fabUrl": "https://www.fab.com/listings/8322737f-c90f-4c04-af40-9b84e7e672a2",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/product/bunker",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "ChemicalFactory": {
+      "fabUrl": "https://www.fab.com/listings/a70632d1-f2d2-4b4d-a621-0dc5c3b259fd",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/chemical-refinery-plant-environment-modular-factory-environment",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Chinese Landscape （navmesh  lost some area）": {
+      "fabUrl": "https://www.fab.com/listings/31cc29db-b125-40e4-9331-afa5cbf746f2",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/chinese-landscape-63-assets",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "ChineseWaterTown": {
+      "fabUrl": "https://www.fab.com/listings/cea96bd4-e20e-47ac-9f8c-1308ee9f1027",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/chinesewatertown-ver-1",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "City of Brass: Gardens": {
+      "fabUrl": "https://www.fab.com/listings/8224e77b-a274-4426-b073-977f47224ed8",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/c93f1fa73dad4adf9a3d09883d8c8dec",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "City of Brass: Palace": {
+      "fabUrl": "https://www.fab.com/listings/8224e77b-a274-4426-b073-977f47224ed8",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/c93f1fa73dad4adf9a3d09883d8c8dec",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "City of Brass: Streets": {
+      "fabUrl": "https://www.fab.com/listings/8224e77b-a274-4426-b073-977f47224ed8",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/c93f1fa73dad4adf9a3d09883d8c8dec",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "ContainerYard_Day": {
+      "fabUrl": null,
+      "sourceUrl": null,
+      "mappingMethod": "unresolved"
+    },
+    "ContainerYard_Day（crash）": {
+      "fabUrl": "https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/product/container-yard-environment-set",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "ContainerYard_Night": {
+      "fabUrl": "https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/container-yard-environment-set",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Courtyard": {
+      "fabUrl": "https://www.fab.com/listings/ecd3dc8a-5888-4421-91b5-a18390ed4828",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/modular-courtyard-1",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Demo_Roof": {
+      "fabUrl": null,
+      "sourceUrl": null,
+      "mappingMethod": "unresolved"
+    },
+    "Desert Ruins": {
+      "fabUrl": "https://www.fab.com/listings/c69962fc-d5aa-4c2a-bc73-828972a99cad",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/desert-ruins",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Downtown West": {
+      "fabUrl": "https://www.fab.com/listings/0faf8b5d-7a5f-4fee-a297-7a8efaba8896",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/6bb93c7515e148a1a0a0ec263db67d5b",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Dungeon （game mode bug）": {
+      "fabUrl": "https://www.fab.com/listings/bb39bae4-7f7a-4127-b07e-151cf52db0f6",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/product/dungeon-playable-demo-135-assets",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Edith Finch: Cannerylew": {
+      "fabUrl": "https://www.fab.com/listings/435b47c3-f298-4cbd-b39a-cc2a7ad8c3d9",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/ef-cannery-kingdom",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Edith Finch: House Grounds": {
+      "fabUrl": "https://www.fab.com/listings/a7a40aa6-0bea-4344-9af4-9705f2500a22",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/ef-grounds",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Edith Finch: LowPoly Kingdom": {
+      "fabUrl": "https://www.fab.com/listings/435b47c3-f298-4cbd-b39a-cc2a7ad8c3d9",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/ef-cannery-kingdom",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Egyptian Pyramid": {
+      "fabUrl": "https://www.fab.com/listings/c7d1c8c3-c3e1-4c3a-91dc-938deb0e2854",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/egyptian-pyramid-modular-kit-nanite",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "English College": {
+      "fabUrl": "https://www.fab.com/listings/374fb588-5711-41f1-a69b-4e60c95beea5",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/english-college-level-4-sample",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Fantasy Cave": {
+      "fabUrl": "https://www.fab.com/listings/73e0b9c2-e15e-409f-952e-59b038a57ad9",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/c42d6bbfa3bc4150b9970a1687e1cc41",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Fantasy Medieval Castle": {
+      "fabUrl": "https://www.fab.com/listings/0748515c-18e0-48bc-bcaf-d5e39e66bc46",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/fantasy-castle-kit",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "FlexibleRoom": {
+      "fabUrl": null,
+      "sourceUrl": null,
+      "mappingMethod": "unresolved"
+    },
+    "Forest Gas Station": {
+      "fabUrl": "https://www.fab.com/listings/ce0f0c71-7538-447b-889c-4adf51e16d5b",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/forest-gas-station",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Gothic Day": {
+      "fabUrl": "https://www.fab.com/listings/92987f7a-6ff7-4884-962b-4c41dddd4cc1",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/modular-gothic-fantasy-environment",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Gothic Night": {
+      "fabUrl": "https://www.fab.com/listings/92987f7a-6ff7-4884-962b-4c41dddd4cc1",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/product/modular-gothic-fantasy-environment",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Grass Hills": {
+      "fabUrl": "https://www.fab.com/listings/27ab1216-d3d0-4b1b-b423-b589903ab857",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/ancient-ruins-modular-bonus-sounds",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Greek Island": {
+      "fabUrl": "https://www.fab.com/listings/4c35232f-2c32-4db3-ad09-884af7ebf160",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/greek-island",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Greek_Island": {
+      "fabUrl": null,
+      "sourceUrl": null,
+      "mappingMethod": "unresolved"
+    },
+    "Holding Cells": {
+      "fabUrl": "https://www.fab.com/listings/a944970c-d3c3-4d3d-bbf4-49b6a60f64e0",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/qa-holding-cells",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Hospital": {
+      "fabUrl": "https://www.fab.com/listings/18af602a-366f-425e-9ee4-1772e162c24f",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/product/hospital-inside",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Industrial Hangar": {
+      "fabUrl": "https://www.fab.com/listings/843b02a2-efd6-4932-8959-291bec8733e3",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/industrial-area-hangar",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Infinity Blade: Castle (1)": {
+      "fabUrl": "https://www.fab.com/listings/032f50f2-292f-4e7a-a9c0-15b1337132c4",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/infinity-blade-castle",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Infinity Blade: Castle (2)": {
+      "fabUrl": "https://www.fab.com/listings/032f50f2-292f-4e7a-a9c0-15b1337132c4",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/infinity-blade-castle",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Infinity Blade: Temple (1)": {
+      "fabUrl": "https://www.fab.com/listings/286b710a-671b-4b53-a85a-4e7ad06fb04d",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/infinity-blade-temple",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Infinity Blade: Temple (2)": {
+      "fabUrl": "https://www.fab.com/listings/286b710a-671b-4b53-a85a-4e7ad06fb04d",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/infinity-blade-temple",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Infinity Blade: Temple (3)": {
+      "fabUrl": "https://www.fab.com/listings/286b710a-671b-4b53-a85a-4e7ad06fb04d",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/infinity-blade-temple",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "InfinityWeather-Desert": {
+      "fabUrl": "https://www.fab.com/listings/51b3043f-2bfa-498b-b84a-749b27d49093",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/infinity-weather",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "InfinityWeather-Rain": {
+      "fabUrl": "https://www.fab.com/listings/51b3043f-2bfa-498b-b84a-749b27d49093",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/infinity-weather",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "InfinityWeather-Snow": {
+      "fabUrl": "https://www.fab.com/listings/51b3043f-2bfa-498b-b84a-749b27d49093",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/infinity-weather",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Korean Traditional Palace": {
+      "fabUrl": "https://www.fab.com/listings/079b55e2-a4da-447e-92a6-b2027d4ccbe1",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/hwaseong-haenggung-korean-traditional-palace",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Lighthouse Island": {
+      "fabUrl": "https://www.fab.com/listings/9d141ed4-ba2e-4abd-b0b5-e331699d8990",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/lighthouse-island-high-quality-environment",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Lookout Tower": {
+      "fabUrl": "https://www.fab.com/listings/3340d712-649b-4788-bfc1-8137c1db4afa",
+      "sourceUrl": "https://www.fab.com/listings/3340d712-649b-4788-bfc1-8137c1db4afa",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Low Poly Medieval Interior": {
+      "fabUrl": "https://www.fab.com/listings/fda5dcde-95ce-4794-a960-6bc77eca19c0",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/low-poly-medieval-interior-and-constructions",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Map_ChemicalPlant_1": {
+      "fabUrl": null,
+      "sourceUrl": null,
+      "mappingMethod": "unresolved"
+    },
+    "Medieval Castle": {
+      "fabUrl": "https://www.fab.com/listings/451900df-be30-426a-81bf-fc610e9d28bb",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/product/medieval-castle-modular-vol",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Medieval Nature Environment": {
+      "fabUrl": "https://www.fab.com/listings/4cd36577-70b3-4c10-a63c-4943afbabf0b",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/modular-medieval-environment",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Medieval Town Daytime": {
+      "fabUrl": "https://www.fab.com/listings/9a10f51b-8844-45c9-89c5-7d4d43d75761",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/modular-medieval-town-with-interior",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Medieval Town Nighttime": {
+      "fabUrl": "https://www.fab.com/listings/9a10f51b-8844-45c9-89c5-7d4d43d75761",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/modular-medieval-town-with-interior",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Middle East": {
+      "fabUrl": "https://www.fab.com/listings/85cdf444-b566-433b-8f4f-361536361b0e",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/middle-east",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "MiddleEast": {
+      "fabUrl": null,
+      "sourceUrl": null,
+      "mappingMethod": "unresolved"
+    },
+    "Modular Building Set": {
+      "fabUrl": "https://www.fab.com/listings/474a0598-ed86-40b6-baa1-c801d96ef4ab",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/modular-building-set",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Modular Hotel Corridor": {
+      "fabUrl": "https://www.fab.com/listings/15b3bea1-376e-420e-9e96-db2fe1fd663c",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/hotel-corridor",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Modular Industrial Area": {
+      "fabUrl": "https://www.fab.com/listings/65bbacf0-4a79-45d5-b528-f07e42c972fd",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/modular-industrial-area",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Modular Neighborhood": {
+      "fabUrl": "https://www.fab.com/listings/2e5835c8-6e4b-4cae-aab9-85396e68401c",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/modular-neighborhood-pack",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Modular Old Town": {
+      "fabUrl": "https://www.fab.com/listings/82e45a3a-9ec3-4ecf-a22c-c016b5f6f9db",
+      "sourceUrl": "https://www.fab.com/listings/82e45a3a-9ec3-4ecf-a22c-c016b5f6f9db",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Modular SciFi Season 1": {
+      "fabUrl": "https://www.fab.com/listings/86913335-3c75-42bf-8404-54fe9d9d7396",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/modular-scifi-season-1-starter-bundle",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Modular SciFi Village": {
+      "fabUrl": "https://www.fab.com/listings/19a89859-a7aa-4b53-a62c-a1d95c3b6e3b",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/modular-sci-fi-village",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Modular Temple Plaza": {
+      "fabUrl": "https://www.fab.com/listings/8b01107f-b9c8-49a0-9dbe-26329ff5545a",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/modular-temple-plaza-4k-pbr",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Modular Urban City Asset Megapack": {
+      "fabUrl": "https://www.fab.com/listings/d86cf0c7-c9a8-47dc-8383-16f85fe8063a",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/modular-urban-city-asset-megapack",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Modular Victorian City": {
+      "fabUrl": "https://www.fab.com/listings/50463d32-7f10-4682-8adb-960aa8573f32",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/next-gen-modular-victorian-neoclassical-city-bundle-exterior-interior",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Museum Environment": {
+      "fabUrl": "https://www.fab.com/listings/32aca4d1-84c0-4ad9-950c-9dde7995dca8",
+      "sourceUrl": "https://www.fab.com/listings/32aca4d1-84c0-4ad9-950c-9dde7995dca8",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Old Factory": {
+      "fabUrl": "https://www.fab.com/listings/13c46455-e394-40bb-82a8-bd122c4ddeb5",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/product/old-factory-01",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Old_Town": {
+      "fabUrl": null,
+      "sourceUrl": null,
+      "mappingMethod": "unresolved"
+    },
+    "Opera House Kit": {
+      "fabUrl": "https://www.fab.com/listings/69c389ae-15ad-4eb8-9424-4daba6f11027",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/opera-house-kit",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Operating Room": {
+      "fabUrl": "https://www.fab.com/listings/d3c454fe-7174-42d6-ba04-137f6badabad",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/operating-room-pack?sessionInvalidated=true",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "ParkingLot （cannot load）": {
+      "fabUrl": "https://www.fab.com/listings/65947ae8-6d95-4c60-adba-588c1db13076",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/qa-modular-parking",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Pirate Stilt Village Island（navmesh unbuild）": {
+      "fabUrl": "https://www.fab.com/listings/c267d4e2-deb0-46cf-a36f-7ac66e7758a2",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/pirate-stilt-village-island-modular-pack",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Platformer factory （game mode bug）": {
+      "fabUrl": "https://www.fab.com/listings/0c02b374-69db-439a-bfe6-bafae331a861",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/side-scroller-modular-industrial-area",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Platformer Hangar": {
+      "fabUrl": "https://www.fab.com/listings/0c02b374-69db-439a-bfe6-bafae331a861",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/side-scroller-modular-industrial-area",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Post-Soviet Village": {
+      "fabUrl": "https://www.fab.com/listings/214992bc-8f89-4823-ab14-3ac2dd131e91",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/post-soviet-village",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Rocket Launch Command Center": {
+      "fabUrl": "https://www.fab.com/listings/26ec82c1-6af8-4dab-b240-513c10299d7d",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/rocket-launch-command-center",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Rocky Swampy Planet（navmesh lost some area）": {
+      "fabUrl": "https://www.fab.com/listings/9190e4a3-1f44-4715-a3a4-342846002b2c",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/modular-sci-fi-indoor-outdoor-environment-pack-rocky-swampy-planet",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Roof-City Pack": {
+      "fabUrl": "https://www.fab.com/listings/7b055ea3-2213-4441-a49c-0cdb0ba05e59",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/roof-city-pack",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "RuralAustralia(1)": {
+      "fabUrl": "https://www.fab.com/listings/1c1467ce-a2f5-4be1-8988-9069f90a8571",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/rural-australia",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "RuralAustralia(2)": {
+      "fabUrl": "https://www.fab.com/listings/1c1467ce-a2f5-4be1-8988-9069f90a8571",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/rural-australia",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "RuralAustralia(3)": {
+      "fabUrl": "https://www.fab.com/listings/1c1467ce-a2f5-4be1-8988-9069f90a8571",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/rural-australia",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Russian Winter Town": {
+      "fabUrl": "https://www.fab.com/listings/5bd7045e-b0ae-45a4-ab00-72b2060ab4c5",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/russian-winter-town",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "School Gym": {
+      "fabUrl": "https://www.fab.com/listings/2e6fa4c5-7d04-42fe-b6f8-a7660dc35039",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/school-gym",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Science Fiction Valley Town": {
+      "fabUrl": "https://www.fab.com/listings/2e7272b6-6aea-4ab4-a478-112f0cac2635",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/science-fiction-valley-town",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Soul Cave": {
+      "fabUrl": "https://www.fab.com/listings/75f42402-40bb-4a1b-b557-18e2c9604273",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/product/soul-cave",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Stone Pine Forest": {
+      "fabUrl": "https://www.fab.com/listings/c2e89dcc-b2e1-487a-9c11-b876ce4a9372",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/stone-pine-forest",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "StorageHouse": {
+      "fabUrl": "https://www.fab.com/listings/c20d8785-cee6-4c07-9ee7-6ed8d990fb84",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/storage-house-set",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "SuburbNeighborhood_Day": {
+      "fabUrl": "https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/suburb-neighborhood-house-pack-modular",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "SuburbNeighborhood_Night": {
+      "fabUrl": "https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/suburb-neighborhood-house-pack-modular",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Sunset Medieval Town": {
+      "fabUrl": "https://www.fab.com/listings/3b168493-061b-45fa-9693-0c7334a9b6c1",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/product/sunset-modular-medieval-brick-buildings",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Supermarket": {
+      "fabUrl": "https://www.fab.com/listings/fb1ce52d-e4a3-4c88-8fa9-cbb8cea40569",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/supermarket",
+      "mappingMethod": "exact-title-search"
+    },
+    "Swimming Pool": {
+      "fabUrl": "https://www.fab.com/listings/da38867c-4279-403f-b668-c3e52d8a0d9b",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/modular-swimming-pool-megapack",
+      "mappingMethod": "exact-title-search"
+    },
+    "Temples of Cambodia - Ruins": {
+      "fabUrl": "https://www.fab.com/listings/9211e1d8-16e7-4429-a1b3-e4ceb02018ab",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/vp-temples-of-cambodia-ruins-exterior-and-interior",
+      "mappingMethod": "exact-title-search"
+    },
+    "Tokyo Stylized Environment": {
+      "fabUrl": "https://www.fab.com/listings/9eec7a8a-b17c-4b89-a0d9-369a6ed5ac8c",
+      "sourceUrl": "https://www.fab.com/listings/9eec7a8a-b17c-4b89-a0d9-369a6ed5ac8c",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "track_train": {
+      "fabUrl": null,
+      "sourceUrl": null,
+      "mappingMethod": "unresolved"
+    },
+    "Ultimate Farming": {
+      "fabUrl": "https://www.fab.com/listings/b0041daf-350c-44b3-a23c-c58254f1d59d",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/ultimate-farming",
+      "mappingMethod": "exact-title-search"
+    },
+    "UnderGround Parking": {
+      "fabUrl": "https://www.fab.com/listings/9adeec18-6764-4eaf-b021-874292bf6bb4",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/zh-CN/product/atmospheric-modular-underground-car-park-hallways",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "University Classroom": {
+      "fabUrl": "https://www.fab.com/listings/cc8f8905-2252-4707-bc94-1b3299dea71d",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/university-classroom-interior-environment-school-room",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Venice-fast building": {
+      "fabUrl": "https://www.fab.com/listings/a6123fc7-2fa6-4350-a9cf-503a71e5e991",
+      "sourceUrl": "https://www.fab.com/listings/a6123fc7-2fa6-4350-a9cf-503a71e5e991",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Victorian Train Station": {
+      "fabUrl": "https://www.fab.com/listings/f6d06d4c-251a-464b-aaf0-3e68c8503582",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/victorian-train-station-and-railroad-modular-set",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Watermills": {
+      "fabUrl": "https://www.fab.com/listings/a2ab9a3c-4862-421a-8f58-47463695c6ba",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/product/watermills-nature-environment",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "WildWest": {
+      "fabUrl": "https://www.fab.com/listings/04238dfd-a5aa-4dec-8fd4-bbac8c9d3069",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/product/wild-west-city-wild-west-town-wild-west-sky-city-town",
+      "mappingMethod": "gallery-source-redirect"
+    },
+    "Winter Racing Track": {
+      "fabUrl": "https://www.fab.com/listings/5e4e3d9c-5198-4b7a-a39a-537f4af6183d",
+      "sourceUrl": "https://www.unrealengine.com/marketplace/product/racing-track-winter-landscape",
+      "mappingMethod": "exact-title-search"
+    },
+    "World Football Stadium": {
+      "fabUrl": null,
+      "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/world-soccer-stadium",
+      "mappingMethod": "unresolved"
+    }
+  }
+}

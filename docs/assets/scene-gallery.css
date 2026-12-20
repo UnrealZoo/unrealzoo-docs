@@ -127,6 +127,42 @@
   color: var(--md-default-fg-color--light, #555);
   white-space: nowrap;
 }
+/* Text identifies each state independently of color, including in dark mode. */
+.sg-ai-badge {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 6px;
+  padding: 2px 7px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  font-size: .65rem;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  color: var(--md-default-fg-color, #333);
+}
+.sg-ai-noai { border-inline-start: 4px solid #c87922; }
+.sg-ai-ai-allowed { border-inline-start: 4px solid #268b83; }
+.sg-ai-unknown { border-style: dashed; }
+.sg-ai-detail {
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  border: 1px solid var(--md-default-fg-color--lighter, #ccc);
+  border-radius: 8px;
+}
+.sg-ai-detail .sg-ai-badge { margin-top: 0; }
+.sg-ai-detail time { overflow-wrap: anywhere; }
+.sg-ai-disclaimer {
+  margin: 8px 0 0;
+  font-size: .75rem;
+  line-height: 1.5;
+  color: var(--md-default-fg-color, #333);
+}
+.sg-toolbar :is(input, select, button):focus-visible,
+.sg-name:focus-visible, .sg-more:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color, #087f8c);
+  outline-offset: 3px;
+}
 .sg-empty {
   grid-column: 1 / -1;
   padding: 30px 10px;

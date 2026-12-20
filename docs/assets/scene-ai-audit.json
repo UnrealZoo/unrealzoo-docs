@@ -1,0 +1,1926 @@
+{
+  "schemaVersion": 1,
+  "apiDocumentation": "https://www.fab.com/llms.txt",
+  "catalogueRows": 110,
+  "distinctSceneNames": 107,
+  "rowCounts": {
+    "noai": 68,
+    "unknown": 18,
+    "ai-allowed": 24
+  },
+  "sceneCounts": {
+    "noai": 66,
+    "unknown": 18,
+    "ai-allowed": 23
+  },
+  "listings": [
+    {
+      "fabUrl": "https://www.fab.com/listings/032f50f2-292f-4e7a-a9c0-15b1337132c4",
+      "httpStatus": 404,
+      "checkedAt": "2026-12-20T04:40:02.572965+00:00",
+      "data": {
+        "uid": null,
+        "title": null,
+        "isAiForbidden": null,
+        "isAiGenerated": null
+      },
+      "licenses": [],
+      "seller": null
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/04238dfd-a5aa-4dec-8fd4-bbac8c9d3069",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:48.589931+00:00",
+      "data": {
+        "uid": "04238dfd-a5aa-4dec-8fd4-bbac8c9d3069",
+        "title": "Wild West City (Wild West Town, Wild West Sky City, Steampunk Town, Steampunk)",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Sidearm Studios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/0748515c-18e0-48bc-bcaf-d5e39e66bc46",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:48.128993+00:00",
+      "data": {
+        "uid": "0748515c-18e0-48bc-bcaf-d5e39e66bc46",
+        "title": "Fantasy Medieval Castle Kit",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Denys Rutkovskyi"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/079b55e2-a4da-447e-92a6-b2027d4ccbe1",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:08.517138+00:00",
+      "data": {
+        "uid": "079b55e2-a4da-447e-92a6-b2027d4ccbe1",
+        "title": "KCISA -HWASEONG HAENGGUNG - Korean Traditional Palace",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "CC-BY",
+          "group": "cc",
+          "slug": "cc-by"
+        }
+      ],
+      "seller": "kcisa"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/0c02b374-69db-439a-bfe6-bafae331a861",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:58.473424+00:00",
+      "data": {
+        "uid": "0c02b374-69db-439a-bfe6-bafae331a861",
+        "title": "Platformer Modular factory",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Egx7"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/0faf8b5d-7a5f-4fee-a297-7a8efaba8896",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:32.908595+00:00",
+      "data": {
+        "uid": "0faf8b5d-7a5f-4fee-a297-7a8efaba8896",
+        "title": "Downtown West Modular Pack",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "PurePolygons"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/13c46455-e394-40bb-82a8-bd122c4ddeb5",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:47.671827+00:00",
+      "data": {
+        "uid": "13c46455-e394-40bb-82a8-bd122c4ddeb5",
+        "title": "Old Factory",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Bartosz Wozny"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/15b3bea1-376e-420e-9e96-db2fe1fd663c",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:27.037471+00:00",
+      "data": {
+        "uid": "15b3bea1-376e-420e-9e96-db2fe1fd663c",
+        "title": "Modular Hotel Corridor",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Env-Art Studio"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/18af602a-366f-425e-9ee4-1772e162c24f",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:58.525438+00:00",
+      "data": {
+        "uid": "18af602a-366f-425e-9ee4-1772e162c24f",
+        "title": "hospital inside",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Lemon balm"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/19a89859-a7aa-4b53-a62c-a1d95c3b6e3b",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:37.420154+00:00",
+      "data": {
+        "uid": "19a89859-a7aa-4b53-a62c-a1d95c3b6e3b",
+        "title": "Modular Sci-Fi village",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "A.R.M.S - Studio 5"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/1c1467ce-a2f5-4be1-8988-9069f90a8571",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:08.686125+00:00",
+      "data": {
+        "uid": "1c1467ce-a2f5-4be1-8988-9069f90a8571",
+        "title": "Rural Australia",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "UE Marketplace License",
+          "group": "legacy",
+          "slug": "legacy-uem"
+        }
+      ],
+      "seller": "Andrew Svanberg Hamilton"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/214992bc-8f89-4823-ab14-3ac2dd131e91",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:00.560201+00:00",
+      "data": {
+        "uid": "214992bc-8f89-4823-ab14-3ac2dd131e91",
+        "title": "Slavic Village",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "GeorgeShachnev"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/26ec82c1-6af8-4dab-b240-513c10299d7d",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:02.584096+00:00",
+      "data": {
+        "uid": "26ec82c1-6af8-4dab-b240-513c10299d7d",
+        "title": "Rocket Launch Command Center",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Nimikko"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/27ab1216-d3d0-4b1b-b423-b589903ab857",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:04.487588+00:00",
+      "data": {
+        "uid": "27ab1216-d3d0-4b1b-b423-b589903ab857",
+        "title": "Ancient Ruins (Ruins, Ancient Ruins, Modular Ruins, Fantasy Ruins)",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Sidearm Studios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/286b710a-671b-4b53-a85a-4e7ad06fb04d",
+      "httpStatus": 404,
+      "checkedAt": "2026-12-20T04:40:04.530308+00:00",
+      "data": {
+        "uid": null,
+        "title": null,
+        "isAiForbidden": null,
+        "isAiGenerated": null
+      },
+      "licenses": [],
+      "seller": null
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/2e5835c8-6e4b-4cae-aab9-85396e68401c",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:31.209318+00:00",
+      "data": {
+        "uid": "2e5835c8-6e4b-4cae-aab9-85396e68401c",
+        "title": "Modular Neighborhood Pack",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Dokyo"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/2e6fa4c5-7d04-42fe-b6f8-a7660dc35039",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:12.774256+00:00",
+      "data": {
+        "uid": "2e6fa4c5-7d04-42fe-b6f8-a7660dc35039",
+        "title": "School gym",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Tirgames Assets"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/2e7272b6-6aea-4ab4-a478-112f0cac2635",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:14.757454+00:00",
+      "data": {
+        "uid": "2e7272b6-6aea-4ab4-a478-112f0cac2635",
+        "title": "Science Fiction Valley Town",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Macbry"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/31cc29db-b125-40e4-9331-afa5cbf746f2",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:20.738288+00:00",
+      "data": {
+        "uid": "31cc29db-b125-40e4-9331-afa5cbf746f2",
+        "title": "Chinese Landscape / 63 Assets",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "PackDev"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/32aca4d1-84c0-4ad9-950c-9dde7995dca8",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:45.633011+00:00",
+      "data": {
+        "uid": "32aca4d1-84c0-4ad9-950c-9dde7995dca8",
+        "title": "Museum Environment Kit",
+        "isAiForbidden": false,
+        "isAiGenerated": true
+      },
+      "licenses": [
+        {
+          "name": "UEFN - Reference only",
+          "group": "standard",
+          "slug": "uefn-reference-only"
+        },
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "ArtcoreStudios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/3340d712-649b-4788-bfc1-8137c1db4afa",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:12.694819+00:00",
+      "data": {
+        "uid": "3340d712-649b-4788-bfc1-8137c1db4afa",
+        "title": "Lookout Tower",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "UEFN - Reference only",
+          "group": "standard",
+          "slug": "uefn-reference-only"
+        },
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "QuadArt"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/374fb588-5711-41f1-a69b-4e60c95beea5",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:44.079114+00:00",
+      "data": {
+        "uid": "374fb588-5711-41f1-a69b-4e60c95beea5",
+        "title": "English College Level 4 Sample",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "AccuCities"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:26.772994+00:00",
+      "data": {
+        "uid": "3a882c55-de05-4790-8d03-b1adc99da4bc",
+        "title": "Container Yard Environment Set",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Denys Rutkovskyi"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/3b168493-061b-45fa-9693-0c7334a9b6c1",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:25.733006+00:00",
+      "data": {
+        "uid": "3b168493-061b-45fa-9693-0c7334a9b6c1",
+        "title": "Sunset - Modular Medieval Brick Buildings",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "UE Marketplace License",
+          "group": "legacy",
+          "slug": "legacy-uem"
+        }
+      ],
+      "seller": "XS Gamestudios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/435b47c3-f298-4cbd-b39a-cc2a7ad8c3d9",
+      "httpStatus": 404,
+      "checkedAt": "2026-12-20T04:39:37.042698+00:00",
+      "data": {
+        "uid": null,
+        "title": null,
+        "isAiForbidden": null,
+        "isAiGenerated": null
+      },
+      "licenses": [],
+      "seller": null
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/451900df-be30-426a-81bf-fc610e9d28bb",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:16.803129+00:00",
+      "data": {
+        "uid": "451900df-be30-426a-81bf-fc610e9d28bb",
+        "title": "Medieval Castle Modular Vol 1",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "GameAssetFactory"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/474a0598-ed86-40b6-baa1-c801d96ef4ab",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:25.001845+00:00",
+      "data": {
+        "uid": "474a0598-ed86-40b6-baa1-c801d96ef4ab",
+        "title": "Modular Building Set",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "PurePolygons"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/4c35232f-2c32-4db3-ad09-884af7ebf160",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:54.223903+00:00",
+      "data": {
+        "uid": "4c35232f-2c32-4db3-ad09-884af7ebf160",
+        "title": "Greek Island",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Scale X"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/4ccbe6b7-241a-4c84-84f4-bd223e86a3a0",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:02.453841+00:00",
+      "data": {
+        "uid": "4ccbe6b7-241a-4c84-84f4-bd223e86a3a0",
+        "title": "Urban Abandoned District - Day/Night Scene",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Scans Factory"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/4cd36577-70b3-4c10-a63c-4943afbabf0b",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:18.868022+00:00",
+      "data": {
+        "uid": "4cd36577-70b3-4c10-a63c-4943afbabf0b",
+        "title": "Modular Medieval Environment (Medieval Castle, Medieval Houses, Medieval Church)",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "UEFN - Reference only",
+          "group": "standard",
+          "slug": "uefn-reference-only"
+        },
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "FreshCan"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/50463d32-7f10-4682-8adb-960aa8573f32",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:43.620415+00:00",
+      "data": {
+        "uid": "50463d32-7f10-4682-8adb-960aa8573f32",
+        "title": "Next Gen Modular Victorian Neoclassical City [Bundle - Exterior & Interior]",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Procedural World Lab"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/51b3043f-2bfa-498b-b84a-749b27d49093",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:06.486996+00:00",
+      "data": {
+        "uid": "51b3043f-2bfa-498b-b84a-749b27d49093",
+        "title": "Infinity Weather",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "ImaginaryBlend"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/5bd7045e-b0ae-45a4-ab00-72b2060ab4c5",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:10.719761+00:00",
+      "data": {
+        "uid": "5bd7045e-b0ae-45a4-ab00-72b2060ab4c5",
+        "title": "Russian Winter Town",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "GeorgeShachnev"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/5e4e3d9c-5198-4b7a-a39a-537f4af6183d",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:50.643087+00:00",
+      "data": {
+        "uid": "5e4e3d9c-5198-4b7a-a39a-537f4af6183d",
+        "title": "\"Racing Track\" Winter Landscape",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "AleksandrIvanov"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/65947ae8-6d95-4c60-adba-588c1db13076",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:54.374749+00:00",
+      "data": {
+        "uid": "65947ae8-6d95-4c60-adba-588c1db13076",
+        "title": "QA Modular Parking",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "QAtmo"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/65bbacf0-4a79-45d5-b528-f07e42c972fd",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:29.153253+00:00",
+      "data": {
+        "uid": "65bbacf0-4a79-45d5-b528-f07e42c972fd",
+        "title": "Modular Industrial Area",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Next Level 3D"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/69c389ae-15ad-4eb8-9424-4daba6f11027",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:49.816980+00:00",
+      "data": {
+        "uid": "69c389ae-15ad-4eb8-9424-4daba6f11027",
+        "title": "Opera House Kit",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "UEFN - Reference only",
+          "group": "standard",
+          "slug": "uefn-reference-only"
+        },
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "ArtcoreStudios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:23.655253+00:00",
+      "data": {
+        "uid": "6cc4157f-3965-42c8-a5f7-7975b9c3c123",
+        "title": "Suburb Neighborhood House Pack (Modular)",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Finward Studios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/73e0b9c2-e15e-409f-952e-59b038a57ad9",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:46.112994+00:00",
+      "data": {
+        "uid": "73e0b9c2-e15e-409f-952e-59b038a57ad9",
+        "title": "Fantasy Cave Environment Set",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Denys Rutkovskyi"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/75f42402-40bb-4a1b-b557-18e2c9604273",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:16.872998+00:00",
+      "data": {
+        "uid": "75f42402-40bb-4a1b-b557-18e2c9604273",
+        "title": "Soul: Cave",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Epic Games"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/7b055ea3-2213-4441-a49c-0cdb0ba05e59",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:06.613549+00:00",
+      "data": {
+        "uid": "7b055ea3-2213-4441-a49c-0cdb0ba05e59",
+        "title": "Roof - City Pack",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "PolySphere Studio"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/8224e77b-a274-4426-b073-977f47224ed8",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:24.775609+00:00",
+      "data": {
+        "uid": "8224e77b-a274-4426-b073-977f47224ed8",
+        "title": "City of Brass: Environments",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "UppercutGames"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/82e45a3a-9ec3-4ecf-a22c-c016b5f6f9db",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:33.317499+00:00",
+      "data": {
+        "uid": "82e45a3a-9ec3-4ecf-a22c-c016b5f6f9db",
+        "title": "Modular Old Town",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "CropCraft Studios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/8322737f-c90f-4c04-af40-9b84e7e672a2",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:16.616153+00:00",
+      "data": {
+        "uid": "8322737f-c90f-4c04-af40-9b84e7e672a2",
+        "title": "Bunker",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Starlight Arts"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/843b02a2-efd6-4932-8959-291bec8733e3",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:00.521913+00:00",
+      "data": {
+        "uid": "843b02a2-efd6-4932-8959-291bec8733e3",
+        "title": "Industrial Area Hangar",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Kyrylo Sibiriakov"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/85cdf444-b566-433b-8f4f-361536361b0e",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:22.949873+00:00",
+      "data": {
+        "uid": "85cdf444-b566-433b-8f4f-361536361b0e",
+        "title": "Middle East",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Kyrylo Sibiriakov"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/86913335-3c75-42bf-8404-54fe9d9d7396",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:35.367484+00:00",
+      "data": {
+        "uid": "86913335-3c75-42bf-8404-54fe9d9d7396",
+        "title": "Modular SciFi Season 1 Starter Bundle",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "UE Marketplace License",
+          "group": "legacy",
+          "slug": "legacy-uem"
+        }
+      ],
+      "seller": "Jonathon Frederick"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/8b01107f-b9c8-49a0-9dbe-26329ff5545a",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:39.508255+00:00",
+      "data": {
+        "uid": "8b01107f-b9c8-49a0-9dbe-26329ff5545a",
+        "title": "Modular Temple Plaza 4k PBR",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "VoDoo Studios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/9190e4a3-1f44-4715-a3a4-342846002b2c",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:04.598480+00:00",
+      "data": {
+        "uid": "9190e4a3-1f44-4715-a3a4-342846002b2c",
+        "title": "Modular Sci-Fi Indoor/Outdoor environment pack - Rocky Swampy Planet",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "JessyStorm's Assets"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/9211e1d8-16e7-4429-a1b3-e4ceb02018ab",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:31.879175+00:00",
+      "data": {
+        "uid": "9211e1d8-16e7-4429-a1b3-e4ceb02018ab",
+        "title": "[VP] Temples of Cambodia - Ruins exterior and interior",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Scans Factory"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/92987f7a-6ff7-4884-962b-4c41dddd4cc1",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:52.227224+00:00",
+      "data": {
+        "uid": "92987f7a-6ff7-4884-962b-4c41dddd4cc1",
+        "title": "Modular Gothic/Fantasy Environment",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Stormcrow Studios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/9a10f51b-8844-45c9-89c5-7d4d43d75761",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:20.907601+00:00",
+      "data": {
+        "uid": "9a10f51b-8844-45c9-89c5-7d4d43d75761",
+        "title": "Modular Medieval Town with Interior",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Wily Pumpkin"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/9adeec18-6764-4eaf-b021-874292bf6bb4",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:38.001274+00:00",
+      "data": {
+        "uid": "9adeec18-6764-4eaf-b021-874292bf6bb4",
+        "title": "Atmospheric Modular Underground Car Park & Hallways",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Switchboard Studios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/9b40e070-a087-411b-99c2-4a7d290ff338",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:06.539781+00:00",
+      "data": {
+        "uid": "9b40e070-a087-411b-99c2-4a7d290ff338",
+        "title": "Brushify - Arctic Pack",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "JoeGarth"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/9d141ed4-ba2e-4abd-b0b5-e331699d8990",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:10.604049+00:00",
+      "data": {
+        "uid": "9d141ed4-ba2e-4abd-b0b5-e331699d8990",
+        "title": "Lighthouse Island / High Quality Environment",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "PackDev"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/9eec7a8a-b17c-4b89-a0d9-369a6ed5ac8c",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:33.914503+00:00",
+      "data": {
+        "uid": "9eec7a8a-b17c-4b89-a0d9-369a6ed5ac8c",
+        "title": "Tokyo Stylized Environment",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "shua"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/a2ab9a3c-4862-421a-8f58-47463695c6ba",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:46.582955+00:00",
+      "data": {
+        "uid": "a2ab9a3c-4862-421a-8f58-47463695c6ba",
+        "title": "Watermills / Nature Environment ( Watermills Nature Environment Nature Ruin )",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Leartes Studios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/a6123fc7-2fa6-4350-a9cf-503a71e5e991",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:42.470835+00:00",
+      "data": {
+        "uid": "a6123fc7-2fa6-4350-a9cf-503a71e5e991",
+        "title": "Venice - fast building",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Deelus"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/a70632d1-f2d2-4b4d-a621-0dc5c3b259fd",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:18.655619+00:00",
+      "data": {
+        "uid": "a70632d1-f2d2-4b4d-a621-0dc5c3b259fd",
+        "title": "Chemical Plant & Refinery Environment ( Refinery, Factory, Factory  Building )",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "FreshCan"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/a7a40aa6-0bea-4344-9af4-9705f2500a22",
+      "httpStatus": 404,
+      "checkedAt": "2026-12-20T04:39:39.511254+00:00",
+      "data": {
+        "uid": null,
+        "title": null,
+        "isAiForbidden": null,
+        "isAiGenerated": null
+      },
+      "licenses": [],
+      "seller": null
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/a944970c-d3c3-4d3d-bbf4-49b6a60f64e0",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:56.260954+00:00",
+      "data": {
+        "uid": "a944970c-d3c3-4d3d-bbf4-49b6a60f64e0",
+        "title": "QA Holding Cells",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "QAtmo"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/b0041daf-350c-44b3-a23c-c58254f1d59d",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:35.988819+00:00",
+      "data": {
+        "uid": "b0041daf-350c-44b3-a23c-c58254f1d59d",
+        "title": "Ultimate Farming",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "CropCraft Studios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/bb39bae4-7f7a-4127-b07e-151cf52db0f6",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:34.926886+00:00",
+      "data": {
+        "uid": "bb39bae4-7f7a-4127-b07e-151cf52db0f6",
+        "title": "Dungeon Environment / 135+ Assets",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "PackDev"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/c20d8785-cee6-4c07-9ee7-6ed8d990fb84",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:21.515690+00:00",
+      "data": {
+        "uid": "c20d8785-cee6-4c07-9ee7-6ed8d990fb84",
+        "title": "Storage House Set",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Oleksandr Sychov"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/c267d4e2-deb0-46cf-a36f-7ac66e7758a2",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:56.436582+00:00",
+      "data": {
+        "uid": "c267d4e2-deb0-46cf-a36f-7ac66e7758a2",
+        "title": "Pirate Stilt Village Island Modular Pack",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "UEFN - Reference only",
+          "group": "standard",
+          "slug": "uefn-reference-only"
+        },
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Scale Z"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/c2e89dcc-b2e1-487a-9c11-b876ce4a9372",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:19.478111+00:00",
+      "data": {
+        "uid": "c2e89dcc-b2e1-487a-9c11-b876ce4a9372",
+        "title": "Stone Pine Forest",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "MYTHRA TECH"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/c69962fc-d5aa-4c2a-bc73-828972a99cad",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:30.878459+00:00",
+      "data": {
+        "uid": "c69962fc-d5aa-4c2a-bc73-828972a99cad",
+        "title": "Desert Ruins",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "A. zoOmika"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/c7d1c8c3-c3e1-4c3a-91dc-938deb0e2854",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:41.502176+00:00",
+      "data": {
+        "uid": "c7d1c8c3-c3e1-4c3a-91dc-938deb0e2854",
+        "title": "Egyptian Pyramid Modular kit Nanite",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Macbry"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/cc8f8905-2252-4707-bc94-1b3299dea71d",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:40.056877+00:00",
+      "data": {
+        "uid": "cc8f8905-2252-4707-bc94-1b3299dea71d",
+        "title": "University Classroom Interior Environment / School Room ( Universities / Class )",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Mineart"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/ce0f0c71-7538-447b-889c-4adf51e16d5b",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:50.153264+00:00",
+      "data": {
+        "uid": "ce0f0c71-7538-447b-889c-4adf51e16d5b",
+        "title": "Forest Gas Station",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        }
+      ],
+      "seller": "Anastasia.I"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/cea96bd4-e20e-47ac-9f8c-1308ee9f1027",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:22.738595+00:00",
+      "data": {
+        "uid": "cea96bd4-e20e-47ac-9f8c-1308ee9f1027",
+        "title": "ChineseWaterTown Ver.1",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "JadePalaceGame"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/cebef7c2-a093-42e0-a3ce-dcd7c06317da",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:08.555443+00:00",
+      "data": {
+        "uid": "cebef7c2-a093-42e0-a3ce-dcd7c06317da",
+        "title": "Modular Asian Medieval City",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Scale X"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/cff79d2c-4b55-45a2-80fc-960193a6dfd4",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:12.634669+00:00",
+      "data": {
+        "uid": "cff79d2c-4b55-45a2-80fc-960193a6dfd4",
+        "title": "The Bazaar",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Meshingun Studio"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/d10745e1-1d03-4363-b42c-e7c2aedeb93e",
+      "httpStatus": 404,
+      "checkedAt": "2026-12-20T04:39:14.650072+00:00",
+      "data": {
+        "uid": null,
+        "title": null,
+        "isAiForbidden": null,
+        "isAiGenerated": null
+      },
+      "licenses": [],
+      "seller": null
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/d3c454fe-7174-42d6-ba04-137f6badabad",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:52.359330+00:00",
+      "data": {
+        "uid": "d3c454fe-7174-42d6-ba04-137f6badabad",
+        "title": "Operating Room Pack",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Arodora Studio"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/d86cf0c7-c9a8-47dc-8383-16f85fe8063a",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:41.561013+00:00",
+      "data": {
+        "uid": "d86cf0c7-c9a8-47dc-8383-16f85fe8063a",
+        "title": "Modular Urban City Asset Megapack",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Switchboard Studios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/da38867c-4279-403f-b668-c3e52d8a0d9b",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:29.831024+00:00",
+      "data": {
+        "uid": "da38867c-4279-403f-b668-c3e52d8a0d9b",
+        "title": "Modular Swimming Pool Megapack",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Switchboard Studios"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/db0d10ca-2b9e-4027-bc27-5cd845f12602",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:10.616934+00:00",
+      "data": {
+        "uid": "db0d10ca-2b9e-4027-bc27-5cd845f12602",
+        "title": "Asian Temple Pack",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Meshingun Studio"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/ecd3dc8a-5888-4421-91b5-a18390ed4828",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:39:28.821447+00:00",
+      "data": {
+        "uid": "ecd3dc8a-5888-4421-91b5-a18390ed4828",
+        "title": "Modular Courtyard 1.0",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Dan4eZ"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/f6d06d4c-251a-464b-aaf0-3e68c8503582",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:44.544427+00:00",
+      "data": {
+        "uid": "f6d06d4c-251a-464b-aaf0-3e68c8503582",
+        "title": "Victorian Train Station and Railroad Modular Set",
+        "isAiForbidden": false,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "Denys Rutkovskyi"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/fb1ce52d-e4a3-4c88-8fa9-cbb8cea40569",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:41:27.756019+00:00",
+      "data": {
+        "uid": "fb1ce52d-e4a3-4c88-8fa9-cbb8cea40569",
+        "title": "Supermarket",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "UE Marketplace License",
+          "group": "legacy",
+          "slug": "legacy-uem"
+        }
+      ],
+      "seller": "Wild Sparrow"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/fda5dcde-95ce-4794-a960-6bc77eca19c0",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T04:40:14.696895+00:00",
+      "data": {
+        "uid": "fda5dcde-95ce-4794-a960-6bc77eca19c0",
+        "title": "Low Poly Medieval Interior and Constructions",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "PolyArt3D"
+    }
+  ]
+}

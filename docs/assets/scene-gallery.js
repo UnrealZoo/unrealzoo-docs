@@ -60,6 +60,67 @@
   }).then(function (data) {
     L = data.labels || data;
     var scenes = data.scenes || [];
+    var zh = data.lang === 'zh';
+    var aiUsage = L.aiUsage || (zh ? 'AI使用' : 'AI usage');
+    var aiUnknown = L.aiUnknown || (zh ? '未知' : 'Unknown');
+    var aiLabels = {
+      'noai': L.aiNoAI || (zh ? 'NoAI（生成式AI限制）' : 'NoAI (generative AI restriction)'),
+      'ai-allowed': L.aiAllowed || (zh ? 'AI使用标记：Yes' : 'AI usage marker: Yes'),
+      'unknown': aiUnknown
+    };
+    var aiDisclaimer = L.aiDisclaimer || (zh
+      ? 'NoAI限制生成式AI用途；Yes仅为基础商品当前标记，不代表全部依赖或数据集发布授权。'
+      : 'NoAI restricts generative AI use; Yes is only the current base-product marker, not authorization for all dependencies or dataset publication.');
+
+    // Never infer permission from a missing or null isAiForbidden value.
+    function aiStatus(s) {
+      var status = s.ai && s.ai.status;
+      return status === 'noai' || status === 'ai-allowed' ? status : 'unknown';
+    }
+
+    function aiBadge(s) {
+      var status = aiStatus(s);
+      var badge = el('span', 'sg-ai-badge sg-ai-' + status, aiLabels[status]);
+      badge.title = aiUsage + ': ' + aiLabels[status] + '. ' + aiDisclaimer;
+      return badge;
+    }
+
+    function aiDetail(s) {
+      var info = s.ai || {};
+      var section = el('section', 'sg-ai-detail');
+      section.setAttribute('aria-label', aiUsage);
+      var statusRow = el('div', 'sg-modal-kv');
+      statusRow.appendChild(el('b', null, aiUsage + ':'));
+      statusRow.appendChild(aiBadge(s));
+      section.appendChild(statusRow);
+      var checked = el('div', 'sg-modal-kv');
+      checked.appendChild(el('b', null, (L.aiChecked || (zh ? '核查日期' : 'Checked')) + ':'));
+      if (typeof info.checkedAt === 'string' && !isNaN(Date.parse(info.checkedAt))) {
+        var time = el('time', null, info.checkedAt.slice(0, 10));
+        time.dateTime = info.checkedAt;
+        time.title = info.checkedAt;
+        checked.appendChild(time);
+      } else {
+        checked.appendChild(document.createTextNode(aiUnknown));
+      }
+      section.appendChild(checked);
+      var source = el('div', 'sg-modal-kv');
+      var sourceLabel = L.aiSource || (zh ? 'Fab来源' : 'Fab source');
+      source.appendChild(el('b', null, sourceLabel + ':'));
+      // Only audited, canonical Fab listing URLs belong in the AI source row.
+      if (typeof info.fabUrl === 'string' && /^https:\/\/www\.fab\.com\/listings\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(info.fabUrl)) {
+        var link = el('a', 'sg-ai-source', sourceLabel + ' ↗');
+        link.href = info.fabUrl;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        source.appendChild(link);
+      } else {
+        source.appendChild(document.createTextNode(aiUnknown));
+      }
+      section.appendChild(source);
+      section.appendChild(el('p', 'sg-ai-disclaimer', aiDisclaimer));
+      return section;
+    }
     // Native details start open for no-JS readers; the grid is the compact view.
     if (!window.location.hash) {
       var tableAnchor = document.getElementById('scene-abandoned-district');
@@ -87,14 +148,18 @@
 
     var frow = el('div', 'sg-filters');
     var selC = el('select'), selS = el('select'), selSt = el('select'),
-        selT = el('select'), selU = el('select');
+        selT = el('select'), selU = el('select'), selAi = el('select');
     populate(selC, uniq(scenes.map(function (s) { return s.cats; }).reduce(function (a, b) { return a.concat(b); }, [])), L.category || 'Category');
     populate(selS, uniq(scenes.map(function (s) { return s.scale; }).reduce(function (a, b) { return a.concat(b); }, [])), L.scale || 'Scale');
     populate(selSt, uniq(scenes.map(function (s) { return s.style; }).reduce(function (a, b) { return a.concat(b); }, [])), L.style || 'Style');
     populate(selT, uniq(scenes.map(function (s) { return s.tasks; }).reduce(function (a, b) { return a.concat(b); }, [])), L.task || 'Task');
     populate(selU, uniq(scenes.map(function (s) { return s.ue; })), L.ue || 'UE');
-    [selC, selS, selSt, selT, selU].forEach(function (s, i) {
-      s.setAttribute('aria-label', [L.category || 'Category', L.scale || 'Scale', L.style || 'Style', L.task || 'Task', L.ue || 'UE'][i]);
+    populate(selAi, ['noai', 'ai-allowed', 'unknown'], aiUsage);
+    Array.prototype.forEach.call(selAi.options, function (option) {
+      if (option.value) option.textContent = aiLabels[option.value];
+    });
+    [selC, selS, selSt, selT, selU, selAi].forEach(function (s, i) {
+      s.setAttribute('aria-label', [L.category || 'Category', L.scale || 'Scale', L.style || 'Style', L.task || 'Task', L.ue || 'UE', aiUsage][i]);
       frow.appendChild(s);
     });
     bar.appendChild(frow);
@@ -161,6 +226,7 @@
       x.onclick = closeModal;
       head.appendChild(x);
       box.appendChild(head);
+      box.appendChild(aiDetail(s));
 
       if (s.img) {
         var im = el('img', 'sg-modal-img');
@@ -267,7 +333,7 @@
     /* ---- 渲染 ---- */
     function matches(s, q) {
       if (q) {
-        var terms = [s.name].concat(s.cats, s.scale, s.style, s.dyn, s.agents, s.tasks, [s.ue], [s.cost]);
+        var terms = [s.name].concat(s.cats, s.scale, s.style, s.dyn, s.agents, s.tasks, [s.ue], [s.cost], [aiStatus(s), aiLabels[aiStatus(s)]]);
         var hay = terms.concat(terms.map(labelValue)).join(' ').toLowerCase();
         if (hay.indexOf(q) < 0) return false;
       }
@@ -276,6 +342,7 @@
       if (selSt.value && (s.style || []).indexOf(selSt.value) < 0) return false;
       if (selT.value && (s.tasks || []).indexOf(selT.value) < 0) return false;
       if (selU.value && s.ue !== selU.value) return false;
+      if (selAi.value && aiStatus(s) !== selAi.value) return false;
       return true;
     }
 
@@ -305,6 +372,7 @@
         nm.href = '#';
         nm.onclick = function (ev) { ev.preventDefault(); openDetail(s); };
         meta.appendChild(nm);
+        meta.appendChild(aiBadge(s));
         var tags = el('div', 'sg-tags');
         (s.cats || []).slice(0, 3).forEach(function (t) { tags.appendChild(el('span', 'sg-tag', labelValue(t))); });
         if (s.ue && s.ue !== '—') tags.appendChild(el('span', 'sg-tag', s.ue));
@@ -331,10 +399,10 @@
 
     function resetPage() { limit = pageSize; render(); }
     search.addEventListener('input', resetPage);
-    [selC, selS, selSt, selT, selU].forEach(function (s) { s.addEventListener('change', resetPage); });
+    [selC, selS, selSt, selT, selU, selAi].forEach(function (s) { s.addEventListener('change', resetPage); });
     clear.addEventListener('click', function () {
       search.value = '';
-      [selC, selS, selSt, selT, selU].forEach(function (s) { s.value = ''; });
+      [selC, selS, selSt, selT, selU, selAi].forEach(function (s) { s.value = ''; });
       resetPage();
     });
     render();

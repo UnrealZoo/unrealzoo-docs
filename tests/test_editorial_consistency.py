@@ -21,7 +21,7 @@ class EditorialConsistencyTests(unittest.TestCase):
         rows = []
         for line in source.splitlines():
             cells = line.split('|')
-            if line.lstrip().startswith('|') and len(cells) == 13 and '`' in cells[1]:
+            if line.lstrip().startswith('|') and len(cells) == 14 and '`' in cells[1]:
                 rows.append(cells)
                 for cell in cells[2:8]:
                     # Inline code and links, if introduced later, are not prose.
