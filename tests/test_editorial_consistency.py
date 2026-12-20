@@ -27,7 +27,7 @@ class EditorialConsistencyTests(unittest.TestCase):
                     # Inline code and links, if introduced later, are not prose.
                     prose = re.sub(r'`+[^`]*`+|\[[^\]]*\]\([^)]*\)', '', cell)
                     self.assertNotIn(',', prose)
-        self.assertEqual(len(rows), 110)
+        self.assertEqual(len(rows), 108)
         self.assertIn('每批显示 24 个场景', source)
 
     def test_gallery_ui_uses_corrected_english_display_alias(self):

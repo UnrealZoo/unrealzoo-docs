@@ -91,6 +91,23 @@ class SceneAiSyncTests(unittest.TestCase):
                 self.assertEqual(scene['ai']['status'], 'ai-allowed' if scene['name'] == 'ContainerYard_Day' else 'noai')
             self.assertNotIn('candidate-source', json.dumps(data['scenes']))
 
+    def test_requested_night_duplicates_are_merged_without_losing_metadata(self):
+        for lang in ('en', 'zh'):
+            data = json.loads((ROOT / f'docs/assets/scenes-{lang}.json').read_text())
+            text = (ROOT / f'docs/{lang}/scene-gallery.md').read_text()
+            for name in ('ContainerYard_Night', 'SuburbNeighborhood_Night'):
+                records = [s for s in data['scenes'] if s['name'] == name]
+                self.assertEqual(len(records), 1)
+                self.assertTrue(records[0]['cats'])
+                self.assertEqual(records[0]['ue'], 'UE4')
+                self.assertEqual(set(records[0]['tasks']), {'Navigation', 'Tracking'})
+                self.assertTrue(records[0]['img'])
+                self.assertTrue(records[0]['source'])
+                rows = [line for line in text.splitlines() if line.startswith('    | ') and '`' + name + '`' in line]
+                self.assertEqual(len(rows), 1)
+                self.assertIn('id="' + records[0]['anchor'][1:] + '"', rows[0])
+            self.assertEqual(sum(s['name'] == 'SuburbNeighborhood_Day' for s in data['scenes']), 2)
+
     def test_missing_mapping_is_unknown(self):
         self.assertEqual(self.mod.ai_record({}, {})['status'], 'unknown')
 
@@ -111,7 +128,7 @@ class SceneAiSyncTests(unittest.TestCase):
         en = json.loads((ROOT / 'docs/assets/scenes-en.json').read_text())
         zh = json.loads((ROOT / 'docs/assets/scenes-zh.json').read_text())
         self.assertEqual([s['name'] for s in en['scenes']], [s['name'] for s in zh['scenes']])
-        self.assertEqual(len(en['scenes']), 110)
+        self.assertEqual(len(en['scenes']), 108)
         for left, right in zip(en['scenes'], zh['scenes']):
             self.assertEqual(left['ai'], right['ai'])
             ai = left['ai']

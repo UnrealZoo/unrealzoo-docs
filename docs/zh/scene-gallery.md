@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="../../assets/scene-gallery.css?v=e3529798a914">
 <script src="../../assets/scene-gallery.js?v=72bd7394ff72" defer></script>
 
-<div class="sg-wrap" id="scene-gallery-app" data-data="../../assets/scenes-zh.json?v=7ad51ce2051d" data-assets="../../assets/"></div>
+<div class="sg-wrap" id="scene-gallery-app" data-data="../../assets/scenes-zh.json?v=d95fd1bfa765" data-assets="../../assets/"></div>
 
 ### 如何使用场景画廊
 
@@ -30,16 +30,16 @@
 
 ???+ note "Full attribute table / 完整属性表"
 
-    UnrealZoo 当前提供的全部 110 个地图，以及场景画廊筛选用到的属性。**地图** 一列即环境 ID 中使用的 map name（参见 [环境命名规范](environment-naming-convention.md)）。
+    UnrealZoo 当前提供的全部 108 条场景记录，以及场景画廊筛选用到的属性。**地图** 一列即环境 ID 中使用的 map name（参见 [环境命名规范](environment-naming-convention.md)）。
 
     ### 概览统计
 
     | 维度 | 分布 |
     |---|---|
-    | 地图总数 | 110 |
-    | UE 版本 | 未标注: 43, UE4/5: 35, UE5: 27, UE4: 5 |
+    | 场景记录数 | 108 |
+    | UE 版本 | 未标注: 41, UE4/5: 35, UE5: 27, UE4: 5 |
     | 规模 | Landscape&Urban: 35, Community: 28, Building: 22, Indoor: 15 |
-    | 任务 | Tracking: 96, Navigation: 59, Rendezvous: 2 |
+    | 任务 | Tracking: 94, Navigation: 59, Rendezvous: 2 |
 
     ### 完整列表
 
@@ -61,8 +61,7 @@
     | <span id="scene-city-of-brass-streets"></span>[`City of Brass: Streets`](#scene-city-of-brass-streets) | 室外，历史，室内 | 建筑 | 古代，西方 | 无 | 动物，无人机，人类 | 导航，跟踪 | UE4/5 | 免费 | [市场链接](https://www.unrealengine.com/marketplace/en-US/product/c93f1fa73dad4adf9a3d09883d8c8dec) | [截图](assets/scenes/city-of-brass-streets.jpg) | [No](https://www.fab.com/listings/8224e77b-a274-4426-b073-977f47224ed8) |
     | `ContainerYard_Day` | — | — | — | — | — | 导航，跟踪 | UE4 | — | [市场链接](https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc) | [预览](https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-container-yard-day.jpg) | [Yes](https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc) |
     | <span id="scene-containeryard-day-crash"></span>[`ContainerYard_Day（crash）`](#scene-containeryard-day-crash) | 室外，工业 | 社区 | 工业，现代 | — | 动物，汽车，无人机，人类，摩托车 | 跟踪 | — | $39.99 | [市场链接](https://www.unrealengine.com/marketplace/product/container-yard-environment-set) | [截图](assets/scenes/containeryard-day-crash.jpg) · [演示](https://www.youtube.com/embed/bVNYsS_NAYI) · [链接](https://www.unrealengine.com/marketplace/zh-CN/product/container-yard-environment-set) | [Yes](https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc) |
-    | <span id="scene-containeryard-night-2"></span>[`ContainerYard_Night`](#scene-containeryard-night-2) | — | — | — | — | — | 导航，跟踪 | UE4 | — | [市场链接](https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc) | [预览](https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-container-yard-night.jpg) · [演示](https://www.youtube.com/embed/bVNYsS_NAYI) · [链接](https://www.unrealengine.com/marketplace/zh-CN/product/container-yard-environment-set) | [Yes](https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc) |
-    | [`ContainerYard_Night`](#scene-containeryard-night-2) | 室外，工业 | 社区 | 工业，现代 | — | 动物，汽车，无人机，人类，摩托车 | 跟踪 | — | $39.99 | [市场链接](https://www.unrealengine.com/marketplace/en-US/product/container-yard-environment-set) | [预览](https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-container-yard-night.jpg) · [演示](https://www.youtube.com/embed/bVNYsS_NAYI) · [链接](https://www.unrealengine.com/marketplace/zh-CN/product/container-yard-environment-set) | [Yes](https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc) |
+    | <span id="scene-containeryard-night-2"></span>[`ContainerYard_Night`](#scene-containeryard-night-2) | 室外，工业 | 社区 | 工业，现代 | — | 动物，汽车，无人机，人类，摩托车 | 导航，跟踪 | UE4 | $39.99 | [市场链接](https://www.unrealengine.com/marketplace/en-US/product/container-yard-environment-set) | [预览](https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-container-yard-night.jpg) · [演示](https://www.youtube.com/embed/bVNYsS_NAYI) · [链接](https://www.unrealengine.com/marketplace/zh-CN/product/container-yard-environment-set) | [Yes](https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc) |
     | <span id="scene-courtyard"></span>[`Courtyard`](#scene-courtyard) | 城市，室外 | 社区 | 现代，公共，西方 | 无 | 无人机，人类，摩托车 | 导航，跟踪 | UE5 | $12.99 | [市场链接](https://www.unrealengine.com/marketplace/en-US/product/modular-courtyard-1) | [截图](assets/scenes/courtyard.jpg) · [演示](https://www.youtube.com/embed/aW0yhnyLH0s) | [Yes](https://www.fab.com/listings/ecd3dc8a-5888-4421-91b5-a18390ed4828) |
     | `Demo_Roof` | — | — | — | — | — | 导航，会合 | UE5 | — | [市场链接](https://www.fab.com/listings/7b055ea3-2213-4441-a49c-0cdb0ba05e59) | [预览](https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-roof-city.jpg) | [No](https://www.fab.com/listings/7b055ea3-2213-4441-a49c-0cdb0ba05e59) |
     | <span id="scene-desert-ruins"></span>[`Desert Ruins`](#scene-desert-ruins) | 室外，景观，山地，遗迹 | 景观与城区 | 中东，自然 | 无 | 动物，无人机，人类 | 跟踪 | UE4/5 | $4.99 | [市场链接](https://www.unrealengine.com/marketplace/en-US/product/desert-ruins) | [截图](assets/scenes/desert-ruins.jpg) | [No](https://www.fab.com/listings/c69962fc-d5aa-4c2a-bc73-828972a99cad) |
@@ -138,8 +137,7 @@
     | <span id="scene-storagehouse"></span>[`StorageHouse`](#scene-storagehouse) | 工业，室内 | 室内 | 工业，现代 | 无 | 无人机，人类 | 导航，跟踪 | — | $39.99 | [市场链接](https://www.unrealengine.com/marketplace/en-US/product/storage-house-set) | [截图](assets/scenes/storagehouse.jpg) · [演示](https://www.youtube.com/embed/xnEtf_jFcIo) | [No](https://www.fab.com/listings/c20d8785-cee6-4c07-9ee7-6ed8d990fb84) |
     | <span id="scene-suburbneighborhood-day-2"></span>[`SuburbNeighborhood_Day`](#scene-suburbneighborhood-day-2) | — | — | — | — | — | 导航，跟踪 | UE4 | — | [市场链接](https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123) | [预览](https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-suburb-day.jpg) · [演示](https://www.youtube.com/embed/OWdrkV5-gGY) | [No](https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123) |
     | [`SuburbNeighborhood_Day`](#scene-suburbneighborhood-day-2) | 室外，室内，村庄 | 社区 | 现代，西方 | 可交互物体 | 动物，汽车，无人机，人类，摩托车 | 导航，跟踪 | UE4/5 | $79.99 | [市场链接](https://www.unrealengine.com/marketplace/en-US/product/suburb-neighborhood-house-pack-modular) | [预览](https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-suburb-day.jpg) · [演示](https://www.youtube.com/embed/OWdrkV5-gGY) | [No](https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123) |
-    | <span id="scene-suburbneighborhood-night-2"></span>[`SuburbNeighborhood_Night`](#scene-suburbneighborhood-night-2) | — | — | — | — | — | 导航，跟踪 | UE4 | — | [市场链接](https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123) | [预览](https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-suburb-night.jpg) · [演示](https://www.youtube.com/embed/OWdrkV5-gGY) | [No](https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123) |
-    | [`SuburbNeighborhood_Night`](#scene-suburbneighborhood-night-2) | 室外，室内，村庄 | 社区 | 现代，西方 | 可交互物体 | 动物，汽车，无人机，人类，摩托车 | 跟踪 | — | $79.99 | [市场链接](https://www.unrealengine.com/marketplace/en-US/product/suburb-neighborhood-house-pack-modular) | [预览](https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-suburb-night.jpg) · [演示](https://www.youtube.com/embed/OWdrkV5-gGY) | [No](https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123) |
+    | <span id="scene-suburbneighborhood-night-2"></span>[`SuburbNeighborhood_Night`](#scene-suburbneighborhood-night-2) | 室外，室内，村庄 | 社区 | 现代，西方 | 可交互物体 | 动物，汽车，无人机，人类，摩托车 | 导航，跟踪 | UE4 | $79.99 | [市场链接](https://www.unrealengine.com/marketplace/en-US/product/suburb-neighborhood-house-pack-modular) | [预览](https://raw.githubusercontent.com/UnrealZoo/unrealzoo-docs/7fd10e01c3344f5fafeb88bfddd72873cfa8b075/docs/en/assets/scenes/fab-suburb-night.jpg) · [演示](https://www.youtube.com/embed/OWdrkV5-gGY) | [No](https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123) |
     | <span id="scene-sunset-medieval-town"></span>[`Sunset Medieval Town`](#scene-sunset-medieval-town) | 城堡，室外，历史，室内，景观，山地 | 景观与城区 | 古代，西方 | 火焰，可交互物体 | 动物，无人机，人类 | 跟踪 | UE4/5 | $4.99 | [市场链接](https://www.unrealengine.com/marketplace/product/sunset-modular-medieval-brick-buildings) | [截图](assets/scenes/sunset-medieval-town.jpg) · [演示](https://www.youtube.com/embed/MzsTtX5dyo0) · [链接](https://www.unrealengine.com/marketplace/zh-CN/product/sunset-modular-medieval-brick-buildings) | [Yes](https://www.fab.com/listings/3b168493-061b-45fa-9693-0c7334a9b6c1) |
     | <span id="scene-supermarket"></span>[`Supermarket`](#scene-supermarket) | 商业，室外，设施，室内，公共，渲染不兼容 | 建筑 | 现代，公共，西方 | 无 | 动物，人类 | 导航，跟踪 | UE4/5 | $49.99 | [市场链接](https://www.unrealengine.com/marketplace/en-US/product/supermarket) | [截图](assets/scenes/supermarket.jpg) · [演示](https://www.youtube.com/embed/t_aOwF1qh4o) | [No](https://www.fab.com/listings/fb1ce52d-e4a3-4c88-8fa9-cbb8cea40569) |
     | <span id="scene-swimming-pool"></span>[`Swimming Pool`](#scene-swimming-pool) | 教育，设施，室内，公共 | 建筑 | 现代，公共 | 流体 | 无人机，人类 | 导航，跟踪 | — | $44.99 | [市场链接](https://www.unrealengine.com/marketplace/zh-CN/product/modular-swimming-pool-megapack) | [截图](assets/scenes/swimming-pool.jpg) | [No](https://www.fab.com/listings/da38867c-4279-403f-b668-c3e52d8a0d9b) |
@@ -168,7 +166,7 @@
     - **村庄（Village）** (13): `Bazaar`, `ChineseWaterTown`, `Medieval Town Daytime`, `Medieval Town Nighttime`, `Modular Neighborhood`, `Modular Old Town`, `Modular SciFi Village`, `Pirate Stilt Village Island（navmesh unbuild）`, `Post-Soviet Village`, `Science Fiction Valley Town`, `SuburbNeighborhood_Day`, `SuburbNeighborhood_Night`, `WildWest`
     - **城市（City）** (11): `Asian Medieval City`, `Courtyard`, `Downtown West`, `Middle East`, `Modular Building Set`, `Modular Urban City Asset Megapack`, `Modular Victorian City`, `Roof-City Pack`, `Russian Winter Town`, `Tokyo Stylized Environment`, `Venice-fast building`
     - **公共（Public）** (11): `Forest Gas Station`, `Hospital`, `Museum Environment`, `Opera House Kit`, `ParkingLot （cannot load）`, `School Gym`, `Supermarket`, `Swimming Pool`, `UnderGround Parking`, `Victorian Train Station`, `World Football Stadium`
-    - **未分类（Uncategorized）** (10): `ContainerYard_Day`, `ContainerYard_Night`, `Demo_Roof`, `Greek_Island`, `Map_ChemicalPlant_1`, `MiddleEast`, `Old_Town`, `SuburbNeighborhood_Day`, `SuburbNeighborhood_Night`, `track_train`
+    - **未分类（Uncategorized）** (8): `ContainerYard_Day`, `Demo_Roof`, `Greek_Island`, `Map_ChemicalPlant_1`, `MiddleEast`, `Old_Town`, `SuburbNeighborhood_Day`, `track_train`
     - **城堡（Castle）** (9): `Dungeon （game mode bug）`, `Fantasy Medieval Castle`, `Gothic Day`, `Gothic Night`, `Infinity Blade: Castle (1)`, `Infinity Blade: Castle (2)`, `Medieval Castle`, `Medieval Nature Environment`, `Sunset Medieval Town`
     - **教育（Educational）** (7): `English College`, `Museum Environment`, `Opera House Kit`, `School Gym`, `Swimming Pool`, `University Classroom`, `World Football Stadium`
     - **宗教（Religious）** (7): `Asian Temple Pack`, `Infinity Blade: Temple (1)`, `Infinity Blade: Temple (2)`, `Infinity Blade: Temple (3)`, `Medieval Nature Environment`, `Modular Temple Plaza`, `Temples of Cambodia - Ruins`

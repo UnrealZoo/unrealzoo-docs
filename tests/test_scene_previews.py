@@ -12,9 +12,9 @@ class ScenePreviewTests(unittest.TestCase):
         self.assertEqual(len(manifest['scenes']), 12)
         for lang in ('en', 'zh'):
             data = json.loads((ROOT / f'docs/assets/scenes-{lang}.json').read_text())
-            self.assertEqual(len(data['scenes']), 110)
+            self.assertEqual(len(data['scenes']), 108)
             examples = [s for s in data['scenes'] if s.get('preview', {}).get('kind') in ('fab-example', 'project-example')]
-            self.assertEqual(len(examples), 15)
+            self.assertEqual(len(examples), 13)
             self.assertEqual({s['name'] for s in examples}, set(manifest['scenes']))
             self.assertTrue(all(s.get('img') for s in data['scenes']))
             for scene in examples:
