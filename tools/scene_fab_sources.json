@@ -544,9 +544,17 @@
       "mappingMethod": "exact-title-search"
     },
     "World Football Stadium": {
-      "fabUrl": null,
+      "fabUrl": "https://www.fab.com/listings/48ca3cb8-6b96-4ab0-9d2a-d2a616032ad8",
       "sourceUrl": "https://www.unrealengine.com/marketplace/en-US/product/world-soccer-stadium",
-      "mappingMethod": "unresolved"
+      "mappingMethod": "archived-marketplace-seller-date-technical-match",
+      "mappingEvidence": {
+        "archiveUrl": "https://web.archive.org/web/20230201064107/https://unrealengine.com/marketplace/en-US/product/world-soccer-stadium",
+        "originalTitle": "World Football Stadium",
+        "currentTitle": "Euro Champions Football Stadium",
+        "seller": "ErikGames",
+        "firstPublishedDate": "2022-12-05",
+        "matchedTechnicalCounts": {"meshes": 49, "materials": 14, "materialInstances": 26, "textures": 52, "blueprints": 5}
+      }
     }
   }
 }

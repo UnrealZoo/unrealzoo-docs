@@ -24,8 +24,8 @@ SNAPSHOT = ROOT / 'docs/assets/scene-ai-audit.json'
 BASE = 'https://www.fab.com/p/agents/listings/'
 FAB_URL = re.compile(r'https://www\.fab\.com/listings/[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}')
 LABELS = {
-    'en': {'aiUsage': 'Generative AI use', 'aiNoAI': 'NoAI (generative AI prohibited)', 'aiAllowed': 'Generative AI: Yes (Fab flag)', 'aiUnknown': 'Unverified', 'aiOriginalAllowed': 'Generative AI permitted (self-developed)', 'aiOriginalSource': 'Self-developed by UnrealZoo; maintainer-confirmed permission', 'aiCandidateSource': 'Candidate Fab source (map association unverified)', 'aiChecked': 'Checked / confirmed', 'aiSource': 'Fab listing', 'aiDisclaimer': 'NoAI prohibits the generative-AI uses defined by the applicable license, not all AI research. Fab flags describe the base asset only; self-developed permission is recorded separately. Check other scene dependencies and dataset-release rights.'},
-    'zh': {'aiUsage': '生成式 AI 使用', 'aiNoAI': 'NoAI（禁止生成式 AI）', 'aiAllowed': '生成式 AI：Yes（Fab标记）', 'aiUnknown': '待核实', 'aiOriginalAllowed': '允许生成式 AI（自研）', 'aiOriginalSource': 'UnrealZoo 自主开发；维护者已确认允许使用', 'aiCandidateSource': '候选 Fab 来源（地图对应待确认）', 'aiChecked': '核查／确认日期', 'aiSource': 'Fab 商品页', 'aiDisclaimer': 'NoAI 禁止适用协议定义的生成式 AI 用途，并非禁止所有 AI 研究。Fab 标记仅针对基础商品；自研场景的许可单独记录。其他场景依赖及数据集公开发布权限仍需分别核对。'}
+    'en': {'aiUsage': 'GenAI', 'aiNoAI': 'GenAI: No', 'aiAllowed': 'GenAI: Yes', 'aiUnknown': 'GenAI: ?', 'aiOriginalAllowed': 'GenAI: Yes', 'aiOriginalSource': 'Self-developed by UnrealZoo; maintainer-confirmed permission', 'aiCandidateSource': 'Candidate Fab source (map association unverified)', 'aiChecked': 'Checked / confirmed', 'aiSource': 'Fab listing', 'aiDisclaimer': 'GenAI means generative AI: Yes = permitted flag; No = prohibited (NoAI); ? = unverified.'},
+    'zh': {'aiUsage': 'GenAI', 'aiNoAI': 'GenAI: No', 'aiAllowed': 'GenAI: Yes', 'aiUnknown': 'GenAI: ?', 'aiOriginalAllowed': 'GenAI: Yes', 'aiOriginalSource': 'UnrealZoo 自主开发；维护者已确认允许使用', 'aiCandidateSource': '候选 Fab 来源（地图对应待确认）', 'aiChecked': '核查／确认日期', 'aiSource': 'Fab 商品页', 'aiDisclaimer': 'GenAI 指生成式 AI：Yes 为允许标记，No 为禁止（NoAI），? 为待核实。'}
 }
 
 def ai_record(mapping, records):
@@ -66,7 +66,7 @@ def ai_record(mapping, records):
 
 def update_table(text, by_name, lang):
     words = LABELS[lang]
-    labels = {'noai': words['aiNoAI'], 'ai-allowed': words['aiAllowed'], 'unknown': words['aiUnknown']}
+    labels = {'noai': 'No', 'ai-allowed': 'Yes', 'unknown': '?'}
     result = []
     table = False
     for line in text.splitlines():
@@ -74,9 +74,9 @@ def update_table(text, by_name, lang):
             table = True
             cells = line.split('|')
             if len(cells) == 13:
-                line = line.rstrip() + (' Generative AI use |' if lang == 'en' else ' 生成式 AI 使用 |')
+                line = line.rstrip() + ' GenAI |'
             elif len(cells) == 14:
-                cells[-2] = ' Generative AI use ' if lang == 'en' else ' 生成式 AI 使用 '
+                cells[-2] = ' GenAI '
                 line = '|'.join(cells)
         elif table and line.startswith('    |---'):
             if len(line.split('|')) == 13:
@@ -86,9 +86,7 @@ def update_table(text, by_name, lang):
             ai = by_name[name]
             original = ai.get('reason') == 'maintainer-confirmed-original'
             candidate = ai.get('reason') == 'candidate-source'
-            label = words['aiOriginalAllowed'] if original else labels[ai['status']]
-            if candidate:
-                label += ' (candidate source)' if lang == 'en' else '（候选来源）'
+            label = labels[ai['status']]
             value = '[' + label + '](' + ai['fabUrl'] + ')' if ai.get('fabUrl') else label
             cells = line.split('|')
             if candidate and cells[10].strip() == '—':
@@ -111,34 +109,16 @@ def update_table(text, by_name, lang):
     return '\n'.join(result) + ('\n' if text.endswith('\n') else '')
 
 def update_summary(text, rows, lang):
-    counts = Counter(r['ai']['status'] for r in rows)
-    unique = {r['name']: r['ai'] for r in rows}
-    ucounts = Counter(r['status'] for r in unique.values())
-    dates = [r['ai']['checkedAt'] for r in rows if r['ai'].get('checkedAt')]
-    checked = max(dates)[:10] if dates else '—'
     if lang == 'en':
-        body = ('### Generative-AI permissions\n\n'
-                f'Checked / confirmed **{checked}**. Fab asset flags come from the [official Fab Agent API](https://www.fab.com/llms.txt); '
-                'self-developed scene permission is confirmed separately by the UnrealZoo maintainer. '
-                f'Among {len(rows)} catalogue rows: **NoAI (generative AI prohibited) {counts["noai"]} · Generative AI permitted/Yes {counts["ai-allowed"]} · Unverified {counts["unknown"]}**. '
-                f'Exact-name deduplication gives {len(unique)} scene names ({ucounts["noai"]} / {ucounts["ai-allowed"]} / {ucounts["unknown"]}, respectively).\n\n'
-                '**NoAI (generative AI prohibited)** concerns the generative-AI uses defined by the applicable license, not all AI research. '
-                '**Generative AI: Yes (Fab flag)** reports the current base-asset listing only; it is not blanket permission for every dependency or public dataset release. '
-                '**FlexibleRoom is self-developed by UnrealZoo and permits generative-AI use**, as confirmed by the maintainer. '
-                'Candidate source links are explicitly marked; an unconfirmed map-to-product association remains Unverified. '
-                'Check the [Fab license](https://www.fab.com/eula), acquisition terms and any added third-party assets.\n\n'
-                'Use the **Generative AI use** filter, inspect each card, or open details for the check/confirmation date and source. The full table shows the same labels.')
+        body = ('### GenAI\n\n'
+                '**GenAI** means generative AI: **Yes** = permitted flag, **No** = prohibited (NoAI), **?** = unverified. '
+                'Base-asset marks only; see the [Fab license](https://www.fab.com/eula) and '
+                '[Epic Content License](https://www.unrealengine.com/eula/content).')
     else:
-        body = ('### 生成式 AI 使用许可\n\n'
-                f'核查／确认日期：**{checked}**。Fab 商品标记来自 [官方 Agent API](https://www.fab.com/llms.txt)，自研场景许可由 UnrealZoo 维护者单独确认。'
-                f'全部 {len(rows)} 条图库记录中：**NoAI（禁止生成式 AI）{counts["noai"]} · 生成式 AI 允许／Yes {counts["ai-allowed"]} · 待核实 {counts["unknown"]}**。'
-                f'按完全相同名称去重后为 {len(unique)} 个场景名（三类分别为 {ucounts["noai"]} / {ucounts["ai-allowed"]} / {ucounts["unknown"]}）。\n\n'
-                '**NoAI（禁止生成式 AI）** 指禁止适用协议定义的生成式 AI 用途，并非禁止所有 AI 研究。'
-                '**生成式 AI：Yes（Fab标记）** 仅代表当前基础商品标记，不是全部依赖或数据集公开发布的统一授权。'
-                '**FlexibleRoom 由 UnrealZoo 自主开发，维护者已确认允许生成式 AI 使用。**'
-                '候选来源链接已明确标注；地图与商品的对应关系未确认时仍保留“待核实”。'
-                '请结合 [Fab 许可协议](https://www.fab.com/eula)、取得时的适用条款及额外第三方资产分别核查。\n\n'
-                '可用 **生成式 AI 使用** 下拉框筛选，查看卡片标签，或打开详情查看核查／确认日期及来源。下方完整属性表同步显示相同标记。')
+        body = ('### GenAI\n\n'
+                '**GenAI** 指生成式 AI：**Yes** 为允许标记，**No** 为禁止（NoAI），**?** 为待核实。'
+                '仅代表基础资产标记，具体以 [Fab 许可](https://www.fab.com/eula) 和 '
+                '[Epic 内容许可](https://www.unrealengine.com/eula/content)为准。')
     block = '<!-- scene-ai-summary:start -->\n' + body + '\n<!-- scene-ai-summary:end -->\n\n'
     pattern = r'<!-- scene-ai-summary:start -->.*?<!-- scene-ai-summary:end -->\n*'
     if re.search(pattern, text, re.S):

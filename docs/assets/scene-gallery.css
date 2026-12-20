@@ -102,6 +102,18 @@
   border: 0;
 }
 .sg-meta { padding: 8px 10px 10px; }
+.sg-preview-source {
+  display: block;
+  margin: 4px 0 6px;
+  font-size: .65rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.sg-preview-notice {
+  font-size: .72rem;
+  line-height: 1.6;
+  color: var(--md-default-fg-color--light, #666);
+}
 .sg-name {
   display: block;
   font-size: .82rem;
@@ -127,23 +139,13 @@
   color: var(--md-default-fg-color--light, #555);
   white-space: nowrap;
 }
-/* Text identifies each state independently of color, including in dark mode. */
-.sg-ai-badge {
-  display: inline-block;
-  max-width: 100%;
-  margin-top: 6px;
-  padding: 2px 7px;
-  border: 1px solid currentColor;
-  border-radius: 6px;
-  font-size: .65rem;
-  font-weight: 600;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-  color: var(--md-default-fg-color, #333);
-}
-.sg-ai-noai { border-inline-start: 4px solid #c87922; }
-.sg-ai-ai-allowed { border-inline-start: 4px solid #268b83; }
-.sg-ai-unknown { border-style: dashed; }
+/* GenAI inherits the exact category-chip geometry; only colors differ. */
+.sg-tag.sg-ai-noai { background: #fde8e7; color: #9c2a21; }
+.sg-tag.sg-ai-ai-allowed { background: #e4f4e9; color: #20603c; }
+.sg-tag.sg-ai-unknown { background: #fff0c7; color: #775b14; }
+[data-md-color-scheme="slate"] .sg-tag.sg-ai-noai { background: #542c30; color: #ffc3bd; }
+[data-md-color-scheme="slate"] .sg-tag.sg-ai-ai-allowed { background: #204535; color: #afedc2; }
+[data-md-color-scheme="slate"] .sg-tag.sg-ai-unknown { background: #4d4223; color: #f1d78a; }
 .sg-ai-detail {
   padding: 8px 12px;
   margin-bottom: 12px;

@@ -4,13 +4,13 @@
   "catalogueRows": 110,
   "distinctSceneNames": 107,
   "rowCounts": {
-    "noai": 68,
-    "unknown": 17,
+    "noai": 69,
+    "unknown": 16,
     "ai-allowed": 25
   },
   "sceneCounts": {
-    "noai": 66,
-    "unknown": 17,
+    "noai": 67,
+    "unknown": 16,
     "ai-allowed": 24
   },
   "listings": [
@@ -623,6 +623,30 @@
         }
       ],
       "seller": "PurePolygons"
+    },
+    {
+      "fabUrl": "https://www.fab.com/listings/48ca3cb8-6b96-4ab0-9d2a-d2a616032ad8",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-20T05:50:03.484927+00:00",
+      "data": {
+        "uid": "48ca3cb8-6b96-4ab0-9d2a-d2a616032ad8",
+        "title": "Euro Champions Football Stadium",
+        "isAiForbidden": true,
+        "isAiGenerated": false
+      },
+      "licenses": [
+        {
+          "name": "Personal",
+          "group": "standard",
+          "slug": "personal"
+        },
+        {
+          "name": "Professional",
+          "group": "standard",
+          "slug": "professional"
+        }
+      ],
+      "seller": "ErikGames"
     },
     {
       "fabUrl": "https://www.fab.com/listings/4c35232f-2c32-4db3-ad09-884af7ebf160",

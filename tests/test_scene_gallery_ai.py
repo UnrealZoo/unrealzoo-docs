@@ -34,6 +34,7 @@ CHECKS = r"""
     check(!ai.options[2].textContent.includes('Fab'), 'allowed filter covers both Fab flags and self-developed permission');
     check(cards().length === 24, 'initial pagination remains 24');
     check(cards()[0].querySelector('.sg-ai-noai').textContent === fixture.labels.aiNoAI, 'visible localized NoAI badge');
+    check(cards()[0].querySelector('.sg-ai-noai').classList.contains('sg-tag') && cards()[0].querySelector('.sg-ai-noai').closest('.sg-tags'), 'GenAI shares category chip class and row');
     check(cards()[1].querySelector('.sg-ai-ai-allowed').textContent === fixture.labels.aiAllowed, 'visible localized Yes badge');
     check(cards()[2].querySelector('.sg-ai-unknown').textContent === fixture.labels.aiUnknown, 'missing AI field defaults to Unknown');
     root.querySelector('.sg-more').click();
@@ -66,7 +67,7 @@ CHECKS = r"""
     check(modal.querySelector('time').dateTime === '2026-12-20T01:02:03Z', 'checked date preserves exact machine-readable timestamp');
     check(modal.querySelector('time').textContent === '2026-12-20' && modal.querySelector('time').title === '2026-12-20T01:02:03Z', 'checked date is compact with full timestamp on hover');
     check(modal.querySelector('.sg-ai-source').href === fixture.scenes[0].ai.fabUrl && modal.querySelector('.sg-ai-source').rel.includes('noopener'), 'official Fab source link is safe and exact');
-    check(modal.querySelector('.sg-ai-disclaimer').textContent === fixture.labels.aiDisclaimer, 'localized disclaimer shown');
+    check(modal.querySelector('.sg-ai-disclaimer').textContent.startsWith(fixture.labels.aiDisclaimer) && modal.querySelector('.sg-ai-disclaimer a').href === 'https://www.fab.com/eula', 'concise localized legend links to original license');
     check(modal.querySelector('iframe').getAttribute('src') === null, 'video iframe remains lazy');
     var details = modal.querySelector('details'); details.open = true;
     details.dispatchEvent(new Event('toggle'));
@@ -88,7 +89,7 @@ CHECKS = r"""
     modal.querySelector('.sg-modal-close').click();
     payload.scenes[1].ai = {status: 'ai-allowed', isAiForbidden: null, reason: 'maintainer-confirmed-original', checkedAt: '2026-12-20', fabUrl: null};
     root.querySelector('.sg-btn').click();
-    check(cards()[1].querySelector('.sg-ai-badge').textContent.includes(fixture.lang === 'zh' ? '自研' : 'self-developed'), 'self-developed permission has distinct badge');
+    check(cards()[1].querySelector('.sg-ai-badge').textContent === 'GenAI: Yes' && cards()[1].querySelector('.sg-ai-badge').title.toLowerCase().includes(fixture.lang === 'zh' ? '自研' : 'self-developed'), 'self-developed permission uses compact badge with tooltip provenance');
     cards()[1].querySelector('.sg-name').click();
     check(!modal.querySelector('.sg-ai-source') && modal.querySelector('.sg-ai-detail').textContent.includes(fixture.lang === 'zh' ? '维护者' : 'maintainer'), 'self-developed permission shows maintainer basis without invented Fab source');
     modal.querySelector('.sg-modal-close').click();
@@ -98,6 +99,21 @@ CHECKS = r"""
     check(cards()[3].querySelector('.sg-link').textContent.includes(fixture.lang === 'zh' ? '候选' : 'Candidate'), 'candidate card source is explicitly qualified');
     cards()[3].querySelector('.sg-name').click();
     check(modal.querySelector('.sg-ai-source').textContent.includes(fixture.lang === 'zh' ? '候选' : 'Candidate') && modal.querySelector('.sg-ai-unknown'), 'candidate source remains unverified');
+    modal.querySelector('.sg-modal-close').click();
+    payload.scenes[3].img = 'fab-example.jpg';
+    payload.scenes[3].preview = {kind: 'fab-example', fabUrl: fixture.scenes[0].ai.fabUrl, seller: 'Example seller', candidate: true};
+    root.querySelector('.sg-btn').click();
+    var previewSource = cards()[3].querySelector('.sg-preview-source');
+    check(previewSource && previewSource.textContent.includes(fixture.lang === 'zh' ? 'Fab 商品示例图（候选来源）' : 'Fab product example (candidate source)'), 'Fab image card states preview origin and candidate association');
+    check(previewSource.href === fixture.scenes[0].ai.fabUrl && previewSource.textContent.includes('Example seller'), 'Fab image attribution links to listing and credits seller');
+    cards()[3].querySelector('.sg-name').click();
+    check(modal.querySelector('.sg-preview-source') && modal.querySelector('.sg-preview-notice').textContent.includes(fixture.lang === 'zh' ? '不是' : 'not'), 'Fab image modal distinguishes product preview from runtime screenshot');
+    modal.querySelector('.sg-modal-close').click();
+    payload.scenes[3].preview = {kind: 'project-example', sourceUrl: 'https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/figs/UE4_ExampleScene/track_train.png', seller: 'UnrealZoo'};
+    root.querySelector('.sg-btn').click();
+    check(cards()[3].querySelector('.sg-preview-source').textContent.includes(fixture.lang === 'zh' ? '官方示例图' : 'Official UnrealZoo'), 'official project example is distinct from Fab product preview');
+    cards()[3].querySelector('.sg-name').click();
+    check(modal.querySelector('.sg-preview-notice').textContent.includes(fixture.lang === 'zh' ? '官方项目仓库' : 'official UnrealZoo project'), 'project image modal identifies official repository provenance');
     document.getElementById('result').textContent = JSON.stringify({passed: passed});
   } catch (e) {
     document.getElementById('result').textContent = JSON.stringify({passed: passed, error: e.message});
@@ -111,7 +127,7 @@ class SceneGalleryAITests(unittest.TestCase):
         chrome = next((shutil.which(x) for x in ['google-chrome', 'chromium', 'chromium-browser'] if shutil.which(x)), None)
         if not chrome:
             self.skipTest('Chrome/Chromium required for real-DOM regression tests')
-        labels = ({'aiUsage': '生成式 AI 使用', 'aiNoAI': 'NoAI（禁止生成式 AI）', 'aiAllowed': '生成式 AI：Yes（Fab标记）', 'aiUnknown': '待核实', 'aiChecked': '核查日期', 'aiSource': 'Fab来源', 'aiDisclaimer': 'NoAI限制生成式AI用途；Yes仅为基础商品当前标记，不代表全部依赖或数据集发布授权。'} if lang == 'zh' else {'aiUsage': 'Generative AI use', 'aiNoAI': 'NoAI (generative AI prohibited)', 'aiAllowed': 'Generative AI: Yes (Fab flag)', 'aiUnknown': 'Unverified', 'aiChecked': 'Checked', 'aiSource': 'Fab source', 'aiDisclaimer': 'NoAI restricts generative AI use; Yes is only the current base-product marker, not authorization for all dependencies or dataset publication.'})
+        labels = ({'aiUsage': 'GenAI', 'aiNoAI': 'GenAI: No', 'aiAllowed': 'GenAI: Yes', 'aiUnknown': 'GenAI: ?', 'aiChecked': '核查日期', 'aiSource': 'Fab来源', 'aiDisclaimer': 'GenAI 指生成式 AI：Yes 为允许标记，No 为禁止（NoAI），? 为待核实。'} if lang == 'zh' else {'aiUsage': 'GenAI', 'aiNoAI': 'GenAI: No', 'aiAllowed': 'GenAI: Yes', 'aiUnknown': 'GenAI: ?', 'aiChecked': 'Checked', 'aiSource': 'Fab source', 'aiDisclaimer': 'GenAI means generative AI: Yes = permitted flag; No = prohibited (NoAI); ? = unverified.'})
         scenes: list[dict[str, Any]] = [dict(name='Scene ' + str(i), cats=['forest' if i == 0 else 'urban'], scale=['small'], style=['realistic'], tasks=['navigation'], ue='5.4') for i in range(30)]
         scenes[0].update(ai=dict(status='noai', isAiForbidden=True, checkedAt='2026-12-20T01:02:03Z', fabUrl='https://www.fab.com/listings/12345678-1234-1234-1234-123456789abc'), videoEmbed='https://example.org/embed')
         scenes[1]['ai'] = dict(status='ai-allowed', isAiForbidden=False, checkedAt=None, fabUrl=None)

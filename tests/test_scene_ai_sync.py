@@ -53,9 +53,22 @@ class SceneAiSyncTests(unittest.TestCase):
         self.assertIsNone(ai['evidenceEndpoint'])
 
     def test_labels_explicitly_scope_noai_to_generative_ai(self):
-        self.assertIn('generative AI', self.mod.LABELS['en']['aiNoAI'])
-        self.assertIn('生成式', self.mod.LABELS['zh']['aiNoAI'])
-        self.assertIn('生成式', self.mod.LABELS['zh']['aiOriginalAllowed'])
+        for lang in ('en', 'zh'):
+            self.assertEqual(self.mod.LABELS[lang]['aiNoAI'], 'GenAI: No')
+            self.assertEqual(self.mod.LABELS[lang]['aiAllowed'], 'GenAI: Yes')
+            self.assertEqual(self.mod.LABELS[lang]['aiUnknown'], 'GenAI: ?')
+        self.assertIn('生成式', self.mod.LABELS['zh']['aiDisclaimer'])
+
+    def test_summary_only_defines_marks_and_links_to_licenses(self):
+        rows = [{'name': 'Demo', 'ai': {'status': 'unknown', 'checkedAt': None}}]
+        for lang in ('en', 'zh'):
+            text = self.mod.update_summary('## Scene List' if lang == 'en' else '## 场景清单', rows, lang)
+            self.assertIn('GenAI', text)
+            self.assertIn('https://www.fab.com/eula', text)
+            self.assertIn('https://www.unrealengine.com/eula/content', text)
+            self.assertLess(len(text), 500)
+            self.assertNotIn('Agent API', text)
+            self.assertNotIn('Exact-name', text)
 
     def test_missing_mapping_is_unknown(self):
         self.assertEqual(self.mod.ai_record({}, {})['status'], 'unknown')
@@ -68,8 +81,8 @@ class SceneAiSyncTests(unittest.TestCase):
     def test_markdown_sync_preserves_rows_and_is_idempotent(self):
         text = '# Gallery\n\n    | Map | Category | Scale | Style | Dynamics | Agents | Tasks | UE | Cost | Source | Preview |\n    |---|---|---|---|---|---|---|---|---|---|---|\n    | `Demo` | Outside | Large | Modern | None | Human | Tracking | UE5 | Free | — | screenshot |\n'
         updated = self.mod.update_table(text, {'Demo': {'status': 'unknown', 'fabUrl': None}}, 'en')
-        self.assertIn('Generative AI use', updated)
-        self.assertIn('Unverified', updated)
+        self.assertIn('GenAI', updated)
+        self.assertIn(' ? |', updated)
         self.assertEqual(updated.count('`Demo`'), 1)
         self.assertEqual(updated, self.mod.update_table(updated, {'Demo': {'status': 'unknown', 'fabUrl': None}}, 'en'))
 
@@ -91,8 +104,8 @@ class SceneAiSyncTests(unittest.TestCase):
                 else:
                     self.assertTrue(ai['evidenceEndpoint'].startswith('https://www.fab.com/p/agents/listings/'))
                     self.assertIsInstance(ai['isAiForbidden'], bool)
-        self.assertIn('generative AI', en['aiNoAI'])
-        self.assertEqual(zh['aiUnknown'], '待核实')
+        self.assertEqual(en['aiNoAI'], 'GenAI: No')
+        self.assertEqual(zh['aiUnknown'], 'GenAI: ?')
 
 if __name__ == '__main__':
     unittest.main()

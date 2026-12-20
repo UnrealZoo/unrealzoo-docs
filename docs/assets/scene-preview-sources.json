@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "note": "Public Fab product previews and the separately labeled official UnrealZoo track_train example. Fab previews are not UnrealZoo runtime screenshots. Image display does not change asset permissions.",
+  "scenes": {
+    "Chinese Landscape （navmesh  lost some area）": {
+      "kind": "fab-example",
+      "imageFile": "fab-chinese-landscape.jpg",
+      "fabUrl": "https://www.fab.com/listings/31cc29db-b125-40e4-9331-afa5cbf746f2",
+      "listingTitle": "Chinese Landscape / 63 Assets",
+      "seller": "PackDev",
+      "imageUrl": "https://media.fab.com/image_previews/gallery_images/9d8b85bb-800a-4199-9e59-37acace3d563/d3f1314f-d008-4f0c-a9bb-002ae49a7ec0.jpg",
+      "mediaUid": "474e4a51-8868-4d92-9c3a-6979f913cdfe",
+      "position": 0,
+      "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
+      "candidate": false
+    },
+    "ContainerYard_Day": {
+      "kind": "fab-example",
+      "imageFile": "fab-container-yard-day.jpg",
+      "fabUrl": "https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc",
+      "listingTitle": "Container Yard Environment Set",
+      "seller": "Denys Rutkovskyi",
+      "imageUrl": "https://media.fab.com/image_previews/gallery_images/93c2a0ab-5596-4689-8dcd-d6574b75519a/5408c568-fc19-4ebb-8bbf-50c7b5575d2b.jpg",
+      "mediaUid": "d4f02727-8714-4e5e-9ed0-8ed3275f082c",
+      "position": 9,
+      "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
+      "candidate": true
+    },
+    "ContainerYard_Night": {
+      "kind": "fab-example",
+      "imageFile": "fab-container-yard-night.jpg",
+      "fabUrl": "https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc",
+      "listingTitle": "Container Yard Environment Set",
+      "seller": "Denys Rutkovskyi",
+      "imageUrl": "https://media.fab.com/image_previews/gallery_images/2bed19d4-96ae-4c92-9974-ee84e009a524/50fe28d4-c8f9-4e8d-82b1-1fc6e9f96a31.jpg",
+      "mediaUid": "48d6d265-938b-4801-891f-beca2e67e42f",
+      "position": 0,
+      "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
+      "candidate": false
+    },
+    "Demo_Roof": {
+      "kind": "fab-example",
+      "imageFile": "fab-roof-city.jpg",
+      "fabUrl": "https://www.fab.com/listings/7b055ea3-2213-4441-a49c-0cdb0ba05e59",
+      "listingTitle": "Roof - City Pack",
+      "seller": "PolySphere Studio",
+      "imageUrl": "https://media.fab.com/image_previews/gallery_images/4baa0a49-4cb8-4968-bcbe-ae3bdeb4e458/9a92ad2f-c5ff-41c9-a457-6d20713a2a1c.jpg",
+      "mediaUid": "1867bfd1-a666-4ed0-acdf-1ea4e2b75b37",
+      "position": 0,
+      "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
+      "candidate": true
+    },
+    "Greek_Island": {
+      "kind": "fab-example",
+      "imageFile": "fab-greek-island.jpg",
+      "fabUrl": "https://www.fab.com/listings/4c35232f-2c32-4db3-ad09-884af7ebf160",
+      "listingTitle": "Greek Island",
+      "seller": "Scale X",
+      "imageUrl": "https://media.fab.com/image_previews/gallery_images/b84331d6-604f-45c4-bb2a-1334af4cad17/b2e54623-3dea-4075-97de-15ae7ae4272e.jpg",
+      "mediaUid": "755cb5cd-9510-4463-b51c-bc2d76f65165",
+      "position": 9,
+      "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
+      "candidate": true
+    },
+    "Map_ChemicalPlant_1": {
+      "kind": "fab-example",
+      "imageFile": "fab-chemical-plant.jpg",
+      "fabUrl": "https://www.fab.com/listings/a70632d1-f2d2-4b4d-a621-0dc5c3b259fd",
+      "listingTitle": "Chemical Plant & Refinery Environment ( Refinery, Factory, Factory  Building )",
+      "seller": "FreshCan",
+      "imageUrl": "https://media.fab.com/image_previews/gallery_images/55219c1e-54fd-44c7-afa5-8a5a34ba9ad5/287f4693-bc0e-4ee0-a6d3-0e97a39ce184.jpg",
+      "mediaUid": "a1bf8589-91e4-4047-8959-9b3235c79660",
+      "position": 5,
+      "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
+      "candidate": true
+    },
+    "MiddleEast": {
+      "kind": "fab-example",
+      "imageFile": "fab-middle-east.jpg",
+      "fabUrl": "https://www.fab.com/listings/85cdf444-b566-433b-8f4f-361536361b0e",
+      "listingTitle": "Middle East",
+      "seller": "Kyrylo Sibiriakov",
+      "imageUrl": "https://media.fab.com/image_previews/gallery_images/71866c41-ae73-4df5-9232-a661f0f1ab84/585ca01a-4cea-4992-93ed-bd971d526015.jpg",
+      "mediaUid": "839bdee5-c33c-4a3a-8c5f-34007cafe10b",
+      "position": 0,
+      "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
+      "candidate": true
+    },
+    "Old_Town": {
+      "kind": "fab-example",
+      "imageFile": "fab-old-town.jpg",
+      "fabUrl": "https://www.fab.com/listings/82e45a3a-9ec3-4ecf-a22c-c016b5f6f9db",
+      "listingTitle": "Modular Old Town",
+      "seller": "CropCraft Studios",
+      "imageUrl": "https://media.fab.com/image_previews/gallery_images/fab8105e-b4db-418c-a0c2-8e03e921659a/d3e0fd1f-6719-4123-a275-ef21f8643527.jpg",
+      "mediaUid": "d1b4fdb7-78c4-45bd-a36e-d17ebae6473a",
+      "position": 0,
+      "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
+      "candidate": true
+    },
+    "SuburbNeighborhood_Day": {
+      "kind": "fab-example",
+      "imageFile": "fab-suburb-day.jpg",
+      "fabUrl": "https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123",
+      "listingTitle": "Suburb Neighborhood House Pack (Modular)",
+      "seller": "Finward Studios",
+      "imageUrl": "https://media.fab.com/image_previews/gallery_images/03c912da-62a2-4180-aa87-b1db8fee2fb2/5d6342e0-7993-43df-878a-0f8e9ce48f6b.jpg",
+      "mediaUid": "1e4c502d-7e63-430e-ae4f-6783d2691aed",
+      "position": 7,
+      "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
+      "candidate": false
+    },
+    "SuburbNeighborhood_Night": {
+      "kind": "fab-example",
+      "imageFile": "fab-suburb-night.jpg",
+      "fabUrl": "https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123",
+      "listingTitle": "Suburb Neighborhood House Pack (Modular)",
+      "seller": "Finward Studios",
+      "imageUrl": "https://media.fab.com/image_previews/gallery_images/317d17d9-41ea-4873-96ba-4ae44d7b809e/3e6af861-4e90-4b1a-b501-6b47c1ae66b5.jpg",
+      "mediaUid": "665c4d01-c514-423a-a0e0-a144a3778929",
+      "position": 2,
+      "retrievedAt": "2026-12-20T05:41:13.389576+00:00",
+      "candidate": false
+    },
+    "World Football Stadium": {
+      "kind": "fab-example",
+      "imageFile": "fab-world-football-stadium.jpg",
+      "fabUrl": "https://www.fab.com/listings/48ca3cb8-6b96-4ab0-9d2a-d2a616032ad8",
+      "listingTitle": "Euro Champions Football Stadium",
+      "seller": "ErikGames",
+      "imageUrl": "https://media.fab.com/image_previews/gallery_images/0c655fc6-ebb3-47e1-8d2e-04c571f6c84a/64c5204f-b59a-406d-8891-3e18e4eecd0a.jpg",
+      "mediaUid": "58fc7594-383f-4788-9259-ccc61d1a4753",
+      "position": 0,
+      "retrievedAt": "2026-12-20T05:50:03.484927+00:00",
+      "candidate": false
+    },
+    "track_train": {
+      "kind": "project-example",
+      "imageFile": "unrealzoo-track-train.png",
+      "sourceUrl": "https://github.com/UnrealZoo/unrealzoo-gym/blob/v3.1/doc/figs/UE4_ExampleScene/track_train.png",
+      "imageUrl": "https://raw.githubusercontent.com/UnrealZoo/unrealzoo-gym/v3.1/doc/figs/UE4_ExampleScene/track_train.png",
+      "seller": "UnrealZoo",
+      "retrievedAt": "2026-12-20T05:50:03.484927+00:00",
+      "candidate": false
+    }
+  }
+}

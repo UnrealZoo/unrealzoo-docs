@@ -61,16 +61,16 @@
     L = data.labels || data;
     var scenes = data.scenes || [];
     var zh = data.lang === 'zh';
-    var aiUsage = L.aiUsage || (zh ? '生成式 AI 使用' : 'Generative AI use');
-    var aiUnknown = L.aiUnknown || (zh ? '待核实' : 'Unverified');
+    var aiUsage = L.aiUsage || 'GenAI';
+    var aiUnknown = L.aiUnknown || 'GenAI: ?';
     var aiLabels = {
-      'noai': L.aiNoAI || (zh ? 'NoAI（禁止生成式 AI）' : 'NoAI (generative AI prohibited)'),
-      'ai-allowed': L.aiAllowed || (zh ? '生成式 AI：Yes（Fab标记）' : 'Generative AI: Yes (Fab flag)'),
+      'noai': L.aiNoAI || 'GenAI: No',
+      'ai-allowed': L.aiAllowed || 'GenAI: Yes',
       'unknown': aiUnknown
     };
     var aiDisclaimer = L.aiDisclaimer || (zh
-      ? 'NoAI限制生成式AI用途；Yes仅为基础商品当前标记，不代表全部依赖或数据集发布授权。'
-      : 'NoAI restricts generative AI use; Yes is only the current base-product marker, not authorization for all dependencies or dataset publication.');
+      ? 'GenAI 指生成式 AI：Yes 为允许标记，No 为禁止（NoAI），? 为待核实。'
+      : 'GenAI means generative AI: Yes = permitted flag; No = prohibited (NoAI); ? = unverified.');
 
     // Never infer permission from a missing or null isAiForbidden value.
     function aiStatus(s) {
@@ -80,7 +80,7 @@
 
     function aiText(s) {
       if (s.ai && s.ai.reason === 'maintainer-confirmed-original' && aiStatus(s) === 'ai-allowed') {
-        return L.aiOriginalAllowed || (zh ? '允许生成式 AI（自研）' : 'Generative AI permitted (self-developed)');
+        return L.aiOriginalAllowed || 'GenAI: Yes';
       }
       return aiLabels[aiStatus(s)];
     }
@@ -95,10 +95,37 @@
         : (L.marketplace || 'Marketplace');
     }
 
+    function previewCaption(s) {
+      var info = s.preview || {};
+      var project = info.kind === 'project-example';
+      var url = project ? info.sourceUrl : info.fabUrl;
+      if (project) {
+        if (!/^https:\/\/github\.com\/UnrealZoo\/unrealzoo-gym\/blob\//.test(url || '')) return null;
+      } else if (info.kind !== 'fab-example' || !/^https:\/\/www\.fab\.com\/listings\/[0-9a-f-]{36}$/.test(url || '')) return null;
+      var label = project ? (zh ? 'UnrealZoo 官方示例图' : 'Official UnrealZoo example')
+        : (info.candidate
+          ? (zh ? 'Fab 商品示例图（候选来源）' : 'Fab product example (candidate source)')
+          : (zh ? 'Fab 商品示例图' : 'Fab product example'));
+      var link = el('a', 'sg-preview-source', label + (info.seller ? ' · ' + info.seller : ''));
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.title = project ? (zh ? 'UnrealZoo 官方仓库中的场景示例图。' : 'Example scene image from the official UnrealZoo repository.')
+        : (zh ? '商品页示例，非 UnrealZoo 实际运行截图；图片权利归原作者所有。' : 'Product listing example, not an UnrealZoo runtime screenshot; image rights remain with the author.');
+      return link;
+    }
+
     function aiBadge(s) {
       var status = aiStatus(s);
-      var badge = el('span', 'sg-ai-badge sg-ai-' + status, aiText(s));
-      badge.title = aiUsage + ': ' + aiText(s) + '. ' + aiDisclaimer;
+      var badge = el('span', 'sg-tag sg-ai-badge sg-ai-' + status, aiText(s));
+      var meanings = zh
+        ? {'noai': '禁止生成式 AI（NoAI）', 'ai-allowed': '允许生成式 AI 标记', 'unknown': '生成式 AI 许可待核实'}
+        : {'noai': 'Generative AI prohibited (NoAI)', 'ai-allowed': 'Generative AI permitted flag', 'unknown': 'Generative AI permission unverified'};
+      badge.title = meanings[status] + '. ' + aiDisclaimer;
+      if (s.ai && s.ai.reason === 'maintainer-confirmed-original') {
+        badge.title += ' ' + (L.aiOriginalSource || (zh ? 'UnrealZoo 自研，维护者已确认允许使用' : 'Self-developed by UnrealZoo; maintainer-confirmed permission'));
+      }
+      badge.setAttribute('aria-label', meanings[status]);
       return badge;
     }
 
@@ -141,7 +168,13 @@
         source.appendChild(document.createTextNode(aiUnknown));
       }
       section.appendChild(source);
-      section.appendChild(el('p', 'sg-ai-disclaimer', aiDisclaimer));
+      var disclaimer = el('p', 'sg-ai-disclaimer', aiDisclaimer + ' ');
+      var license = el('a', null, zh ? '原始许可' : 'Original license');
+      license.href = 'https://www.fab.com/eula';
+      license.target = '_blank';
+      license.rel = 'noopener noreferrer';
+      disclaimer.appendChild(license);
+      section.appendChild(disclaimer);
       return section;
     }
     // Native details start open for no-JS readers; the grid is the compact view.
@@ -179,9 +212,7 @@
     populate(selU, uniq(scenes.map(function (s) { return s.ue; })), L.ue || 'UE');
     populate(selAi, ['noai', 'ai-allowed', 'unknown'], aiUsage);
     Array.prototype.forEach.call(selAi.options, function (option) {
-      if (option.value) option.textContent = option.value === 'ai-allowed'
-        ? (L.aiAllowedFilter || (zh ? '生成式 AI：允许／Yes（含自研）' : 'Generative AI: permitted / Yes (incl. self-developed)'))
-        : aiLabels[option.value];
+      if (option.value) option.textContent = aiLabels[option.value];
     });
     [selC, selS, selSt, selT, selU, selAi].forEach(function (s, i) {
       s.setAttribute('aria-label', [L.category || 'Category', L.scale || 'Scale', L.style || 'Style', L.task || 'Task', L.ue || 'UE', aiUsage][i]);
@@ -258,6 +289,16 @@
         im.src = assetBase + 'scenes/' + s.img;
         im.alt = s.name;
         box.appendChild(im);
+        var attribution = previewCaption(s);
+        if (attribution) {
+          box.appendChild(attribution);
+          var previewNotice = s.preview.kind === 'project-example'
+            ? (zh ? '此图来自 UnrealZoo 官方项目仓库；图片展示不改变场景及其第三方依赖的使用许可。'
+                  : 'This example comes from the official UnrealZoo project repository; image display does not change permissions for the scene or its third-party dependencies.')
+            : (zh ? '此图来自 Fab 商品页，不是 UnrealZoo 实际运行截图；图片权利归原作者所有，使用许可仍以场景标记及适用协议为准。'
+                  : 'This is a Fab product example, not an UnrealZoo runtime screenshot. Image rights remain with the author; scene permissions and the applicable license still apply.');
+          box.appendChild(el('p', 'sg-preview-notice', previewNotice));
+        }
       }
       if (s.videoEmbed) {
         var demo = document.createElement('details');
@@ -397,10 +438,12 @@
         nm.href = '#';
         nm.onclick = function (ev) { ev.preventDefault(); openDetail(s); };
         meta.appendChild(nm);
-        meta.appendChild(aiBadge(s));
+        var attribution = previewCaption(s);
+        if (attribution) meta.appendChild(attribution);
         var tags = el('div', 'sg-tags');
         (s.cats || []).slice(0, 3).forEach(function (t) { tags.appendChild(el('span', 'sg-tag', labelValue(t))); });
         if (s.ue && s.ue !== '—') tags.appendChild(el('span', 'sg-tag', s.ue));
+        tags.appendChild(aiBadge(s));
         meta.appendChild(tags);
         if (s.source) {
           var lk = el('a', 'sg-link', (candidateSource(s) ? sourceText(s) : (L.asset || 'Asset link')) + ' ↗');
