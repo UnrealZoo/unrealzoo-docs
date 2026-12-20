@@ -74,9 +74,10 @@
       "mappingMethod": "gallery-source-redirect"
     },
     "ContainerYard_Day": {
-      "fabUrl": null,
-      "sourceUrl": null,
-      "mappingMethod": "unresolved"
+      "fabUrl": "https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc",
+      "sourceUrl": "https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc",
+      "mappingMethod": "name-search-candidate",
+      "mappingStatus": "candidate"
     },
     "ContainerYard_Day（crash）": {
       "fabUrl": "https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc",
@@ -94,9 +95,10 @@
       "mappingMethod": "gallery-source-redirect"
     },
     "Demo_Roof": {
-      "fabUrl": null,
-      "sourceUrl": null,
-      "mappingMethod": "unresolved"
+      "fabUrl": "https://www.fab.com/listings/7b055ea3-2213-4441-a49c-0cdb0ba05e59",
+      "sourceUrl": "https://www.fab.com/listings/7b055ea3-2213-4441-a49c-0cdb0ba05e59",
+      "mappingMethod": "name-search-candidate",
+      "mappingStatus": "candidate"
     },
     "Desert Ruins": {
       "fabUrl": "https://www.fab.com/listings/c69962fc-d5aa-4c2a-bc73-828972a99cad",
@@ -151,7 +153,11 @@
     "FlexibleRoom": {
       "fabUrl": null,
       "sourceUrl": null,
-      "mappingMethod": "unresolved"
+      "mappingMethod": "maintainer-confirmed-original",
+      "ownership": "original",
+      "generativeAiAllowed": true,
+      "confirmedAt": "2026-12-20",
+      "permissionBasis": "UnrealZoo maintainer confirmation: self-developed and permitted for generative AI use."
     },
     "Forest Gas Station": {
       "fabUrl": "https://www.fab.com/listings/ce0f0c71-7538-447b-889c-4adf51e16d5b",
@@ -179,9 +185,10 @@
       "mappingMethod": "gallery-source-redirect"
     },
     "Greek_Island": {
-      "fabUrl": null,
-      "sourceUrl": null,
-      "mappingMethod": "unresolved"
+      "fabUrl": "https://www.fab.com/listings/4c35232f-2c32-4db3-ad09-884af7ebf160",
+      "sourceUrl": "https://www.fab.com/listings/4c35232f-2c32-4db3-ad09-884af7ebf160",
+      "mappingMethod": "name-search-candidate",
+      "mappingStatus": "candidate"
     },
     "Holding Cells": {
       "fabUrl": "https://www.fab.com/listings/a944970c-d3c3-4d3d-bbf4-49b6a60f64e0",
@@ -259,9 +266,10 @@
       "mappingMethod": "gallery-source-redirect"
     },
     "Map_ChemicalPlant_1": {
-      "fabUrl": null,
-      "sourceUrl": null,
-      "mappingMethod": "unresolved"
+      "fabUrl": "https://www.fab.com/listings/a70632d1-f2d2-4b4d-a621-0dc5c3b259fd",
+      "sourceUrl": "https://www.fab.com/listings/a70632d1-f2d2-4b4d-a621-0dc5c3b259fd",
+      "mappingMethod": "name-search-candidate",
+      "mappingStatus": "candidate"
     },
     "Medieval Castle": {
       "fabUrl": "https://www.fab.com/listings/451900df-be30-426a-81bf-fc610e9d28bb",
@@ -289,9 +297,10 @@
       "mappingMethod": "gallery-source-redirect"
     },
     "MiddleEast": {
-      "fabUrl": null,
-      "sourceUrl": null,
-      "mappingMethod": "unresolved"
+      "fabUrl": "https://www.fab.com/listings/85cdf444-b566-433b-8f4f-361536361b0e",
+      "sourceUrl": "https://www.fab.com/listings/85cdf444-b566-433b-8f4f-361536361b0e",
+      "mappingMethod": "name-search-candidate",
+      "mappingStatus": "candidate"
     },
     "Modular Building Set": {
       "fabUrl": "https://www.fab.com/listings/474a0598-ed86-40b6-baa1-c801d96ef4ab",
@@ -354,9 +363,10 @@
       "mappingMethod": "gallery-source-redirect"
     },
     "Old_Town": {
-      "fabUrl": null,
-      "sourceUrl": null,
-      "mappingMethod": "unresolved"
+      "fabUrl": "https://www.fab.com/listings/82e45a3a-9ec3-4ecf-a22c-c016b5f6f9db",
+      "sourceUrl": "https://www.fab.com/listings/82e45a3a-9ec3-4ecf-a22c-c016b5f6f9db",
+      "mappingMethod": "name-search-candidate",
+      "mappingStatus": "candidate"
     },
     "Opera House Kit": {
       "fabUrl": "https://www.fab.com/listings/69c389ae-15ad-4eb8-9424-4daba6f11027",

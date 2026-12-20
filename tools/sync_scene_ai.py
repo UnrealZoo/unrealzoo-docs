@@ -24,13 +24,23 @@ SNAPSHOT = ROOT / 'docs/assets/scene-ai-audit.json'
 BASE = 'https://www.fab.com/p/agents/listings/'
 FAB_URL = re.compile(r'https://www\.fab\.com/listings/[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}')
 LABELS = {
-    'en': {'aiUsage': 'Fab AI usage', 'aiNoAI': 'NoAI', 'aiAllowed': 'AI usage: Yes', 'aiUnknown': 'Unverified', 'aiChecked': 'Checked', 'aiSource': 'Fab listing', 'aiDisclaimer': 'Current base-asset listing only, not clearance of all scene dependencies or public dataset release. NoAI restricts defined generative-AI uses; check the applicable license.'},
-    'zh': {'aiUsage': 'Fab AI 使用', 'aiNoAI': 'NoAI', 'aiAllowed': 'AI使用标记：Yes', 'aiUnknown': '待核实', 'aiChecked': '核查日期', 'aiSource': 'Fab 商品页', 'aiDisclaimer': '仅为当前基础场景商品标记，不代表全部场景依赖或数据集公开发布均已获授权。NoAI 限制协议定义的生成式 AI 用途；请核对适用许可证。'}
+    'en': {'aiUsage': 'Generative AI use', 'aiNoAI': 'NoAI (generative AI prohibited)', 'aiAllowed': 'Generative AI: Yes (Fab flag)', 'aiUnknown': 'Unverified', 'aiOriginalAllowed': 'Generative AI permitted (self-developed)', 'aiOriginalSource': 'Self-developed by UnrealZoo; maintainer-confirmed permission', 'aiCandidateSource': 'Candidate Fab source (map association unverified)', 'aiChecked': 'Checked / confirmed', 'aiSource': 'Fab listing', 'aiDisclaimer': 'NoAI prohibits the generative-AI uses defined by the applicable license, not all AI research. Fab flags describe the base asset only; self-developed permission is recorded separately. Check other scene dependencies and dataset-release rights.'},
+    'zh': {'aiUsage': '生成式 AI 使用', 'aiNoAI': 'NoAI（禁止生成式 AI）', 'aiAllowed': '生成式 AI：Yes（Fab标记）', 'aiUnknown': '待核实', 'aiOriginalAllowed': '允许生成式 AI（自研）', 'aiOriginalSource': 'UnrealZoo 自主开发；维护者已确认允许使用', 'aiCandidateSource': '候选 Fab 来源（地图对应待确认）', 'aiChecked': '核查／确认日期', 'aiSource': 'Fab 商品页', 'aiDisclaimer': 'NoAI 禁止适用协议定义的生成式 AI 用途，并非禁止所有 AI 研究。Fab 标记仅针对基础商品；自研场景的许可单独记录。其他场景依赖及数据集公开发布权限仍需分别核对。'}
 }
 
 def ai_record(mapping, records):
     url = mapping.get('fabUrl')
     result = {'status': 'unknown', 'isAiForbidden': None, 'checkedAt': None, 'fabUrl': url, 'evidenceEndpoint': None, 'reason': 'missing-source'}
+    if (mapping.get('ownership') == 'original' and mapping.get('generativeAiAllowed') is True
+            and mapping.get('confirmedAt') and mapping.get('permissionBasis')):
+        result.update(status='ai-allowed', checkedAt=mapping['confirmedAt'], fabUrl=None,
+                      reason='maintainer-confirmed-original', permissionBasis=mapping['permissionBasis'])
+        return result
+    if mapping.get('mappingStatus') == 'candidate':
+        if url and not FAB_URL.fullmatch(url):
+            raise ValueError('Invalid candidate Fab URL: ' + url)
+        result['reason'] = 'candidate-source'
+        return result
     if not url:
         return result
     if not FAB_URL.fullmatch(url):
@@ -55,25 +65,41 @@ def ai_record(mapping, records):
     return result
 
 def update_table(text, by_name, lang):
-    labels = {'noai': 'NoAI', 'ai-allowed': 'AI usage: Yes' if lang == 'en' else 'AI使用标记：Yes', 'unknown': 'Unverified' if lang == 'en' else '待核实'}
+    words = LABELS[lang]
+    labels = {'noai': words['aiNoAI'], 'ai-allowed': words['aiAllowed'], 'unknown': words['aiUnknown']}
     result = []
     table = False
     for line in text.splitlines():
         if line.startswith('    | ') and re.match(r'    \| (Map|地图) \|', line):
             table = True
-            if ' | AI usage |' not in line and ' | AI 使用 |' not in line:
-                line = line.rstrip() + (' AI usage |' if lang == 'en' else ' AI 使用 |')
+            cells = line.split('|')
+            if len(cells) == 13:
+                line = line.rstrip() + (' Generative AI use |' if lang == 'en' else ' 生成式 AI 使用 |')
+            elif len(cells) == 14:
+                cells[-2] = ' Generative AI use ' if lang == 'en' else ' 生成式 AI 使用 '
+                line = '|'.join(cells)
         elif table and line.startswith('    |---'):
             if len(line.split('|')) == 13:
                 line = line.rstrip() + '---|'
         elif table and line.startswith('    | ') and re.search(r'`([^`]+)`', line):
             name = re.search(r'`([^`]+)`', line).group(1)
             ai = by_name[name]
-            label = labels[ai['status']]
+            original = ai.get('reason') == 'maintainer-confirmed-original'
+            candidate = ai.get('reason') == 'candidate-source'
+            label = words['aiOriginalAllowed'] if original else labels[ai['status']]
+            if candidate:
+                label += ' (candidate source)' if lang == 'en' else '（候选来源）'
             value = '[' + label + '](' + ai['fabUrl'] + ')' if ai.get('fabUrl') else label
             cells = line.split('|')
+            if candidate and cells[10].strip() == '—':
+                cells[10] = ' [' + words['aiCandidateSource'] + '](' + ai['fabUrl'] + ') '
+            elif original:
+                cells[10] = ' UnrealZoo (self-developed) ' if lang == 'en' else ' UnrealZoo（自研） '
+            elif ai.get('fabUrl') and cells[10].strip() == '—':
+                link_label = 'Marketplace' if lang == 'en' else '市场链接'
+                cells[10] = ' [' + link_label + '](' + ai['fabUrl'] + ') '
             if len(cells) == 13:
-                line = line.rstrip() + ' ' + value + ' |'
+                line = '|'.join(cells).rstrip() + ' ' + value + ' |'
             elif len(cells) == 14:
                 cells[-2] = ' ' + value + ' '
                 line = '|'.join(cells)
@@ -91,25 +117,28 @@ def update_summary(text, rows, lang):
     dates = [r['ai']['checkedAt'] for r in rows if r['ai'].get('checkedAt')]
     checked = max(dates)[:10] if dates else '—'
     if lang == 'en':
-        body = ('### Fab AI-use labels\n\n'
-                f'Checked **{checked}** using the [official Fab Agent API](https://www.fab.com/llms.txt). '
-                f'Among {len(rows)} catalogue rows: **NoAI {counts["noai"]} · AI usage: Yes {counts["ai-allowed"]} · Unverified {counts["unknown"]}**. '
+        body = ('### Generative-AI permissions\n\n'
+                f'Checked / confirmed **{checked}**. Fab asset flags come from the [official Fab Agent API](https://www.fab.com/llms.txt); '
+                'self-developed scene permission is confirmed separately by the UnrealZoo maintainer. '
+                f'Among {len(rows)} catalogue rows: **NoAI (generative AI prohibited) {counts["noai"]} · Generative AI permitted/Yes {counts["ai-allowed"]} · Unverified {counts["unknown"]}**. '
                 f'Exact-name deduplication gives {len(unique)} scene names ({ucounts["noai"]} / {ucounts["ai-allowed"]} / {ucounts["unknown"]}, respectively).\n\n'
-                '**NoAI** restricts the generative-AI uses defined by the applicable license, not all AI research. '
-                '**AI usage: Yes** reports the current base-asset listing flag only; it is not blanket permission for every dependency or for public dataset release. '
-                'Unverified includes unavailable listings and scenes without confirmed source mappings; it never means permission. '
-                'Check the [Fab license](https://www.fab.com/eula), the license applicable when the asset was acquired, and all added characters, vehicles, textures and animations.\n\n'
-                'Filter by **Fab AI usage**, inspect the label on each card, or open details for the check date and Fab evidence link. The full table below includes the same labels.')
+                '**NoAI (generative AI prohibited)** concerns the generative-AI uses defined by the applicable license, not all AI research. '
+                '**Generative AI: Yes (Fab flag)** reports the current base-asset listing only; it is not blanket permission for every dependency or public dataset release. '
+                '**FlexibleRoom is self-developed by UnrealZoo and permits generative-AI use**, as confirmed by the maintainer. '
+                'Candidate source links are explicitly marked; an unconfirmed map-to-product association remains Unverified. '
+                'Check the [Fab license](https://www.fab.com/eula), acquisition terms and any added third-party assets.\n\n'
+                'Use the **Generative AI use** filter, inspect each card, or open details for the check/confirmation date and source. The full table shows the same labels.')
     else:
-        body = ('### Fab AI 使用标记\n\n'
-                f'于 **{checked}** 通过 [Fab 官方 Agent API](https://www.fab.com/llms.txt) 核查。'
-                f'全部 {len(rows)} 条图库记录中：**NoAI {counts["noai"]} · AI使用标记 Yes {counts["ai-allowed"]} · 待核实 {counts["unknown"]}**。'
+        body = ('### 生成式 AI 使用许可\n\n'
+                f'核查／确认日期：**{checked}**。Fab 商品标记来自 [官方 Agent API](https://www.fab.com/llms.txt)，自研场景许可由 UnrealZoo 维护者单独确认。'
+                f'全部 {len(rows)} 条图库记录中：**NoAI（禁止生成式 AI）{counts["noai"]} · 生成式 AI 允许／Yes {counts["ai-allowed"]} · 待核实 {counts["unknown"]}**。'
                 f'按完全相同名称去重后为 {len(unique)} 个场景名（三类分别为 {ucounts["noai"]} / {ucounts["ai-allowed"]} / {ucounts["unknown"]}）。\n\n'
-                '**NoAI** 限制适用协议定义的生成式 AI 用途，并非禁止所有 AI 研究。'
-                '**AI使用标记 Yes** 仅代表当前基础场景商品标记，不是全部依赖或数据集公开发布的统一授权。'
-                '“待核实”包括商品不可访问、缺少可靠来源映射等情况，不能当作允许使用。'
-                '请结合 [Fab 许可协议](https://www.fab.com/eula)、资产取得时的适用许可，以及额外角色、车辆、纹理、动画等依赖核查。\n\n'
-                '可用 **Fab AI 使用** 下拉框筛选，查看卡片标签，或打开详情查看核查日期及 Fab 来源。下方完整属性表同步显示相同标记。')
+                '**NoAI（禁止生成式 AI）** 指禁止适用协议定义的生成式 AI 用途，并非禁止所有 AI 研究。'
+                '**生成式 AI：Yes（Fab标记）** 仅代表当前基础商品标记，不是全部依赖或数据集公开发布的统一授权。'
+                '**FlexibleRoom 由 UnrealZoo 自主开发，维护者已确认允许生成式 AI 使用。**'
+                '候选来源链接已明确标注；地图与商品的对应关系未确认时仍保留“待核实”。'
+                '请结合 [Fab 许可协议](https://www.fab.com/eula)、取得时的适用条款及额外第三方资产分别核查。\n\n'
+                '可用 **生成式 AI 使用** 下拉框筛选，查看卡片标签，或打开详情查看核查／确认日期及来源。下方完整属性表同步显示相同标记。')
     block = '<!-- scene-ai-summary:start -->\n' + body + '\n<!-- scene-ai-summary:end -->\n\n'
     pattern = r'<!-- scene-ai-summary:start -->.*?<!-- scene-ai-summary:end -->\n*'
     if re.search(pattern, text, re.S):
@@ -163,7 +192,10 @@ def synchronize(records, check=False):
         data = json.loads(path.read_text())
         data.update(LABELS[lang])
         for scene in data['scenes']:
-            scene['ai'] = ai_record(mappings.get(scene['name'], {}), records)
+            mapping = mappings.get(scene['name'], {})
+            scene['ai'] = ai_record(mapping, records)
+            if not scene.get('source') and mapping.get('sourceUrl'):
+                scene['source'] = mapping['sourceUrl']
         catalogs[lang] = data
         outputs[path] = json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n'
         by_name = {s['name']: s['ai'] for s in data['scenes']}
@@ -179,6 +211,9 @@ def synchronize(records, check=False):
         compact.append({'fabUrl': url, 'httpStatus': rec.get('httpStatus'), 'checkedAt': rec.get('checkedAt'), 'data': {k: d.get(k) for k in ('uid', 'title', 'isAiForbidden', 'isAiGenerated')}, 'licenses': [{'name': x.get('name'), 'group': x.get('group'), 'slug': x.get('slug')} for x in (d.get('licenses') or rec.get('licenses') or [])], 'seller': (d.get('user') or {}).get('sellerName') or rec.get('seller')})
     # Preserve compact records with the same schema needed for offline regeneration.
     snapshot = {'schemaVersion': 1, 'apiDocumentation': 'https://www.fab.com/llms.txt', 'catalogueRows': len(en), 'distinctSceneNames': len({s['name'] for s in en}), 'rowCounts': dict(Counter(s['ai']['status'] for s in en)), 'sceneCounts': dict(Counter(s['ai']['status'] for s in {s['name']: s for s in en}.values())), 'listings': compact}
+    snapshot['originalAuthorizations'] = {name: {key: value for key, value in mapping.items()
+                                               if key in ('ownership', 'generativeAiAllowed', 'confirmedAt', 'permissionBasis')}
+                                          for name, mapping in mappings.items() if mapping.get('ownership') == 'original'}
     outputs[SNAPSHOT] = json.dumps(snapshot, ensure_ascii=False, indent=2) + '\n'
     changed = [str(p.relative_to(ROOT)) for p, content in outputs.items() if not p.exists() or p.read_text() != content]
     if check:

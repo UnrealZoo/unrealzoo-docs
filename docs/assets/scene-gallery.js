@@ -61,11 +61,11 @@
     L = data.labels || data;
     var scenes = data.scenes || [];
     var zh = data.lang === 'zh';
-    var aiUsage = L.aiUsage || (zh ? 'AI使用' : 'AI usage');
-    var aiUnknown = L.aiUnknown || (zh ? '未知' : 'Unknown');
+    var aiUsage = L.aiUsage || (zh ? '生成式 AI 使用' : 'Generative AI use');
+    var aiUnknown = L.aiUnknown || (zh ? '待核实' : 'Unverified');
     var aiLabels = {
-      'noai': L.aiNoAI || (zh ? 'NoAI（生成式AI限制）' : 'NoAI (generative AI restriction)'),
-      'ai-allowed': L.aiAllowed || (zh ? 'AI使用标记：Yes' : 'AI usage marker: Yes'),
+      'noai': L.aiNoAI || (zh ? 'NoAI（禁止生成式 AI）' : 'NoAI (generative AI prohibited)'),
+      'ai-allowed': L.aiAllowed || (zh ? '生成式 AI：Yes（Fab标记）' : 'Generative AI: Yes (Fab flag)'),
       'unknown': aiUnknown
     };
     var aiDisclaimer = L.aiDisclaimer || (zh
@@ -78,10 +78,27 @@
       return status === 'noai' || status === 'ai-allowed' ? status : 'unknown';
     }
 
+    function aiText(s) {
+      if (s.ai && s.ai.reason === 'maintainer-confirmed-original' && aiStatus(s) === 'ai-allowed') {
+        return L.aiOriginalAllowed || (zh ? '允许生成式 AI（自研）' : 'Generative AI permitted (self-developed)');
+      }
+      return aiLabels[aiStatus(s)];
+    }
+
+    function candidateSource(s) {
+      return s.ai && s.ai.reason === 'candidate-source';
+    }
+
+    function sourceText(s) {
+      return candidateSource(s)
+        ? (L.aiCandidateSource || (zh ? '候选 Fab 来源（地图对应待确认）' : 'Candidate Fab source (map association unverified)'))
+        : (L.marketplace || 'Marketplace');
+    }
+
     function aiBadge(s) {
       var status = aiStatus(s);
-      var badge = el('span', 'sg-ai-badge sg-ai-' + status, aiLabels[status]);
-      badge.title = aiUsage + ': ' + aiLabels[status] + '. ' + aiDisclaimer;
+      var badge = el('span', 'sg-ai-badge sg-ai-' + status, aiText(s));
+      badge.title = aiUsage + ': ' + aiText(s) + '. ' + aiDisclaimer;
       return badge;
     }
 
@@ -105,10 +122,16 @@
       }
       section.appendChild(checked);
       var source = el('div', 'sg-modal-kv');
-      var sourceLabel = L.aiSource || (zh ? 'Fab来源' : 'Fab source');
+      var sourceLabel = info.reason === 'maintainer-confirmed-original'
+        ? (zh ? '许可依据' : 'Permission basis')
+        : (candidateSource(s) ? sourceText(s) : (L.aiSource || (zh ? 'Fab来源' : 'Fab source')));
       source.appendChild(el('b', null, sourceLabel + ':'));
+      if (info.reason === 'maintainer-confirmed-original') {
+        source.appendChild(document.createTextNode(L.aiOriginalSource || (zh
+          ? 'UnrealZoo 自主开发；维护者已确认允许使用'
+          : 'Self-developed by UnrealZoo; maintainer-confirmed permission')));
       // Only audited, canonical Fab listing URLs belong in the AI source row.
-      if (typeof info.fabUrl === 'string' && /^https:\/\/www\.fab\.com\/listings\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(info.fabUrl)) {
+      } else if (typeof info.fabUrl === 'string' && /^https:\/\/www\.fab\.com\/listings\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(info.fabUrl)) {
         var link = el('a', 'sg-ai-source', sourceLabel + ' ↗');
         link.href = info.fabUrl;
         link.target = '_blank';
@@ -156,7 +179,9 @@
     populate(selU, uniq(scenes.map(function (s) { return s.ue; })), L.ue || 'UE');
     populate(selAi, ['noai', 'ai-allowed', 'unknown'], aiUsage);
     Array.prototype.forEach.call(selAi.options, function (option) {
-      if (option.value) option.textContent = aiLabels[option.value];
+      if (option.value) option.textContent = option.value === 'ai-allowed'
+        ? (L.aiAllowedFilter || (zh ? '生成式 AI：允许／Yes（含自研）' : 'Generative AI: permitted / Yes (incl. self-developed)'))
+        : aiLabels[option.value];
     });
     [selC, selS, selSt, selT, selU, selAi].forEach(function (s, i) {
       s.setAttribute('aria-label', [L.category || 'Category', L.scale || 'Scale', L.style || 'Style', L.task || 'Task', L.ue || 'UE', aiUsage][i]);
@@ -295,7 +320,7 @@
       }
       var links = el('div', 'sg-modal-kv');
       if (s.source) {
-        var l1 = el('a', null, L.marketplace || 'Marketplace');
+        var l1 = el('a', null, sourceText(s));
         l1.href = s.source;
         l1.target = '_blank';
         l1.rel = 'noopener';
@@ -333,7 +358,7 @@
     /* ---- 渲染 ---- */
     function matches(s, q) {
       if (q) {
-        var terms = [s.name].concat(s.cats, s.scale, s.style, s.dyn, s.agents, s.tasks, [s.ue], [s.cost], [aiStatus(s), aiLabels[aiStatus(s)]]);
+        var terms = [s.name].concat(s.cats, s.scale, s.style, s.dyn, s.agents, s.tasks, [s.ue], [s.cost], [aiStatus(s), aiLabels[aiStatus(s)], aiText(s)]);
         var hay = terms.concat(terms.map(labelValue)).join(' ').toLowerCase();
         if (hay.indexOf(q) < 0) return false;
       }
@@ -378,7 +403,7 @@
         if (s.ue && s.ue !== '—') tags.appendChild(el('span', 'sg-tag', s.ue));
         meta.appendChild(tags);
         if (s.source) {
-          var lk = el('a', 'sg-link', (L.asset || 'Asset link') + ' ↗');
+          var lk = el('a', 'sg-link', (candidateSource(s) ? sourceText(s) : (L.asset || 'Asset link')) + ' ↗');
           lk.href = s.source;
           lk.target = '_blank';
           lk.rel = 'noopener';

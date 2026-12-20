@@ -31,6 +31,7 @@ CHECKS = r"""
     var ai = root.querySelector('select[aria-label="' + fixture.labels.aiUsage + '"]');
     check(!!ai, 'AI filter is accessible and localized');
     check(Array.from(ai.options).map(function (o) { return o.value; }).join(',') === ',noai,ai-allowed,unknown', 'all three explicit states are filterable');
+    check(!ai.options[2].textContent.includes('Fab'), 'allowed filter covers both Fab flags and self-developed permission');
     check(cards().length === 24, 'initial pagination remains 24');
     check(cards()[0].querySelector('.sg-ai-noai').textContent === fixture.labels.aiNoAI, 'visible localized NoAI badge');
     check(cards()[1].querySelector('.sg-ai-ai-allowed').textContent === fixture.labels.aiAllowed, 'visible localized Yes badge');
@@ -84,6 +85,19 @@ CHECKS = r"""
     modal.querySelector('.sg-modal-close').click();
     cards()[3].querySelector('.sg-name').click();
     check(!modal.querySelector('.sg-ai-source'), 'non-Fab AI source is not linked');
+    modal.querySelector('.sg-modal-close').click();
+    payload.scenes[1].ai = {status: 'ai-allowed', isAiForbidden: null, reason: 'maintainer-confirmed-original', checkedAt: '2026-12-20', fabUrl: null};
+    root.querySelector('.sg-btn').click();
+    check(cards()[1].querySelector('.sg-ai-badge').textContent.includes(fixture.lang === 'zh' ? '自研' : 'self-developed'), 'self-developed permission has distinct badge');
+    cards()[1].querySelector('.sg-name').click();
+    check(!modal.querySelector('.sg-ai-source') && modal.querySelector('.sg-ai-detail').textContent.includes(fixture.lang === 'zh' ? '维护者' : 'maintainer'), 'self-developed permission shows maintainer basis without invented Fab source');
+    modal.querySelector('.sg-modal-close').click();
+    payload.scenes[3].ai = {status: 'unknown', isAiForbidden: null, reason: 'candidate-source', fabUrl: fixture.scenes[0].ai.fabUrl};
+    payload.scenes[3].source = fixture.scenes[0].ai.fabUrl;
+    root.querySelector('.sg-btn').click();
+    check(cards()[3].querySelector('.sg-link').textContent.includes(fixture.lang === 'zh' ? '候选' : 'Candidate'), 'candidate card source is explicitly qualified');
+    cards()[3].querySelector('.sg-name').click();
+    check(modal.querySelector('.sg-ai-source').textContent.includes(fixture.lang === 'zh' ? '候选' : 'Candidate') && modal.querySelector('.sg-ai-unknown'), 'candidate source remains unverified');
     document.getElementById('result').textContent = JSON.stringify({passed: passed});
   } catch (e) {
     document.getElementById('result').textContent = JSON.stringify({passed: passed, error: e.message});
@@ -97,7 +111,7 @@ class SceneGalleryAITests(unittest.TestCase):
         chrome = next((shutil.which(x) for x in ['google-chrome', 'chromium', 'chromium-browser'] if shutil.which(x)), None)
         if not chrome:
             self.skipTest('Chrome/Chromium required for real-DOM regression tests')
-        labels = ({'aiUsage': 'AI使用', 'aiNoAI': 'NoAI（生成式AI限制）', 'aiAllowed': 'AI使用标记：Yes', 'aiUnknown': '未知', 'aiChecked': '核查日期', 'aiSource': 'Fab来源', 'aiDisclaimer': 'NoAI限制生成式AI用途；Yes仅为基础商品当前标记，不代表全部依赖或数据集发布授权。'} if lang == 'zh' else {'aiUsage': 'AI usage', 'aiNoAI': 'NoAI (generative AI restriction)', 'aiAllowed': 'AI usage marker: Yes', 'aiUnknown': 'Unknown', 'aiChecked': 'Checked', 'aiSource': 'Fab source', 'aiDisclaimer': 'NoAI restricts generative AI use; Yes is only the current base-product marker, not authorization for all dependencies or dataset publication.'})
+        labels = ({'aiUsage': '生成式 AI 使用', 'aiNoAI': 'NoAI（禁止生成式 AI）', 'aiAllowed': '生成式 AI：Yes（Fab标记）', 'aiUnknown': '待核实', 'aiChecked': '核查日期', 'aiSource': 'Fab来源', 'aiDisclaimer': 'NoAI限制生成式AI用途；Yes仅为基础商品当前标记，不代表全部依赖或数据集发布授权。'} if lang == 'zh' else {'aiUsage': 'Generative AI use', 'aiNoAI': 'NoAI (generative AI prohibited)', 'aiAllowed': 'Generative AI: Yes (Fab flag)', 'aiUnknown': 'Unverified', 'aiChecked': 'Checked', 'aiSource': 'Fab source', 'aiDisclaimer': 'NoAI restricts generative AI use; Yes is only the current base-product marker, not authorization for all dependencies or dataset publication.'})
         scenes: list[dict[str, Any]] = [dict(name='Scene ' + str(i), cats=['forest' if i == 0 else 'urban'], scale=['small'], style=['realistic'], tasks=['navigation'], ue='5.4') for i in range(30)]
         scenes[0].update(ai=dict(status='noai', isAiForbidden=True, checkedAt='2026-12-20T01:02:03Z', fabUrl='https://www.fab.com/listings/12345678-1234-1234-1234-123456789abc'), videoEmbed='https://example.org/embed')
         scenes[1]['ai'] = dict(status='ai-allowed', isAiForbidden=False, checkedAt=None, fabUrl=None)

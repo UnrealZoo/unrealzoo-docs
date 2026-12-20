@@ -33,6 +33,30 @@ class SceneAiSyncTests(unittest.TestCase):
             self.assertEqual(ai['status'], 'unknown')
             self.assertIsNone(ai['isAiForbidden'])
 
+    def test_candidate_link_does_not_grant_permission(self):
+        mapping = dict(self.mapping, mappingStatus='candidate')
+        ai = self.mod.ai_record(mapping, self.record(False))
+        self.assertEqual(ai['status'], 'unknown')
+        self.assertEqual(ai['reason'], 'candidate-source')
+        self.assertIsNone(ai['isAiForbidden'])
+        self.assertEqual(ai['fabUrl'], self.url)
+
+    def test_original_authorization_is_not_a_fabricated_fab_flag(self):
+        mapping = {'ownership': 'original', 'generativeAiAllowed': True,
+                   'confirmedAt': '2026-12-20', 'permissionBasis': 'UnrealZoo maintainer confirmation'}
+        ai = self.mod.ai_record(mapping, {})
+        self.assertEqual(ai['status'], 'ai-allowed')
+        self.assertEqual(ai['reason'], 'maintainer-confirmed-original')
+        self.assertEqual(ai['checkedAt'], '2026-12-20')
+        self.assertIsNone(ai['isAiForbidden'])
+        self.assertIsNone(ai['fabUrl'])
+        self.assertIsNone(ai['evidenceEndpoint'])
+
+    def test_labels_explicitly_scope_noai_to_generative_ai(self):
+        self.assertIn('generative AI', self.mod.LABELS['en']['aiNoAI'])
+        self.assertIn('生成式', self.mod.LABELS['zh']['aiNoAI'])
+        self.assertIn('生成式', self.mod.LABELS['zh']['aiOriginalAllowed'])
+
     def test_missing_mapping_is_unknown(self):
         self.assertEqual(self.mod.ai_record({}, {})['status'], 'unknown')
 
@@ -44,7 +68,7 @@ class SceneAiSyncTests(unittest.TestCase):
     def test_markdown_sync_preserves_rows_and_is_idempotent(self):
         text = '# Gallery\n\n    | Map | Category | Scale | Style | Dynamics | Agents | Tasks | UE | Cost | Source | Preview |\n    |---|---|---|---|---|---|---|---|---|---|---|\n    | `Demo` | Outside | Large | Modern | None | Human | Tracking | UE5 | Free | — | screenshot |\n'
         updated = self.mod.update_table(text, {'Demo': {'status': 'unknown', 'fabUrl': None}}, 'en')
-        self.assertIn('AI usage', updated)
+        self.assertIn('Generative AI use', updated)
         self.assertIn('Unverified', updated)
         self.assertEqual(updated.count('`Demo`'), 1)
         self.assertEqual(updated, self.mod.update_table(updated, {'Demo': {'status': 'unknown', 'fabUrl': None}}, 'en'))
@@ -60,9 +84,14 @@ class SceneAiSyncTests(unittest.TestCase):
             self.assertIn(ai['status'], ('noai', 'ai-allowed', 'unknown'))
             if ai['status'] != 'unknown':
                 self.assertTrue(ai['checkedAt'])
-                self.assertTrue(ai['evidenceEndpoint'].startswith('https://www.fab.com/p/agents/listings/'))
-                self.assertIsInstance(ai['isAiForbidden'], bool)
-        self.assertEqual(en['aiNoAI'], 'NoAI')
+                if ai['reason'] == 'maintainer-confirmed-original':
+                    self.assertEqual(left['name'], 'FlexibleRoom')
+                    self.assertIsNone(ai['isAiForbidden'])
+                    self.assertIsNone(ai['evidenceEndpoint'])
+                else:
+                    self.assertTrue(ai['evidenceEndpoint'].startswith('https://www.fab.com/p/agents/listings/'))
+                    self.assertIsInstance(ai['isAiForbidden'], bool)
+        self.assertIn('generative AI', en['aiNoAI'])
         self.assertEqual(zh['aiUnknown'], '待核实')
 
 if __name__ == '__main__':

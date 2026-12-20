@@ -5,13 +5,13 @@
   "distinctSceneNames": 107,
   "rowCounts": {
     "noai": 68,
-    "unknown": 18,
-    "ai-allowed": 24
+    "unknown": 17,
+    "ai-allowed": 25
   },
   "sceneCounts": {
     "noai": 66,
-    "unknown": 18,
-    "ai-allowed": 23
+    "unknown": 17,
+    "ai-allowed": 24
   },
   "listings": [
     {
@@ -1922,5 +1922,13 @@
       ],
       "seller": "PolyArt3D"
     }
-  ]
+  ],
+  "originalAuthorizations": {
+    "FlexibleRoom": {
+      "ownership": "original",
+      "generativeAiAllowed": true,
+      "confirmedAt": "2026-12-20",
+      "permissionBasis": "UnrealZoo maintainer confirmation: self-developed and permitted for generative AI use."
+    }
+  }
 }
