@@ -38,6 +38,10 @@ class ScenePreviewTests(unittest.TestCase):
                     self.assertGreaterEqual(image.width, 960)
                     self.assertGreaterEqual(image.height, 500)
             text = (ROOT / f'docs/{lang}/scene-gallery.md').read_text()
+            self.assertNotIn('Fab product example', text)
+            self.assertNotIn('Fab 商品示例图', text)
+            self.assertNotIn('Image sources:', text)
+            self.assertNotIn('图源：', text)
             for scene in examples:
                 lines = [line for line in text.splitlines() if line.startswith('    | ') and '`' + scene['name'] + '`' in line]
                 self.assertTrue(lines)

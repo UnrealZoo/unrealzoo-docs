@@ -101,26 +101,6 @@
       return assetBase + 'scenes/' + s.img;
     }
 
-    function previewCaption(s) {
-      var info = s.preview || {};
-      var project = info.kind === 'project-example';
-      var url = project ? info.sourceUrl : info.fabUrl;
-      if (project) {
-        if (!/^https:\/\/github\.com\/UnrealZoo\/unrealzoo-gym\/blob\//.test(url || '')) return null;
-      } else if (info.kind !== 'fab-example' || !/^https:\/\/www\.fab\.com\/listings\/[0-9a-f-]{36}$/.test(url || '')) return null;
-      var label = project ? (zh ? 'UnrealZoo 官方示例图' : 'Official UnrealZoo example')
-        : (info.candidate
-          ? (zh ? 'Fab 商品示例图（候选来源）' : 'Fab product example (candidate source)')
-          : (zh ? 'Fab 商品示例图' : 'Fab product example'));
-      var link = el('a', 'sg-preview-source', label + (info.seller ? ' · ' + info.seller : ''));
-      link.href = url;
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
-      link.title = project ? (zh ? 'UnrealZoo 官方仓库中的场景示例图。' : 'Example scene image from the official UnrealZoo repository.')
-        : (zh ? '商品页示例，非 UnrealZoo 实际运行截图；图片权利归原作者所有。' : 'Product listing example, not an UnrealZoo runtime screenshot; image rights remain with the author.');
-      return link;
-    }
-
     function aiBadge(s) {
       var status = aiStatus(s);
       var badge = el('span', 'sg-tag sg-ai-badge sg-ai-' + status, aiText(s));
@@ -295,16 +275,7 @@
         im.src = sceneImage(s);
         im.alt = s.name;
         box.appendChild(im);
-        var attribution = previewCaption(s);
-        if (attribution) {
-          box.appendChild(attribution);
-          var previewNotice = s.preview.kind === 'project-example'
-            ? (zh ? '此图来自 UnrealZoo 官方项目仓库；图片展示不改变场景及其第三方依赖的使用许可。'
-                  : 'This example comes from the official UnrealZoo project repository; image display does not change permissions for the scene or its third-party dependencies.')
-            : (zh ? '此图来自 Fab 商品页，不是 UnrealZoo 实际运行截图；图片权利归原作者所有，使用许可仍以场景标记及适用协议为准。'
-                  : 'This is a Fab product example, not an UnrealZoo runtime screenshot. Image rights remain with the author; scene permissions and the applicable license still apply.');
-          box.appendChild(el('p', 'sg-preview-notice', previewNotice));
-        }
+
       }
       if (s.videoEmbed) {
         var demo = document.createElement('details');
@@ -444,8 +415,6 @@
         nm.href = '#';
         nm.onclick = function (ev) { ev.preventDefault(); openDetail(s); };
         meta.appendChild(nm);
-        var attribution = previewCaption(s);
-        if (attribution) meta.appendChild(attribution);
         var tags = el('div', 'sg-tags');
         (s.cats || []).slice(0, 3).forEach(function (t) { tags.appendChild(el('span', 'sg-tag', labelValue(t))); });
         if (s.ue && s.ue !== '—') tags.appendChild(el('span', 'sg-tag', s.ue));

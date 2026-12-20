@@ -102,18 +102,6 @@
   border: 0;
 }
 .sg-meta { padding: 8px 10px 10px; }
-.sg-preview-source {
-  display: block;
-  margin: 4px 0 6px;
-  font-size: .65rem;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-.sg-preview-notice {
-  font-size: .72rem;
-  line-height: 1.6;
-  color: var(--md-default-fg-color--light, #666);
-}
 .sg-name {
   display: block;
   font-size: .82rem;
