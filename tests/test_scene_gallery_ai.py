@@ -54,6 +54,13 @@ CHECKS = r"""
     check(cards()[26].querySelector('.sg-name').textContent === cards()[27].querySelector('.sg-name').textContent, 'same-name records remain separate and ordered');
     root.querySelector('.sg-btn').click();
     var search = root.querySelector('input');
+    payload.scenes[0].aliases = ['Former_scene_name', '<img src=x onerror=alert(1)>'];
+    change(search, 'Former_scene_name', 'input');
+    check(cards().length === 1 && cards()[0].querySelector('.sg-name').textContent === 'Scene 0', 'old names find one canonical map rather than duplicate cards');
+    cards()[0].querySelector('.sg-name').click();
+    check(document.querySelector('.sg-modal').textContent.includes('Former_scene_name') && document.querySelector('.sg-modal').textContent.includes('<img src=x onerror=alert(1)>') && !document.querySelector('.sg-modal img[src="x"]'), 'aliases remain visible as text without HTML injection');
+    document.querySelector('.sg-modal-close').click();
+    root.querySelector('.sg-btn').click();
     change(search, fixture.labels.aiNoAI, 'input');
     check(cards().length === 1 && !!cards()[0].querySelector('.sg-ai-noai'), 'search finds localized AI status');
     change(search, 'ai-allowed', 'input');

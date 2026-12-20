@@ -106,7 +106,7 @@ class SceneAiSyncTests(unittest.TestCase):
                 rows = [line for line in text.splitlines() if line.startswith('    | ') and '`' + name + '`' in line]
                 self.assertEqual(len(rows), 1)
                 self.assertIn('id="' + records[0]['anchor'][1:] + '"', rows[0])
-            self.assertEqual(sum(s['name'] == 'SuburbNeighborhood_Day' for s in data['scenes']), 2)
+            self.assertEqual(sum(s['name'] == 'SuburbNeighborhood_Day' for s in data['scenes']), 1)
 
     def test_missing_mapping_is_unknown(self):
         self.assertEqual(self.mod.ai_record({}, {})['status'], 'unknown')
@@ -128,7 +128,7 @@ class SceneAiSyncTests(unittest.TestCase):
         en = json.loads((ROOT / 'docs/assets/scenes-en.json').read_text())
         zh = json.loads((ROOT / 'docs/assets/scenes-zh.json').read_text())
         self.assertEqual([s['name'] for s in en['scenes']], [s['name'] for s in zh['scenes']])
-        self.assertEqual(len(en['scenes']), 108)
+        self.assertEqual(len(en['scenes']), 101)
         for left, right in zip(en['scenes'], zh['scenes']):
             self.assertEqual(left['ai'], right['ai'])
             ai = left['ai']

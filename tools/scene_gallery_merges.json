@@ -1,0 +1,215 @@
+{
+  "checkedAt": "2026-12-20T07:57:03.913636+00:00",
+  "baselineCommit": "fcc81231468cbb2c93602f4b02e47c7890f6d97e",
+  "beforeRows": 108,
+  "afterRows": 101,
+  "merges": [
+    {
+      "canonical": "SuburbNeighborhood_Day",
+      "aliases": [],
+      "reason": "identical-map-id",
+      "historicalPage": null,
+      "historicalNameCell": null,
+      "fabUrl": "https://www.fab.com/listings/6cc4157f-3965-42c8-a5f7-7975b9c3c123",
+      "originalImages": [
+        "fab-suburb-day.jpg"
+      ],
+      "originalLinks": [
+        "https://www.unrealengine.com/marketplace/en-US/product/suburb-neighborhood-house-pack-modular",
+        "https://www.youtube.com/embed/OWdrkV5-gGY"
+      ],
+      "originalAnchors": [
+        "#scene-suburbneighborhood-day-2"
+      ]
+    },
+    {
+      "canonical": "ContainerYard_Day",
+      "aliases": [
+        "ContainerYard_Day（crash）"
+      ],
+      "reason": "historical-internal-map-name-and-confirmed-product",
+      "historicalPage": "docs/en/notion/8dad407f-e5cb-4d5b-a2b6-a4f0a87be308.md",
+      "historicalNameCell": "| Name | ContainerYard_Day |",
+      "fabUrl": "https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc",
+      "originalImages": [
+        "fab-container-yard-day.jpg",
+        "containeryard-day-crash.jpg"
+      ],
+      "originalLinks": [
+        "https://www.fab.com/listings/3a882c55-de05-4790-8d03-b1adc99da4bc",
+        "https://www.unrealengine.com/marketplace/product/container-yard-environment-set",
+        "https://www.youtube.com/embed/bVNYsS_NAYI",
+        "https://www.unrealengine.com/marketplace/zh-CN/product/container-yard-environment-set"
+      ],
+      "originalAnchors": [
+        "#scene-containeryard-day-crash"
+      ]
+    },
+    {
+      "canonical": "Demo_Roof",
+      "aliases": [
+        "Roof-City Pack"
+      ],
+      "reason": "historical-internal-map-name-and-confirmed-product",
+      "historicalPage": "docs/en/notion/dc5299e0-408c-4b8b-ac06-74d951c04ca3.md",
+      "historicalNameCell": "| Name | Demo_Roof |",
+      "fabUrl": "https://www.fab.com/listings/7b055ea3-2213-4441-a49c-0cdb0ba05e59",
+      "originalImages": [
+        "fab-roof-city.jpg",
+        "roof-city-pack.jpg"
+      ],
+      "originalLinks": [
+        "https://www.fab.com/listings/7b055ea3-2213-4441-a49c-0cdb0ba05e59",
+        "https://www.unrealengine.com/marketplace/en-US/product/roof-city-pack",
+        "https://www.youtube.com/embed/n2mtzTx0EAQ"
+      ],
+      "originalAnchors": [
+        "#scene-roof-city-pack"
+      ]
+    },
+    {
+      "canonical": "Greek_Island",
+      "aliases": [
+        "Greek Island"
+      ],
+      "reason": "historical-internal-map-name-and-confirmed-product",
+      "historicalPage": "docs/en/notion/4f4c5934-72df-49c0-ad1d-8f2def8297b2.md",
+      "historicalNameCell": "| Name | Greek_Island |",
+      "fabUrl": "https://www.fab.com/listings/4c35232f-2c32-4db3-ad09-884af7ebf160",
+      "originalImages": [
+        "greek-island.jpg",
+        "fab-greek-island.jpg"
+      ],
+      "originalLinks": [
+        "https://www.unrealengine.com/marketplace/en-US/product/greek-island",
+        "https://www.youtube.com/embed/54-9zFg8GcE",
+        "https://www.fab.com/listings/4c35232f-2c32-4db3-ad09-884af7ebf160"
+      ],
+      "originalAnchors": [
+        "#scene-greek-island"
+      ]
+    },
+    {
+      "canonical": "Map_ChemicalPlant_1",
+      "aliases": [
+        "ChemicalFactory"
+      ],
+      "reason": "historical-internal-map-name-and-confirmed-product",
+      "historicalPage": "docs/en/notion/6943a064-591d-4a2f-a512-455c72f987ae.md",
+      "historicalNameCell": "| Name | Map_ChemicalPlant_1,  |",
+      "fabUrl": "https://www.fab.com/listings/a70632d1-f2d2-4b4d-a621-0dc5c3b259fd",
+      "originalImages": [
+        "chemicalfactory.jpg",
+        "fab-chemical-plant.jpg"
+      ],
+      "originalLinks": [
+        "https://www.unrealengine.com/marketplace/en-US/product/chemical-refinery-plant-environment-modular-factory-environment",
+        "https://www.youtube.com/embed/QMHgpn8lr0w",
+        "https://www.fab.com/listings/a70632d1-f2d2-4b4d-a621-0dc5c3b259fd"
+      ],
+      "originalAnchors": [
+        "#scene-chemicalfactory"
+      ]
+    },
+    {
+      "canonical": "MiddleEast",
+      "aliases": [
+        "Middle East"
+      ],
+      "reason": "historical-internal-map-name-and-confirmed-product",
+      "historicalPage": "docs/en/notion/5b7faea2-89fc-401f-8c30-796e24153734.md",
+      "historicalNameCell": "| Name | MiddleEast |",
+      "fabUrl": "https://www.fab.com/listings/85cdf444-b566-433b-8f4f-361536361b0e",
+      "originalImages": [
+        "middle-east.jpg",
+        "fab-middle-east.jpg"
+      ],
+      "originalLinks": [
+        "https://www.unrealengine.com/marketplace/en-US/product/middle-east",
+        "https://www.youtube.com/embed/kNYxNkdw6K0",
+        "https://www.fab.com/listings/85cdf444-b566-433b-8f4f-361536361b0e"
+      ],
+      "originalAnchors": [
+        "#scene-middle-east"
+      ]
+    },
+    {
+      "canonical": "Old_Town",
+      "aliases": [
+        "Modular Old Town"
+      ],
+      "reason": "historical-internal-map-name-and-confirmed-product",
+      "historicalPage": "docs/en/notion/1132621c-4d8a-802a-a51e-cc4a030d492f.md",
+      "historicalNameCell": "| Name | Old_Town |",
+      "fabUrl": "https://www.fab.com/listings/82e45a3a-9ec3-4ecf-a22c-c016b5f6f9db",
+      "originalImages": [
+        "modular-old-town.jpg",
+        "fab-old-town.jpg"
+      ],
+      "originalLinks": [
+        "https://www.fab.com/listings/82e45a3a-9ec3-4ecf-a22c-c016b5f6f9db",
+        "https://www.youtube.com/embed/gV0LgySTgYY"
+      ],
+      "originalAnchors": [
+        "#scene-modular-old-town"
+      ]
+    }
+  ],
+  "needsConfirmation": [
+    {
+      "names": [
+        "FlexibleRoom",
+        "track_train"
+      ],
+      "reason": "Historical name overlap conflicts with current separate registry names and separate permission evidence; not merged.",
+      "historicalPage": "docs/en/notion/beecf355-e71a-49c6-a846-7d5e6decef6a.md",
+      "maintainerDecision": "暂时分别保留，待核实",
+      "decisionStatus": "keep-separate-pending-verification"
+    }
+  ],
+  "distinctVariantsRetained": [
+    [
+      "Ancient Ruins",
+      "Grass Hills"
+    ],
+    [
+      "ContainerYard_Day",
+      "ContainerYard_Night"
+    ],
+    [
+      "Gothic Day",
+      "Gothic Night"
+    ],
+    [
+      "Medieval Town Daytime",
+      "Medieval Town Nighttime"
+    ],
+    [
+      "SuburbNeighborhood_Day",
+      "SuburbNeighborhood_Night"
+    ],
+    [
+      "Infinity Blade: Castle (1)",
+      "Infinity Blade: Castle (2)"
+    ],
+    [
+      "Infinity Blade: Temple (1)",
+      "Infinity Blade: Temple (2)",
+      "Infinity Blade: Temple (3)"
+    ],
+    [
+      "InfinityWeather-Desert",
+      "InfinityWeather-Rain",
+      "InfinityWeather-Snow"
+    ],
+    [
+      "RuralAustralia(1)",
+      "RuralAustralia(2)",
+      "RuralAustralia(3)"
+    ],
+    [
+      "Platformer factory （game mode bug）",
+      "Platformer Hangar"
+    ]
+  ]
+}

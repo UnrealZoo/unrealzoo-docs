@@ -317,7 +317,8 @@
         [L.dynamics || 'Dynamics', (s.dyn || []).map(labelValue).join(', ')],
         [L.agents || 'Agents', (s.agents || []).map(labelValue).join(', ')],
         [L.task || 'Tasks', (s.tasks || []).map(labelValue).join(', ')],
-        [L.ue || 'UE', s.ue]
+        [L.ue || 'UE', s.ue],
+        [L.aliases || 'Other names', (s.aliases || []).join(', ')]
       ];
       rows.forEach(function (r) {
         if (!r[1]) return;
@@ -376,7 +377,7 @@
     /* ---- 渲染 ---- */
     function matches(s, q) {
       if (q) {
-        var terms = [s.name].concat(s.cats, s.scale, s.style, s.dyn, s.agents, s.tasks, [s.ue], [s.cost], [aiStatus(s), aiLabels[aiStatus(s)], aiText(s)]);
+        var terms = [s.name].concat(s.aliases || [], s.cats, s.scale, s.style, s.dyn, s.agents, s.tasks, [s.ue], [s.cost], [aiStatus(s), aiLabels[aiStatus(s)], aiText(s)]);
         var hay = terms.concat(terms.map(labelValue)).join(' ').toLowerCase();
         if (hay.indexOf(q) < 0) return false;
       }

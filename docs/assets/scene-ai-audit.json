@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "apiDocumentation": "https://www.fab.com/llms.txt",
-  "catalogueRows": 108,
-  "distinctSceneNames": 107,
+  "catalogueRows": 101,
+  "distinctSceneNames": 101,
   "rowCounts": {
-    "noai": 73,
+    "noai": 67,
     "unknown": 10,
-    "ai-allowed": 25
+    "ai-allowed": 24
   },
   "sceneCounts": {
-    "noai": 72,
+    "noai": 67,
     "unknown": 10,
-    "ai-allowed": 25
+    "ai-allowed": 24
   },
   "listings": [
     {
